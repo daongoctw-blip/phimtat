@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "key": "Ctrl + N",
+    "action": "New Document",
+    "description": "Tạo tài liệu mới",
+    "category": "File"
+  },
+  {
+    "id": 2,
+    "key": "Ctrl + O",
+    "action": "Open",
+    "description": "Mở tài liệu",
+    "category": "File"
+  },
+  {
+    "id": 3,
+    "key": "Ctrl + S",
+    "action": "Save",
+    "description": "Lưu tài liệu",
+    "category": "File"
+  }
+]
