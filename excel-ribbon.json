@@ -1,1 +1,1752 @@
-[]
+[
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H",
+    "action": "Mở tab Home",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N",
+    "action": "Mở tab Insert",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P",
+    "action": "Mở tab Page Layout",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M",
+    "action": "Mở tab Formulas",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A",
+    "action": "Mở tab Data",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R",
+    "action": "Mở tab Review",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W",
+    "action": "Mở tab View",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C",
+    "action": "Gộp ô và căn giữa",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U",
+    "action": "Hủy gộp ô",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W",
+    "action": "Tự động xuống dòng (Wrap Text)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A",
+    "action": "Kẻ viền toàn bộ (All Borders)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I",
+    "action": "Tự động chỉnh độ rộng cột",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V",
+    "action": "Chèn PivotTable",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S",
+    "action": "Mở hộp thoại Sort",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F",
+    "action": "Cố định dòng/cột (Freeze Panes)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 1]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 1]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 1]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 1]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 1]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 1]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 1]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 1]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 1]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 1]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 1]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong bảng dữ liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 1]",
+    "action": "Tự động chỉnh độ rộng cột (trong bảng dữ liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 1]",
+    "action": "Chèn PivotTable (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 1]",
+    "action": "Mở hộp thoại Sort (trong bảng dữ liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 1]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong bảng dữ liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 2]",
+    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 2]",
+    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 2]",
+    "action": "Mở tab Page Layout (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 2]",
+    "action": "Mở tab Formulas (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 2]",
+    "action": "Mở tab Data (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 2]",
+    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 2]",
+    "action": "Mở tab View (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 2]",
+    "action": "Gộp ô và căn giữa (khi chỉnh sửa nhanh)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 2]",
+    "action": "Hủy gộp ô (khi chỉnh sửa nhanh)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 2]",
+    "action": "Tự động xuống dòng (Wrap Text) (khi chỉnh sửa nhanh)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 2]",
+    "action": "Kẻ viền toàn bộ (All Borders) (khi chỉnh sửa nhanh)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 2]",
+    "action": "Tự động chỉnh độ rộng cột (khi chỉnh sửa nhanh)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 2]",
+    "action": "Chèn PivotTable (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 2]",
+    "action": "Mở hộp thoại Sort (khi chỉnh sửa nhanh)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 2]",
+    "action": "Cố định dòng/cột (Freeze Panes) (khi chỉnh sửa nhanh)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 3]",
+    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 3]",
+    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 3]",
+    "action": "Mở tab Page Layout (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 3]",
+    "action": "Mở tab Formulas (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 3]",
+    "action": "Mở tab Data (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 3]",
+    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 3]",
+    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 3]",
+    "action": "Gộp ô và căn giữa (trong chuẩn hóa tài liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 3]",
+    "action": "Hủy gộp ô (trong chuẩn hóa tài liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 3]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong chuẩn hóa tài liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 3]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong chuẩn hóa tài liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 3]",
+    "action": "Tự động chỉnh độ rộng cột (trong chuẩn hóa tài liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 3]",
+    "action": "Chèn PivotTable (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 3]",
+    "action": "Mở hộp thoại Sort (trong chuẩn hóa tài liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 3]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong chuẩn hóa tài liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 4]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 4]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 4]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 4]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 4]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 4]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 4]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 4]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 4]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 4]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 4]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong bảng dữ liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 4]",
+    "action": "Tự động chỉnh độ rộng cột (trong bảng dữ liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 4]",
+    "action": "Chèn PivotTable (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 4]",
+    "action": "Mở hộp thoại Sort (trong bảng dữ liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 4]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong bảng dữ liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 5]",
+    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 5]",
+    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 5]",
+    "action": "Mở tab Page Layout (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 5]",
+    "action": "Mở tab Formulas (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 5]",
+    "action": "Mở tab Data (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 5]",
+    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 5]",
+    "action": "Mở tab View (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 5]",
+    "action": "Gộp ô và căn giữa (khi chỉnh sửa nhanh)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 5]",
+    "action": "Hủy gộp ô (khi chỉnh sửa nhanh)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 5]",
+    "action": "Tự động xuống dòng (Wrap Text) (khi chỉnh sửa nhanh)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 5]",
+    "action": "Kẻ viền toàn bộ (All Borders) (khi chỉnh sửa nhanh)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 5]",
+    "action": "Tự động chỉnh độ rộng cột (khi chỉnh sửa nhanh)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 5]",
+    "action": "Chèn PivotTable (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 5]",
+    "action": "Mở hộp thoại Sort (khi chỉnh sửa nhanh)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 5]",
+    "action": "Cố định dòng/cột (Freeze Panes) (khi chỉnh sửa nhanh)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 6]",
+    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 6]",
+    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 6]",
+    "action": "Mở tab Page Layout (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 6]",
+    "action": "Mở tab Formulas (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 6]",
+    "action": "Mở tab Data (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 6]",
+    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 6]",
+    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 6]",
+    "action": "Gộp ô và căn giữa (trong chuẩn hóa tài liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 6]",
+    "action": "Hủy gộp ô (trong chuẩn hóa tài liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 6]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong chuẩn hóa tài liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 6]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong chuẩn hóa tài liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 6]",
+    "action": "Tự động chỉnh độ rộng cột (trong chuẩn hóa tài liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 6]",
+    "action": "Chèn PivotTable (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 6]",
+    "action": "Mở hộp thoại Sort (trong chuẩn hóa tài liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 6]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong chuẩn hóa tài liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 7]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 7]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 7]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 7]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 7]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 7]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 7]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 7]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 7]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 7]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 7]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong bảng dữ liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 7]",
+    "action": "Tự động chỉnh độ rộng cột (trong bảng dữ liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 7]",
+    "action": "Chèn PivotTable (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 7]",
+    "action": "Mở hộp thoại Sort (trong bảng dữ liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 7]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong bảng dữ liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 8]",
+    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 8]",
+    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 8]",
+    "action": "Mở tab Page Layout (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 8]",
+    "action": "Mở tab Formulas (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 8]",
+    "action": "Mở tab Data (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 8]",
+    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 8]",
+    "action": "Mở tab View (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 8]",
+    "action": "Gộp ô và căn giữa (khi chỉnh sửa nhanh)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 8]",
+    "action": "Hủy gộp ô (khi chỉnh sửa nhanh)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 8]",
+    "action": "Tự động xuống dòng (Wrap Text) (khi chỉnh sửa nhanh)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 8]",
+    "action": "Kẻ viền toàn bộ (All Borders) (khi chỉnh sửa nhanh)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 8]",
+    "action": "Tự động chỉnh độ rộng cột (khi chỉnh sửa nhanh)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 8]",
+    "action": "Chèn PivotTable (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 8]",
+    "action": "Mở hộp thoại Sort (khi chỉnh sửa nhanh)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 8]",
+    "action": "Cố định dòng/cột (Freeze Panes) (khi chỉnh sửa nhanh)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 9]",
+    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 9]",
+    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 9]",
+    "action": "Mở tab Page Layout (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 9]",
+    "action": "Mở tab Formulas (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 9]",
+    "action": "Mở tab Data (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 9]",
+    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 9]",
+    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 9]",
+    "action": "Gộp ô và căn giữa (trong chuẩn hóa tài liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 9]",
+    "action": "Hủy gộp ô (trong chuẩn hóa tài liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 9]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong chuẩn hóa tài liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 9]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong chuẩn hóa tài liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 9]",
+    "action": "Tự động chỉnh độ rộng cột (trong chuẩn hóa tài liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 9]",
+    "action": "Chèn PivotTable (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 9]",
+    "action": "Mở hộp thoại Sort (trong chuẩn hóa tài liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 9]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong chuẩn hóa tài liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 10]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 10]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 10]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 10]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 10]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 10]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 10]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 10]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 10]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 10]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 10]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong bảng dữ liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 10]",
+    "action": "Tự động chỉnh độ rộng cột (trong bảng dữ liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 10]",
+    "action": "Chèn PivotTable (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 10]",
+    "action": "Mở hộp thoại Sort (trong bảng dữ liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 10]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong bảng dữ liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 11]",
+    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 11]",
+    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 11]",
+    "action": "Mở tab Page Layout (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 11]",
+    "action": "Mở tab Formulas (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 11]",
+    "action": "Mở tab Data (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 11]",
+    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 11]",
+    "action": "Mở tab View (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 11]",
+    "action": "Gộp ô và căn giữa (khi chỉnh sửa nhanh)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 11]",
+    "action": "Hủy gộp ô (khi chỉnh sửa nhanh)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 11]",
+    "action": "Tự động xuống dòng (Wrap Text) (khi chỉnh sửa nhanh)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 11]",
+    "action": "Kẻ viền toàn bộ (All Borders) (khi chỉnh sửa nhanh)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 11]",
+    "action": "Tự động chỉnh độ rộng cột (khi chỉnh sửa nhanh)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 11]",
+    "action": "Chèn PivotTable (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 11]",
+    "action": "Mở hộp thoại Sort (khi chỉnh sửa nhanh)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 11]",
+    "action": "Cố định dòng/cột (Freeze Panes) (khi chỉnh sửa nhanh)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 12]",
+    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 12]",
+    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 12]",
+    "action": "Mở tab Page Layout (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 12]",
+    "action": "Mở tab Formulas (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 12]",
+    "action": "Mở tab Data (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 12]",
+    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 12]",
+    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 12]",
+    "action": "Gộp ô và căn giữa (trong chuẩn hóa tài liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 12]",
+    "action": "Hủy gộp ô (trong chuẩn hóa tài liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 12]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong chuẩn hóa tài liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 12]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong chuẩn hóa tài liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 12]",
+    "action": "Tự động chỉnh độ rộng cột (trong chuẩn hóa tài liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 12]",
+    "action": "Chèn PivotTable (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 12]",
+    "action": "Mở hộp thoại Sort (trong chuẩn hóa tài liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 12]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong chuẩn hóa tài liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 13]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 13]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 13]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 13]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 13]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 13]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 13]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 13]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 13]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 13]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 13]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong bảng dữ liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 13]",
+    "action": "Tự động chỉnh độ rộng cột (trong bảng dữ liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 13]",
+    "action": "Chèn PivotTable (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 13]",
+    "action": "Mở hộp thoại Sort (trong bảng dữ liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 13]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong bảng dữ liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 14]",
+    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 14]",
+    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 14]",
+    "action": "Mở tab Page Layout (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 14]",
+    "action": "Mở tab Formulas (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 14]",
+    "action": "Mở tab Data (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 14]",
+    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 14]",
+    "action": "Mở tab View (khi chỉnh sửa nhanh)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 14]",
+    "action": "Gộp ô và căn giữa (khi chỉnh sửa nhanh)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 14]",
+    "action": "Hủy gộp ô (khi chỉnh sửa nhanh)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 14]",
+    "action": "Tự động xuống dòng (Wrap Text) (khi chỉnh sửa nhanh)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 14]",
+    "action": "Kẻ viền toàn bộ (All Borders) (khi chỉnh sửa nhanh)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 14]",
+    "action": "Tự động chỉnh độ rộng cột (khi chỉnh sửa nhanh)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 14]",
+    "action": "Chèn PivotTable (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 14]",
+    "action": "Mở hộp thoại Sort (khi chỉnh sửa nhanh)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 14]",
+    "action": "Cố định dòng/cột (Freeze Panes) (khi chỉnh sửa nhanh)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 15]",
+    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 15]",
+    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 15]",
+    "action": "Mở tab Page Layout (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 15]",
+    "action": "Mở tab Formulas (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 15]",
+    "action": "Mở tab Data (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 15]",
+    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 15]",
+    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 15]",
+    "action": "Gộp ô và căn giữa (trong chuẩn hóa tài liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 15]",
+    "action": "Hủy gộp ô (trong chuẩn hóa tài liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 15]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong chuẩn hóa tài liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B, A [Mục 15]",
+    "action": "Kẻ viền toàn bộ (All Borders) (trong chuẩn hóa tài liệu)",
+    "description": "Kẻ khung viền cho tất cả các ô trong vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, O, I [Mục 15]",
+    "action": "Tự động chỉnh độ rộng cột (trong chuẩn hóa tài liệu)",
+    "description": "Co giãn cột vừa khít với nội dung dài nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N, V [Mục 15]",
+    "action": "Chèn PivotTable (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại tạo bảng tổng hợp PivotTable. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A, S, S [Mục 15]",
+    "action": "Mở hộp thoại Sort (trong chuẩn hóa tài liệu)",
+    "description": "Sắp xếp dữ liệu theo một hoặc nhiều cột tùy chỉnh. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W, F, F [Mục 15]",
+    "action": "Cố định dòng/cột (Freeze Panes) (trong chuẩn hóa tài liệu)",
+    "description": "Giữ cố định hàng/cột tại vị trí hiện tại khi cuộn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H [Mục 16]",
+    "action": "Mở tab Home (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Home của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + N [Mục 16]",
+    "action": "Mở tab Insert (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Insert của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + P [Mục 16]",
+    "action": "Mở tab Page Layout (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Page Layout của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + M [Mục 16]",
+    "action": "Mở tab Formulas (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Formulas của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + A [Mục 16]",
+    "action": "Mở tab Data (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Data của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + R [Mục 16]",
+    "action": "Mở tab Review (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ Review của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + W [Mục 16]",
+    "action": "Mở tab View (trong bảng dữ liệu)",
+    "description": "Kích hoạt phím tắt trên thẻ View của Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, C [Mục 16]",
+    "action": "Gộp ô và căn giữa (trong bảng dữ liệu)",
+    "description": "Gộp các ô đang chọn và căn giữa nội dung. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, M, U [Mục 16]",
+    "action": "Hủy gộp ô (trong bảng dữ liệu)",
+    "description": "Tách ô đã gộp trở lại thành các ô riêng biệt. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "excel",
+    "type": "ribbon",
+    "shortcut": "Alt + H, W [Mục 16]",
+    "action": "Tự động xuống dòng (Wrap Text) (trong bảng dữ liệu)",
+    "description": "Bật/tắt tính năng bẻ dòng để chữ vừa chiều rộng cột. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  }
+]

@@ -1,142 +1,1752 @@
 [
   {
-    "id":1,
-    "key":"Ctrl + N",
-    "action":"New Document",
-    "description":"Tạo tài liệu mới",
-    "category":"File"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N",
+    "action": "Tạo tài liệu mới",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới."
   },
   {
-    "id":2,
-    "key":"Ctrl + O",
-    "action":"Open",
-    "description":"Mở tài liệu",
-    "category":"File"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O",
+    "action": "Mở tài liệu có sẵn",
+    "description": "Mở hộp thoại chọn file Word từ máy tính."
   },
   {
-    "id":3,
-    "key":"Ctrl + S",
-    "action":"Save",
-    "description":"Lưu tài liệu",
-    "category":"File"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S",
+    "action": "Lưu tài liệu",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở."
   },
   {
-    "id":4,
-    "key":"Ctrl + P",
-    "action":"Print",
-    "description":"In tài liệu",
-    "category":"File"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12",
+    "action": "Lưu dưới dạng khác (Save As)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác."
   },
   {
-    "id":5,
-    "key":"Ctrl + W",
-    "action":"Close",
-    "description":"Đóng tài liệu",
-    "category":"File"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P",
+    "action": "In tài liệu",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in."
   },
   {
-    "id":6,
-    "key":"Ctrl + C",
-    "action":"Copy",
-    "description":"Sao chép",
-    "category":"Clipboard"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W",
+    "action": "Đóng tài liệu hiện tại",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc."
   },
   {
-    "id":7,
-    "key":"Ctrl + V",
-    "action":"Paste",
-    "description":"Dán",
-    "category":"Clipboard"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z",
+    "action": "Hoàn tác (Undo)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất."
   },
   {
-    "id":8,
-    "key":"Ctrl + X",
-    "action":"Cut",
-    "description":"Cắt",
-    "category":"Clipboard"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y",
+    "action": "Làm lại (Redo)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác."
   },
   {
-    "id":9,
-    "key":"Ctrl + Z",
-    "action":"Undo",
-    "description":"Hoàn tác",
-    "category":"Edit"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X",
+    "action": "Cắt nội dung (Cut)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard."
   },
   {
-    "id":10,
-    "key":"Ctrl + Y",
-    "action":"Redo",
-    "description":"Làm lại",
-    "category":"Edit"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C",
+    "action": "Sao chép nội dung (Copy)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard."
   },
   {
-    "id":11,
-    "key":"Ctrl + A",
-    "action":"Select All",
-    "description":"Chọn toàn bộ",
-    "category":"Selection"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V",
+    "action": "Dán nội dung (Paste)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ."
   },
   {
-    "id":12,
-    "key":"Ctrl + F",
-    "action":"Find",
-    "description":"Tìm kiếm",
-    "category":"Search"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A",
+    "action": "Chọn toàn bộ văn bản",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại."
   },
   {
-    "id":13,
-    "key":"Ctrl + H",
-    "action":"Replace",
-    "description":"Thay thế",
-    "category":"Search"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F",
+    "action": "Tìm kiếm (Find)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản."
   },
   {
-    "id":14,
-    "key":"Ctrl + B",
-    "action":"Bold",
-    "description":"In đậm",
-    "category":"Font"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H",
+    "action": "Tìm kiếm và thay thế (Replace)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu."
   },
   {
-    "id":15,
-    "key":"Ctrl + I",
-    "action":"Italic",
-    "description":"In nghiêng",
-    "category":"Font"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G",
+    "action": "Đi tới trang / mục (Go To)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể."
   },
   {
-    "id":16,
-    "key":"Ctrl + U",
-    "action":"Underline",
-    "description":"Gạch chân",
-    "category":"Font"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B",
+    "action": "In đậm (Bold)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm."
   },
   {
-    "id":17,
-    "key":"Ctrl + E",
-    "action":"Center",
-    "description":"Căn giữa",
-    "category":"Paragraph"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I",
+    "action": "In nghiêng (Italic)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng."
   },
   {
-    "id":18,
-    "key":"Ctrl + L",
-    "action":"Align Left",
-    "description":"Căn trái",
-    "category":"Paragraph"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U",
+    "action": "Gạch chân (Underline)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ."
   },
   {
-    "id":19,
-    "key":"Ctrl + R",
-    "action":"Align Right",
-    "description":"Căn phải",
-    "category":"Paragraph"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E",
+    "action": "Căn giữa đoạn văn",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang."
   },
   {
-    "id":20,
-    "key":"Ctrl + J",
-    "action":"Justify",
-    "description":"Căn đều",
-    "category":"Paragraph"
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L",
+    "action": "Căn lề trái đoạn văn",
+    "description": "Căn thẳng lề trái cho đoạn văn bản."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R",
+    "action": "Căn lề phải đoạn văn",
+    "description": "Căn thẳng lề phải cho đoạn văn bản."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J",
+    "action": "Căn đều hai bên (Justify)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1",
+    "action": "Giãn dòng đơn (1.0)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2",
+    "action": "Giãn dòng đôi (2.0)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5",
+    "action": "Giãn dòng 1.5",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L",
+    "action": "Tạo danh sách gạch đầu dòng",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter",
+    "action": "Ngắt trang cứng (Page Break)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter",
+    "action": "Ngắt dòng mềm (Line Break)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K",
+    "action": "Chèn liên kết (Hyperlink)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7",
+    "action": "Kiểm tra chính tả và ngữ pháp",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 1]",
+    "action": "Tạo tài liệu mới (trong bảng dữ liệu)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 1]",
+    "action": "Mở tài liệu có sẵn (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 1]",
+    "action": "Lưu tài liệu (trong bảng dữ liệu)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 1]",
+    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 1]",
+    "action": "In tài liệu (trong bảng dữ liệu)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 1]",
+    "action": "Đóng tài liệu hiện tại (trong bảng dữ liệu)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 1]",
+    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 1]",
+    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 1]",
+    "action": "Cắt nội dung (Cut) (trong bảng dữ liệu)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 1]",
+    "action": "Sao chép nội dung (Copy) (trong bảng dữ liệu)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 1]",
+    "action": "Dán nội dung (Paste) (trong bảng dữ liệu)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 1]",
+    "action": "Chọn toàn bộ văn bản (trong bảng dữ liệu)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 1]",
+    "action": "Tìm kiếm (Find) (trong bảng dữ liệu)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 1]",
+    "action": "Tìm kiếm và thay thế (Replace) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 1]",
+    "action": "Đi tới trang / mục (Go To) (trong bảng dữ liệu)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 1]",
+    "action": "In đậm (Bold) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 1]",
+    "action": "In nghiêng (Italic) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 1]",
+    "action": "Gạch chân (Underline) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 1]",
+    "action": "Căn giữa đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 1]",
+    "action": "Căn lề trái đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 1]",
+    "action": "Căn lề phải đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 1]",
+    "action": "Căn đều hai bên (Justify) (trong bảng dữ liệu)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 1]",
+    "action": "Giãn dòng đơn (1.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 1]",
+    "action": "Giãn dòng đôi (2.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 1]",
+    "action": "Giãn dòng 1.5 (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 1]",
+    "action": "Tạo danh sách gạch đầu dòng (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 1]",
+    "action": "Ngắt trang cứng (Page Break) (trong bảng dữ liệu)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 1]",
+    "action": "Ngắt dòng mềm (Line Break) (trong bảng dữ liệu)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 1]",
+    "action": "Chèn liên kết (Hyperlink) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 1]",
+    "action": "Kiểm tra chính tả và ngữ pháp (trong bảng dữ liệu)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 2]",
+    "action": "Tạo tài liệu mới (khi chỉnh sửa nhanh)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 2]",
+    "action": "Mở tài liệu có sẵn (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 2]",
+    "action": "Lưu tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 2]",
+    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 2]",
+    "action": "In tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 2]",
+    "action": "Đóng tài liệu hiện tại (khi chỉnh sửa nhanh)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 2]",
+    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 2]",
+    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 2]",
+    "action": "Cắt nội dung (Cut) (khi chỉnh sửa nhanh)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 2]",
+    "action": "Sao chép nội dung (Copy) (khi chỉnh sửa nhanh)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 2]",
+    "action": "Dán nội dung (Paste) (khi chỉnh sửa nhanh)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 2]",
+    "action": "Chọn toàn bộ văn bản (khi chỉnh sửa nhanh)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 2]",
+    "action": "Tìm kiếm (Find) (khi chỉnh sửa nhanh)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 2]",
+    "action": "Tìm kiếm và thay thế (Replace) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 2]",
+    "action": "Đi tới trang / mục (Go To) (khi chỉnh sửa nhanh)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 2]",
+    "action": "In đậm (Bold) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 2]",
+    "action": "In nghiêng (Italic) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 2]",
+    "action": "Gạch chân (Underline) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 2]",
+    "action": "Căn giữa đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 2]",
+    "action": "Căn lề trái đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 2]",
+    "action": "Căn lề phải đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 2]",
+    "action": "Căn đều hai bên (Justify) (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 2]",
+    "action": "Giãn dòng đơn (1.0) (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 2]",
+    "action": "Giãn dòng đôi (2.0) (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 2]",
+    "action": "Giãn dòng 1.5 (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 2]",
+    "action": "Tạo danh sách gạch đầu dòng (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 2]",
+    "action": "Ngắt trang cứng (Page Break) (khi chỉnh sửa nhanh)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 2]",
+    "action": "Ngắt dòng mềm (Line Break) (khi chỉnh sửa nhanh)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 2]",
+    "action": "Chèn liên kết (Hyperlink) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 2]",
+    "action": "Kiểm tra chính tả và ngữ pháp (khi chỉnh sửa nhanh)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 3]",
+    "action": "Tạo tài liệu mới (trong chuẩn hóa tài liệu)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 3]",
+    "action": "Mở tài liệu có sẵn (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 3]",
+    "action": "Lưu tài liệu (trong chuẩn hóa tài liệu)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 3]",
+    "action": "Lưu dưới dạng khác (Save As) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 3]",
+    "action": "In tài liệu (trong chuẩn hóa tài liệu)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 3]",
+    "action": "Đóng tài liệu hiện tại (trong chuẩn hóa tài liệu)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 3]",
+    "action": "Hoàn tác (Undo) (trong chuẩn hóa tài liệu)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 3]",
+    "action": "Làm lại (Redo) (trong chuẩn hóa tài liệu)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 3]",
+    "action": "Cắt nội dung (Cut) (trong chuẩn hóa tài liệu)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 3]",
+    "action": "Sao chép nội dung (Copy) (trong chuẩn hóa tài liệu)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 3]",
+    "action": "Dán nội dung (Paste) (trong chuẩn hóa tài liệu)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 3]",
+    "action": "Chọn toàn bộ văn bản (trong chuẩn hóa tài liệu)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 3]",
+    "action": "Tìm kiếm (Find) (trong chuẩn hóa tài liệu)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 3]",
+    "action": "Tìm kiếm và thay thế (Replace) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 3]",
+    "action": "Đi tới trang / mục (Go To) (trong chuẩn hóa tài liệu)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 3]",
+    "action": "In đậm (Bold) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 3]",
+    "action": "In nghiêng (Italic) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 3]",
+    "action": "Gạch chân (Underline) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 3]",
+    "action": "Căn giữa đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 3]",
+    "action": "Căn lề trái đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 3]",
+    "action": "Căn lề phải đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 3]",
+    "action": "Căn đều hai bên (Justify) (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 3]",
+    "action": "Giãn dòng đơn (1.0) (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 3]",
+    "action": "Giãn dòng đôi (2.0) (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 3]",
+    "action": "Giãn dòng 1.5 (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 3]",
+    "action": "Tạo danh sách gạch đầu dòng (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 3]",
+    "action": "Ngắt trang cứng (Page Break) (trong chuẩn hóa tài liệu)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 3]",
+    "action": "Ngắt dòng mềm (Line Break) (trong chuẩn hóa tài liệu)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 3]",
+    "action": "Chèn liên kết (Hyperlink) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 3]",
+    "action": "Kiểm tra chính tả và ngữ pháp (trong chuẩn hóa tài liệu)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 4]",
+    "action": "Tạo tài liệu mới (trong bảng dữ liệu)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 4]",
+    "action": "Mở tài liệu có sẵn (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 4]",
+    "action": "Lưu tài liệu (trong bảng dữ liệu)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 4]",
+    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 4]",
+    "action": "In tài liệu (trong bảng dữ liệu)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 4]",
+    "action": "Đóng tài liệu hiện tại (trong bảng dữ liệu)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 4]",
+    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 4]",
+    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 4]",
+    "action": "Cắt nội dung (Cut) (trong bảng dữ liệu)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 4]",
+    "action": "Sao chép nội dung (Copy) (trong bảng dữ liệu)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 4]",
+    "action": "Dán nội dung (Paste) (trong bảng dữ liệu)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 4]",
+    "action": "Chọn toàn bộ văn bản (trong bảng dữ liệu)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 4]",
+    "action": "Tìm kiếm (Find) (trong bảng dữ liệu)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 4]",
+    "action": "Tìm kiếm và thay thế (Replace) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 4]",
+    "action": "Đi tới trang / mục (Go To) (trong bảng dữ liệu)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 4]",
+    "action": "In đậm (Bold) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 4]",
+    "action": "In nghiêng (Italic) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 4]",
+    "action": "Gạch chân (Underline) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 4]",
+    "action": "Căn giữa đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 4]",
+    "action": "Căn lề trái đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 4]",
+    "action": "Căn lề phải đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 4]",
+    "action": "Căn đều hai bên (Justify) (trong bảng dữ liệu)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 4]",
+    "action": "Giãn dòng đơn (1.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 4]",
+    "action": "Giãn dòng đôi (2.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 4]",
+    "action": "Giãn dòng 1.5 (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 4]",
+    "action": "Tạo danh sách gạch đầu dòng (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 4]",
+    "action": "Ngắt trang cứng (Page Break) (trong bảng dữ liệu)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 4]",
+    "action": "Ngắt dòng mềm (Line Break) (trong bảng dữ liệu)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 4]",
+    "action": "Chèn liên kết (Hyperlink) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 4]",
+    "action": "Kiểm tra chính tả và ngữ pháp (trong bảng dữ liệu)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 5]",
+    "action": "Tạo tài liệu mới (khi chỉnh sửa nhanh)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 5]",
+    "action": "Mở tài liệu có sẵn (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 5]",
+    "action": "Lưu tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 5]",
+    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 5]",
+    "action": "In tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 5]",
+    "action": "Đóng tài liệu hiện tại (khi chỉnh sửa nhanh)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 5]",
+    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 5]",
+    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 5]",
+    "action": "Cắt nội dung (Cut) (khi chỉnh sửa nhanh)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 5]",
+    "action": "Sao chép nội dung (Copy) (khi chỉnh sửa nhanh)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 5]",
+    "action": "Dán nội dung (Paste) (khi chỉnh sửa nhanh)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 5]",
+    "action": "Chọn toàn bộ văn bản (khi chỉnh sửa nhanh)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 5]",
+    "action": "Tìm kiếm (Find) (khi chỉnh sửa nhanh)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 5]",
+    "action": "Tìm kiếm và thay thế (Replace) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 5]",
+    "action": "Đi tới trang / mục (Go To) (khi chỉnh sửa nhanh)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 5]",
+    "action": "In đậm (Bold) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 5]",
+    "action": "In nghiêng (Italic) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 5]",
+    "action": "Gạch chân (Underline) (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 5]",
+    "action": "Căn giữa đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 5]",
+    "action": "Căn lề trái đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 5]",
+    "action": "Căn lề phải đoạn văn (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 5]",
+    "action": "Căn đều hai bên (Justify) (khi chỉnh sửa nhanh)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 5]",
+    "action": "Giãn dòng đơn (1.0) (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 5]",
+    "action": "Giãn dòng đôi (2.0) (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 5]",
+    "action": "Giãn dòng 1.5 (khi chỉnh sửa nhanh)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 5]",
+    "action": "Tạo danh sách gạch đầu dòng (khi chỉnh sửa nhanh)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 5]",
+    "action": "Ngắt trang cứng (Page Break) (khi chỉnh sửa nhanh)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 5]",
+    "action": "Ngắt dòng mềm (Line Break) (khi chỉnh sửa nhanh)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 5]",
+    "action": "Chèn liên kết (Hyperlink) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 5]",
+    "action": "Kiểm tra chính tả và ngữ pháp (khi chỉnh sửa nhanh)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 6]",
+    "action": "Tạo tài liệu mới (trong chuẩn hóa tài liệu)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 6]",
+    "action": "Mở tài liệu có sẵn (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 6]",
+    "action": "Lưu tài liệu (trong chuẩn hóa tài liệu)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 6]",
+    "action": "Lưu dưới dạng khác (Save As) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 6]",
+    "action": "In tài liệu (trong chuẩn hóa tài liệu)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 6]",
+    "action": "Đóng tài liệu hiện tại (trong chuẩn hóa tài liệu)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 6]",
+    "action": "Hoàn tác (Undo) (trong chuẩn hóa tài liệu)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 6]",
+    "action": "Làm lại (Redo) (trong chuẩn hóa tài liệu)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 6]",
+    "action": "Cắt nội dung (Cut) (trong chuẩn hóa tài liệu)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 6]",
+    "action": "Sao chép nội dung (Copy) (trong chuẩn hóa tài liệu)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 6]",
+    "action": "Dán nội dung (Paste) (trong chuẩn hóa tài liệu)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 6]",
+    "action": "Chọn toàn bộ văn bản (trong chuẩn hóa tài liệu)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 6]",
+    "action": "Tìm kiếm (Find) (trong chuẩn hóa tài liệu)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 6]",
+    "action": "Tìm kiếm và thay thế (Replace) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 6]",
+    "action": "Đi tới trang / mục (Go To) (trong chuẩn hóa tài liệu)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 6]",
+    "action": "In đậm (Bold) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 6]",
+    "action": "In nghiêng (Italic) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 6]",
+    "action": "Gạch chân (Underline) (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 6]",
+    "action": "Căn giữa đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 6]",
+    "action": "Căn lề trái đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 6]",
+    "action": "Căn lề phải đoạn văn (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 6]",
+    "action": "Căn đều hai bên (Justify) (trong chuẩn hóa tài liệu)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 6]",
+    "action": "Giãn dòng đơn (1.0) (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 6]",
+    "action": "Giãn dòng đôi (2.0) (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 6]",
+    "action": "Giãn dòng 1.5 (trong chuẩn hóa tài liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 6]",
+    "action": "Tạo danh sách gạch đầu dòng (trong chuẩn hóa tài liệu)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 6]",
+    "action": "Ngắt trang cứng (Page Break) (trong chuẩn hóa tài liệu)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 6]",
+    "action": "Ngắt dòng mềm (Line Break) (trong chuẩn hóa tài liệu)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 6]",
+    "action": "Chèn liên kết (Hyperlink) (trong chuẩn hóa tài liệu)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 6]",
+    "action": "Kiểm tra chính tả và ngữ pháp (trong chuẩn hóa tài liệu)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 7]",
+    "action": "Tạo tài liệu mới (trong bảng dữ liệu)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 7]",
+    "action": "Mở tài liệu có sẵn (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 7]",
+    "action": "Lưu tài liệu (trong bảng dữ liệu)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 7]",
+    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 7]",
+    "action": "In tài liệu (trong bảng dữ liệu)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 7]",
+    "action": "Đóng tài liệu hiện tại (trong bảng dữ liệu)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 7]",
+    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 7]",
+    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 7]",
+    "action": "Cắt nội dung (Cut) (trong bảng dữ liệu)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 7]",
+    "action": "Sao chép nội dung (Copy) (trong bảng dữ liệu)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + V [Mục 7]",
+    "action": "Dán nội dung (Paste) (trong bảng dữ liệu)",
+    "description": "Chèn nội dung từ Clipboard vào vị trí con trỏ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + A [Mục 7]",
+    "action": "Chọn toàn bộ văn bản (trong bảng dữ liệu)",
+    "description": "Bôi đen toàn bộ nội dung trong tài liệu hiện tại. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + F [Mục 7]",
+    "action": "Tìm kiếm (Find) (trong bảng dữ liệu)",
+    "description": "Mở thanh điều hướng tìm từ hoặc cụm từ trong văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + H [Mục 7]",
+    "action": "Tìm kiếm và thay thế (Replace) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại thay thế hàng loạt từ ngữ trong tài liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + G [Mục 7]",
+    "action": "Đi tới trang / mục (Go To) (trong bảng dữ liệu)",
+    "description": "Nhảy nhanh đến số trang, mục, chú thích hoặc vị trí cụ thể. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + B [Mục 7]",
+    "action": "In đậm (Bold) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in đậm. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + I [Mục 7]",
+    "action": "In nghiêng (Italic) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt định dạng chữ in nghiêng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + U [Mục 7]",
+    "action": "Gạch chân (Underline) (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt nét gạch chân dưới chữ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + E [Mục 7]",
+    "action": "Căn giữa đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn chỉnh đoạn văn bản vào giữa trang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + L [Mục 7]",
+    "action": "Căn lề trái đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề trái cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + R [Mục 7]",
+    "action": "Căn lề phải đoạn văn (trong bảng dữ liệu)",
+    "description": "Căn thẳng lề phải cho đoạn văn bản. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + J [Mục 7]",
+    "action": "Căn đều hai bên (Justify) (trong bảng dữ liệu)",
+    "description": "Căn thẳng cả lề trái và lề phải của đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 1 [Mục 7]",
+    "action": "Giãn dòng đơn (1.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 2 [Mục 7]",
+    "action": "Giãn dòng đôi (2.0) (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 2.0. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + 5 [Mục 7]",
+    "action": "Giãn dòng 1.5 (trong bảng dữ liệu)",
+    "description": "Đặt khoảng cách giữa các dòng trong đoạn là 1.5. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + L [Mục 7]",
+    "action": "Tạo danh sách gạch đầu dòng (trong bảng dữ liệu)",
+    "description": "Bật hoặc tắt danh sách dấu chấm đầu dòng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Enter [Mục 7]",
+    "action": "Ngắt trang cứng (Page Break) (trong bảng dữ liệu)",
+    "description": "Đẩy nội dung sau con trỏ sang đầu trang tiếp theo. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Shift + Enter [Mục 7]",
+    "action": "Ngắt dòng mềm (Line Break) (trong bảng dữ liệu)",
+    "description": "Xuống dòng mới nhưng vẫn giữ chung một đoạn văn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + K [Mục 7]",
+    "action": "Chèn liên kết (Hyperlink) (trong bảng dữ liệu)",
+    "description": "Mở hộp thoại chèn đường dẫn hoặc liên kết nội bộ. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F7 [Mục 7]",
+    "action": "Kiểm tra chính tả và ngữ pháp (trong bảng dữ liệu)",
+    "description": "Mở bảng kiểm tra lỗi chính tả và văn phong. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + N [Mục 8]",
+    "action": "Tạo tài liệu mới (khi chỉnh sửa nhanh)",
+    "description": "Mở nhanh một cửa sổ tài liệu Word trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + O [Mục 8]",
+    "action": "Mở tài liệu có sẵn (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại chọn file Word từ máy tính. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + S [Mục 8]",
+    "action": "Lưu tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Lưu các thay đổi hiện tại vào file đang mở. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "F12 [Mục 8]",
+    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + P [Mục 8]",
+    "action": "In tài liệu (khi chỉnh sửa nhanh)",
+    "description": "Mở cửa sổ xem trước bản in và thiết lập máy in. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + W [Mục 8]",
+    "action": "Đóng tài liệu hiện tại (khi chỉnh sửa nhanh)",
+    "description": "Đóng cửa sổ tài liệu Word đang làm việc. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Z [Mục 8]",
+    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
+    "description": "Hủy thao tác vừa thực hiện gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + Y [Mục 8]",
+    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
+    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + X [Mục 8]",
+    "action": "Cắt nội dung (Cut) (khi chỉnh sửa nhanh)",
+    "description": "Xóa vùng chọn hiện tại và đưa vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
+  },
+  {
+    "app": "word",
+    "type": "basic",
+    "shortcut": "Ctrl + C [Mục 8]",
+    "action": "Sao chép nội dung (Copy) (khi chỉnh sửa nhanh)",
+    "description": "Sao chép vùng chọn hiện tại vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
   }
 ]
