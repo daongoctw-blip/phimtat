@@ -3,315 +3,615 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shortcut Master</title>
-
+<title>Shortcut Master - Tra Cứu Phím Tắt Word & Excel</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Segoe UI,Arial,sans-serif;
-}
+  :root {
+    --primary: #0078d4;
+    --primary-hover: #005a9e;
+    --excel-color: #107c41;
+    --word-color: #185abd;
+    --bg: #f3f5f8;
+    --card-bg: #ffffff;
+    --text-main: #1f2937;
+    --text-sub: #4b5563;
+    --border: #e5e7eb;
+  }
 
-body{
-    background:#f4f6f9;
-    padding:20px;
-}
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
 
-.container{
-    max-width:1200px;
-    margin:auto;
-}
+  body {
+    background: var(--bg);
+    color: var(--text-main);
+    padding: 20px 15px 60px;
+  }
 
-h1{
-    text-align:center;
-    color:#2c3e50;
-    margin-bottom:20px;
-}
+  .container {
+    max-width: 1140px;
+    margin: auto;
+  }
 
-.stats{
-    text-align:center;
-    margin-bottom:20px;
-    font-size:15px;
-    color:#666;
-}
+  header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
 
-.search{
-    width:100%;
-    padding:12px;
-    border:1px solid #ccc;
-    border-radius:8px;
-    font-size:16px;
-    margin-bottom:20px;
-}
+  h1 {
+    font-size: 28px;
+    color: #111827;
+    margin-bottom: 6px;
+  }
 
-.tabs{
-    display:flex;
-    gap:10px;
-    margin-bottom:20px;
-    flex-wrap:wrap;
-}
+  .subtitle {
+    color: var(--text-sub);
+    font-size: 14px;
+  }
 
-.tab{
-    border:none;
-    padding:10px 20px;
-    border-radius:8px;
-    cursor:pointer;
-    background:#ddd;
-    font-weight:bold;
-}
+  /* Thanh tìm kiếm */
+  .search-wrapper {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
 
-.tab.active{
-    background:#0078d4;
-    color:white;
-}
+  .search-input {
+    width: 100%;
+    padding: 14px 45px 14px 18px;
+    border: 2px solid #d1d5db;
+    border-radius: 12px;
+    font-size: 16px;
+    background: #fff;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
 
-.card{
-    background:white;
-    padding:15px;
-    border-radius:10px;
-    margin-bottom:12px;
-    box-shadow:0 2px 6px rgba(0,0,0,.12);
-}
+  .search-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(0, 120, 212, 0.15);
+  }
 
-.shortcut{
-    color:#0078d4;
-    font-size:20px;
-    font-weight:bold;
-    margin-bottom:6px;
-}
+  .clear-btn {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #e5e7eb;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    font-size: 13px;
+    color: #4b5563;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
 
-.action{
-    font-size:16px;
-    font-weight:bold;
-    margin-bottom:6px;
-}
+  .clear-btn:hover {
+    background: #d1d5db;
+  }
 
-.description{
-    color:#555;
-    line-height:1.6;
-}
+  /* Thanh điều khiển Tab & Bộ lọc */
+  .controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
 
-.loading{
-    text-align:center;
-    padding:30px;
-    font-size:18px;
-}
+  .app-tabs {
+    display: flex;
+    gap: 10px;
+  }
 
-.no-result{
-    text-align:center;
-    padding:30px;
-    color:#888;
-}
+  .tab {
+    border: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #e5e7eb;
+    font-weight: 600;
+    font-size: 15px;
+    color: #374151;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .tab:hover {
+    background: #d1d5db;
+  }
+
+  .tab.active[data-app="word"] {
+    background: var(--word-color);
+    color: white;
+  }
+
+  .tab.active[data-app="excel"] {
+    background: var(--excel-color);
+    color: white;
+  }
+
+  .category-filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    border: 1px solid #d1d5db;
+    background: white;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #4b5563;
+    transition: all 0.15s;
+  }
+
+  .filter-btn:hover {
+    border-color: #9ca3af;
+  }
+
+  .filter-btn.active {
+    background: #1f2937;
+    color: white;
+    border-color: #1f2937;
+  }
+
+  /* Thống kê */
+  .stats-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: var(--text-sub);
+    margin-bottom: 16px;
+    padding: 0 4px;
+  }
+
+  /* Lưới hiển thị kết quả */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    background: var(--card-bg);
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+    border-color: #cbd5e1;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .keys-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+  }
+
+  kbd {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-bottom-width: 3px;
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .plus-sign {
+    color: #94a3b8;
+    font-weight: bold;
+    font-size: 13px;
+  }
+
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .badge.basic {
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+
+  .badge.ribbon {
+    background: #fef3c7;
+    color: #b45309;
+  }
+
+  .action {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 6px;
+  }
+
+  .description {
+    font-size: 14px;
+    color: var(--text-sub);
+    line-height: 1.5;
+  }
+
+  .status-msg {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+    color: var(--text-sub);
+    font-size: 16px;
+    background: white;
+    border-radius: 12px;
+    border: 1px dashed #d1d5db;
+  }
+
+  /* Thông báo Copy */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #111827;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all 0.25s;
+    pointer-events: none;
+    z-index: 1000;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
 </style>
 </head>
-
 <body>
 
 <div class="container">
+  <header>
+    <h1>⌨ Shortcut Master</h1>
+    <p class="subtitle">Tra cứu nhanh phím tắt Word & Excel (Hỗ trợ tìm không dấu • Bấm vào thẻ để sao chép)</p>
+  </header>
 
-<h1>⌨ Shortcut Master</h1>
+  <div class="search-wrapper">
+    <input id="searchInput" class="search-input" type="text" placeholder="Nhập phím tắt (vd: Ctrl + C) hoặc chức năng (vd: gop o, in dam, loc)..." autocomplete="off">
+    <button id="clearBtn" class="clear-btn" title="Xóa tìm kiếm">✕</button>
+  </div>
 
-<div class="stats" id="stats">
-Đang tải dữ liệu...
+  <div class="controls">
+    <div class="app-tabs">
+      <button class="tab active" data-app="word">📘 Microsoft Word</button>
+      <button class="tab" data-app="excel">📗 Microsoft Excel</button>
+    </div>
+
+    <div class="category-filters">
+      <button class="filter-btn active" data-type="all">Tất cả</button>
+      <button class="filter-btn" data-type="basic">Phím tắt cơ bản</button>
+      <button class="filter-btn" data-type="ribbon">Phím Ribbon (Alt)</button>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div id="stats">Đang khởi tạo dữ liệu...</div>
+    <div id="dataSourceInfo"></div>
+  </div>
+
+  <div id="results" class="grid"></div>
 </div>
 
-<input
-id="searchInput"
-class="search"
-type="text"
-placeholder="Tìm phím tắt, chức năng, mô tả..."
->
-
-<div class="tabs">
-<button class="tab active" onclick="loadWord(this)">Word</button>
-<button class="tab" onclick="loadExcel(this)">Excel</button>
-</div>
-
-<div id="results">
-<div class="loading">
-Đang tải...
-</div>
-</div>
-
-</div>
+<div id="toast" class="toast">Đã sao chép phím tắt!</div>
 
 <script>
-
-let allData = [];
-let currentData = [];
-
-async function loadJson(file){
-
-    try{
-        const response = await fetch(file);
-
-        if(!response.ok){
-            console.error("Không đọc được:",file);
-            return [];
-        }
-
-        return await response.json();
-    }
-    catch(err){
-        console.error(err);
-        return [];
-    }
-
-}
-
-async function loadWord(button){
-
-    setActive(button);
-
-    const basic = await loadJson("word-basic.json");
-    const ribbon = await loadJson("word-ribbon.json");
-
-    currentData = [...basic,...ribbon];
-
-    render();
-}
-
-async function loadExcel(button){
-
-    setActive(button);
-
-    const basic = await loadJson("excel-basic.json");
-    const ribbon = await loadJson("excel-ribbon.json");
-
-    currentData = [...basic,...ribbon];
-
-    render();
-}
-
-function setActive(button){
-
-    document
-    .querySelectorAll(".tab")
-    .forEach(btn=>btn.classList.remove("active"));
-
-    button.classList.add("active");
-}
-
-function getValue(item,names){
-
-    for(const name of names){
-
-        if(item[name]!==undefined){
-            return item[name];
-        }
-
-    }
-
-    return "";
-}
-
-function render(){
-
-    const keyword =
-    document
-    .getElementById("searchInput")
-    .value
-    .toLowerCase();
-
-    let filtered =
-    currentData.filter(item=>{
-
-        const shortcut =
-        getValue(item,[
-            "shortcut",
-            "keys",
-            "key"
-        ]);
-
-        const action =
-        getValue(item,[
-            "action",
-            "name",
-            "title"
-        ]);
-
-        const description =
-        getValue(item,[
-            "description",
-            "desc"
-        ]);
-
-        return (
-            String(shortcut).toLowerCase().includes(keyword) ||
-            String(action).toLowerCase().includes(keyword) ||
-            String(description).toLowerCase().includes(keyword)
-        );
-
-    });
-
-    document.getElementById("stats").innerHTML =
-    "Tổng số mục: <b>" +
-    currentData.length +
-    "</b> | Kết quả hiện tại: <b>" +
-    filtered.length +
-    "</b>";
-
-    if(filtered.length===0){
-
-        document.getElementById("results").innerHTML=
-        '<div class="no-result">Không tìm thấy kết quả</div>';
-
-        return;
-    }
-
-    let html="";
-
-    filtered.forEach(item=>{
-
-        const shortcut =
-        getValue(item,[
-            "shortcut",
-            "keys",
-            "key"
-        ]);
-
-        const action =
-        getValue(item,[
-            "action",
-            "name",
-            "title"
-        ]);
-
-        const description =
-        getValue(item,[
-            "description",
-            "desc"
-        ]);
-
-        html += `
-        <div class="card">
-            <div class="shortcut">${shortcut}</div>
-            <div class="action">${action}</div>
-            <div class="description">${description}</div>
-        </div>
-        `;
-
-    });
-
-    document.getElementById("results").innerHTML = html;
-
-}
-
-document
-.getElementById("searchInput")
-.addEventListener("input",render);
-
-window.onload = async()=>{
-
-    const btn =
-    document.querySelector(".tab.active");
-
-    await loadWord(btn);
-
+// Dữ liệu dự phòng (Fallback) giúp chạy được ngay cả khi mở trực tiếp file HTML không qua Server
+const FALLBACK_DATA = {
+  word: [
+    { shortcut: "Ctrl + N", action: "Tạo tài liệu mới", description: "Mở nhanh một cửa sổ văn bản Word trống mới.", type: "basic" },
+    { shortcut: "Ctrl + S", action: "Lưu tài liệu", description: "Lưu các thay đổi hiện tại của file Word.", type: "basic" },
+    { shortcut: "Ctrl + B", action: "In đậm văn bản", description: "Bật hoặc tắt định dạng chữ in đậm cho vùng đang chọn.", type: "basic" },
+    { shortcut: "Ctrl + I", action: "In nghiêng văn bản", description: "Bật hoặc tắt định dạng chữ in nghiêng.", type: "basic" },
+    { shortcut: "Ctrl + U", action: "Gạch chân văn bản", description: "Bật hoặc tắt nét gạch dưới chân chữ.", type: "basic" },
+    { shortcut: "Ctrl + E", action: "Căn giữa đoạn văn", description: "Đưa đoạn văn bản hoặc tiêu đề ra chính giữa trang.", type: "basic" },
+    { shortcut: "Ctrl + J", action: "Căn đều hai bên", description: "Căn thẳng hàng cả lề trái và lề phải cho đoạn văn.", type: "basic" },
+    { shortcut: "Ctrl + Shift + L", action: "Tạo danh sách gạch đầu dòng", description: "Chèn nhanh ký hiệu Bullet đầu dòng.", type: "basic" },
+    { shortcut: "Ctrl + H", action: "Tìm kiếm và thay thế", description: "Mở hộp thoại Find and Replace để sửa hàng loạt từ ngữ.", type: "basic" },
+    { shortcut: "Ctrl + Enter", action: "Ngắt trang mới", description: "Chèn dấu ngắt trang (Page Break) để đẩy nội dung sang trang kế tiếp.", type: "basic" },
+    { shortcut: "Alt + N, T", action: "Chèn bảng (Insert Table)", description: "Mở menu tạo bảng nhanh từ thanh công cụ Ribbon.", type: "ribbon" },
+    { shortcut: "Alt + P, O", action: "Đổi hướng giấy (Orientation)", description: "Chuyển đổi nhanh giữa khổ giấy dọc (Portrait) và ngang (Landscape).", type: "ribbon" },
+    { shortcut: "Alt + P, M", action: "Căn lề trang (Margins)", description: "Mở tùy chọn chỉnh lề trên, dưới, trái, phải của trang in.", type: "ribbon" },
+    { shortcut: "Alt + R, C", action: "Thêm bình luận (New Comment)", description: "Gắn ghi chú nhận xét vào đoạn văn bản đang chọn.", type: "ribbon" }
+  ],
+  excel: [
+    { shortcut: "Ctrl + Space", action: "Chọn toàn bộ cột", description: "Bôi đen toàn bộ cột chứa ô hiện tại.", type: "basic" },
+    { shortcut: "Shift + Space", action: "Chọn toàn bộ hàng", description: "Bôi đen toàn bộ hàng chứa ô hiện tại.", type: "basic" },
+    { shortcut: "Ctrl + Shift + L", action: "Bật / Tắt bộ lọc (Filter)", description: "Thêm hoặc gỡ mũi tên lọc dữ liệu trên hàng tiêu đề.", type: "basic" },
+    { shortcut: "Alt + =", action: "Tính tổng nhanh (AutoSum)", description: "Tự động chèn hàm SUM() cộng các ô số liền kề phía trên hoặc bên trái.", type: "basic" },
+    { shortcut: "Ctrl + ;", action: "Chèn ngày hiện tại", description: "Điền nhanh ngày tháng năm hiện tại của hệ thống vào ô.", type: "basic" },
+    { shortcut: "Ctrl + Shift + :", action: "Chèn giờ hiện tại", description: "Điền nhanh thời gian hiện tại vào ô.", type: "basic" },
+    { shortcut: "Alt + Enter", action: "Xuống dòng trong cùng một ô", description: "Ngắt dòng văn bản bên trong một ô Excel mà không nhảy sang ô khác.", type: "basic" },
+    { shortcut: "Ctrl + 1", action: "Mở hộp thoại Format Cells", description: "Mở cửa sổ tùy chỉnh định dạng số, ngày tháng, viền khung, căn lề.", type: "basic" },
+    { shortcut: "F2", action: "Chỉnh sửa nội dung ô", description: "Đặt con trỏ vào cuối nội dung ô đang chọn để sửa trực tiếp.", type: "basic" },
+    { shortcut: "F4", action: "Cố định địa chỉ ô ($)", description: "Chuyển đổi qua lại giữa tham chiếu tương đối và tuyệt đối ($A$1) khi viết công thức.", type: "basic" },
+    { shortcut: "Alt + H, M, C", action: "Gộp ô và căn giữa (Merge & Center)", description: "Gộp các ô đang chọn thành một ô duy nhất và căn giữa nội dung.", type: "ribbon" },
+    { shortcut: "Alt + H, B, A", action: "Kẻ viền toàn bộ (All Borders)", description: "Kẻ khung viền cho tất cả các ô trong vùng đang chọn.", type: "ribbon" },
+    { shortcut: "Alt + H, O, I", action: "Tự động chỉnh độ rộng cột", description: "Tự động co giãn độ rộng cột vừa khít với dữ liệu dài nhất.", type: "ribbon" },
+    { shortcut: "Alt + A, S, S", action: "Mở hộp thoại sắp xếp (Sort)", description: "Sắp xếp dữ liệu theo nhiều điều kiện tùy chỉnh.", type: "ribbon" },
+    { shortcut: "Alt + W, F, F", action: "Cố định dòng/cột (Freeze Panes)", description: "Khóa cố định hàng tiêu đề hoặc cột khi cuộn trang.", type: "ribbon" }
+  ]
 };
 
-</script>
+const cache = {};
+let currentApp = "word";
+let currentFilter = "all";
+let currentData = [];
 
+const FILE_MAP = {
+  word: [
+    { file: "word-basic.json", type: "basic" },
+    { file: "word-ribbon.json", type: "ribbon" }
+  ],
+  excel: [
+    { file: "excel-basic.json", type: "basic" },
+    { file: "excel-ribbon.json", type: "ribbon" }
+  ]
+};
+
+// Chuẩn hóa tiếng Việt không dấu để tìm kiếm chính xác hơn
+function normalizeText(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .trim();
+}
+
+function getValue(item, keys) {
+  for (const key of keys) {
+    if (item[key] !== undefined && item[key] !== null) {
+      return String(item[key]);
+    }
+  }
+  return "";
+}
+
+async function fetchJsonWithType(fileObj) {
+  try {
+    const response = await fetch(fileObj.file);
+    if (!response.ok) return null;
+    const data = await response.json();
+    if (!Array.isArray(data)) return null;
+    return data.map(item => ({
+      ...item,
+      _type: item.type || fileObj.type
+    }));
+  } catch (err) {
+    return null;
+  }
+}
+
+async function loadAppData(appKey) {
+  currentApp = appKey;
+  const resultsEl = document.getElementById("results");
+  resultsEl.innerHTML = '<div class="status-msg">Đang tải dữ liệu...</div>';
+
+  if (!cache[appKey]) {
+    const fileConfigs = FILE_MAP[appKey] || [];
+    const results = await Promise.all(fileConfigs.map(fetchJsonWithType));
+    const validArrays = results.filter(arr => arr !== null);
+
+    if (validArrays.length > 0) {
+      cache[appKey] = {
+        items: validArrays.flat(),
+        source: "Nguồn: File JSON ngoài"
+      };
+    } else {
+      // Dùng dữ liệu tích hợp sẵn nếu chạy offline hoặc chưa có file JSON
+      cache[appKey] = {
+        items: FALLBACK_DATA[appKey].map(item => ({ ...item, _type: item.type })),
+        source: "Nguồn: Dữ liệu tích hợp sẵn"
+      };
+    }
+  }
+
+  currentData = cache[appKey].items;
+  document.getElementById("dataSourceInfo").textContent = cache[appKey].source;
+  render();
+}
+
+function showToast(text) {
+  const toast = document.getElementById("toast");
+  toast.textContent = text;
+  toast.classList.add("show");
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => {
+    toast.classList.remove("show");
+  }, 2000);
+}
+
+// Tạo các thẻ phím bấm <kbd> trực quan từ chuỗi phím tắt
+function renderKeyCaps(shortcutStr) {
+  const container = document.createElement("div");
+  container.className = "keys-container";
+
+  // Tách theo dấu + nhưng giữ nguyên nếu phím đó chính là dấu + (vd: Ctrl + +)
+  const parts = shortcutStr.split(/\s*\+\s*/);
+  parts.forEach((part, index) => {
+    if (part === "" && index > 0) {
+      const kbd = document.createElement("kbd");
+      kbd.textContent = "+";
+      container.appendChild(kbd);
+      return;
+    }
+    if (part !== "") {
+      const kbd = document.createElement("kbd");
+      kbd.textContent = part;
+      container.appendChild(kbd);
+    }
+    if (index < parts.length - 1 && parts[index + 1] !== "") {
+      const plus = document.createElement("span");
+      plus.className = "plus-sign";
+      plus.textContent = "+";
+      container.appendChild(plus);
+    }
+  });
+
+  return container;
+}
+
+function render() {
+  const rawKeyword = document.getElementById("searchInput").value;
+  const keyword = normalizeText(rawKeyword);
+  const clearBtn = document.getElementById("clearBtn");
+  clearBtn.style.display = rawKeyword.length > 0 ? "flex" : "none";
+
+  const filtered = currentData.filter(item => {
+    // Lọc theo loại (Tất cả / Cơ bản / Ribbon)
+    if (currentFilter !== "all" && item._type !== currentFilter) {
+      return false;
+    }
+
+    if (!keyword) return true;
+
+    const shortcut = normalizeText(getValue(item, ["shortcut", "keys", "key"]));
+    const action = normalizeText(getValue(item, ["action", "name", "title"]));
+    const description = normalizeText(getValue(item, ["description", "desc"]));
+
+    return shortcut.includes(keyword) || action.includes(keyword) || description.includes(keyword);
+  });
+
+  document.getElementById("stats").innerHTML =
+    `Tổng số phím tắt: <b>${currentData.length}</b> &nbsp;|&nbsp; Đang hiển thị: <b>${filtered.length}</b>`;
+
+  const resultsEl = document.getElementById("results");
+  resultsEl.innerHTML = "";
+
+  if (filtered.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "status-msg";
+    empty.textContent = "Không tìm thấy phím tắt nào phù hợp với từ khóa của bạn.";
+    resultsEl.appendChild(empty);
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+
+  filtered.forEach(item => {
+    const shortcutText = getValue(item, ["shortcut", "keys", "key"]);
+    const actionText = getValue(item, ["action", "name", "title"]);
+    const descText = getValue(item, ["description", "desc"]);
+    const type = item._type || "basic";
+
+    const card = document.createElement("div");
+    card.className = "card";
+    card.title = "Bấm để sao chép phím tắt";
+
+    card.addEventListener("click", () => {
+      navigator.clipboard?.writeText(shortcutText);
+      showToast(`Đã sao chép: ${shortcutText}`);
+    });
+
+    const header = document.createElement("div");
+    header.className = "card-header";
+
+    const keysEl = renderKeyCaps(shortcutText);
+
+    const badge = document.createElement("span");
+    badge.className = `badge ${type === "ribbon" ? "ribbon" : "basic"}`;
+    badge.textContent = type === "ribbon" ? "Ribbon" : "Cơ bản";
+
+    header.append(keysEl, badge);
+
+    const actionDiv = document.createElement("div");
+    actionDiv.className = "action";
+    actionDiv.textContent = actionText;
+
+    const descDiv = document.createElement("div");
+    descDiv.className = "description";
+    descDiv.textContent = descText;
+
+    card.append(header, actionDiv, descDiv);
+    fragment.appendChild(card);
+  });
+
+  resultsEl.appendChild(fragment);
+}
+
+// Sự kiện chuyển Tab Word / Excel
+document.querySelectorAll(".tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    loadAppData(btn.dataset.app);
+  });
+});
+
+// Sự kiện lọc nhóm (All / Basic / Ribbon)
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentFilter = btn.dataset.type;
+    render();
+  });
+});
+
+// Sự kiện ô tìm kiếm
+const searchInput = document.getElementById("searchInput");
+searchInput.addEventListener("input", render);
+
+document.getElementById("clearBtn").addEventListener("click", () => {
+  searchInput.value = "";
+  searchInput.focus();
+  render();
+});
+
+// Khởi động
+window.addEventListener("DOMContentLoaded", () => {
+  loadAppData("word");
+});
+</script>
 </body>
 </html>
