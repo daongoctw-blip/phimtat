@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Shortcut Master</title>
 
 <style>
+
 *{
 margin:0;
 padding:0;
@@ -19,7 +21,7 @@ padding:20px;
 }
 
 .container{
-max-width:1000px;
+max-width:1200px;
 margin:auto;
 }
 
@@ -51,11 +53,6 @@ cursor:pointer;
 border-radius:8px;
 background:#ddd;
 font-weight:bold;
-transition:.2s;
-}
-
-.tab:hover{
-opacity:.9;
 }
 
 .tab.active{
@@ -67,29 +64,45 @@ color:white;
 background:white;
 padding:15px;
 border-radius:10px;
-box-shadow:0 2px 8px rgba(0,0,0,.1);
-margin-bottom:10px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+box-shadow:0 2px 6px rgba(0,0,0,.1);
+margin-bottom:12px;
 }
 
 .shortcut{
+font-size:20px;
 font-weight:bold;
 color:#0078d4;
-font-size:18px;
+margin-bottom:6px;
 }
 
-.desc{
-color:#333;
+.action{
+font-weight:bold;
+font-size:16px;
+margin-bottom:6px;
 }
 
-.count{
-text-align:center;
+.description{
+color:#555;
+margin-bottom:8px;
+}
+
+.category{
+display:inline-block;
+padding:4px 10px;
+border-radius:20px;
+font-size:12px;
+background:#0078d4;
+color:white;
+}
+
+.counter{
 margin-bottom:15px;
 color:#666;
+font-weight:bold;
 }
+
 </style>
+
 </head>
 
 <body>
@@ -98,22 +111,32 @@ color:#666;
 
 <h1>⌨ Shortcut Master</h1>
 
-<div class="count" id="count"></div>
-
 <input
 type="text"
 id="search"
 class="search"
-placeholder="Tìm phím tắt hoặc chức năng...">
+placeholder="Tìm phím tắt hoặc chức năng..."
+>
 
 <div class="tabs">
-<button class="tab active" onclick="showData('excel',this)">
+
+<button
+class="tab active"
+onclick="switchTab('excel',this)">
 📗 Excel
 </button>
 
-<button class="tab" onclick="showData('word',this)">
+<button
+class="tab"
+onclick="switchTab('word',this)">
 📘 Word
 </button>
+
+</div>
+
+<div
+class="counter"
+id="counter">
 </div>
 
 <div id="list"></div>
@@ -122,213 +145,87 @@ placeholder="Tìm phím tắt hoặc chức năng...">
 
 <script>
 
-const shortcuts = {
-
-excel:[
-{
-key:"Ctrl + C",
-action:"Copy"
-},
-{
-key:"Ctrl + V",
-action:"Paste"
-},
-{
-key:"Ctrl + X",
-action:"Cut"
-},
-{
-key:"Ctrl + Z",
-action:"Undo"
-},
-{
-key:"Ctrl + Y",
-action:"Redo"
-},
-{
-key:"Ctrl + S",
-action:"Save"
-},
-{
-key:"Ctrl + F",
-action:"Find"
-},
-{
-key:"Ctrl + H",
-action:"Replace"
-},
-{
-key:"Ctrl + A",
-action:"Select All"
-},
-{
-key:"Ctrl + Arrow",
-action:"Di chuyển cuối vùng dữ liệu"
-},
-{
-key:"Ctrl + Shift + L",
-action:"Bật/Tắt Filter"
-},
-{
-key:"Alt + =",
-action:"Auto Sum"
-},
-{
-key:"F2",
-action:"Edit Cell"
-},
-{
-key:"F4",
-action:"Repeat Action"
-},
-{
-key:"Ctrl + ;",
-action:"Ngày hiện tại"
-},
-{
-key:"Ctrl + Shift + :",
-action:"Giờ hiện tại"
-},
-{
-key:"Ctrl + PageDown",
-action:"Sheet kế tiếp"
-},
-{
-key:"Ctrl + PageUp",
-action:"Sheet trước"
-},
-{
-key:"Ctrl + Space",
-action:"Chọn cột"
-},
-{
-key:"Shift + Space",
-action:"Chọn hàng"
-}
-],
-
-word:[
-{
-key:"Ctrl + C",
-action:"Copy"
-},
-{
-key:"Ctrl + V",
-action:"Paste"
-},
-{
-key:"Ctrl + X",
-action:"Cut"
-},
-{
-key:"Ctrl + Z",
-action:"Undo"
-},
-{
-key:"Ctrl + Y",
-action:"Redo"
-},
-{
-key:"Ctrl + S",
-action:"Save"
-},
-{
-key:"Ctrl + B",
-action:"Bold"
-},
-{
-key:"Ctrl + I",
-action:"Italic"
-},
-{
-key:"Ctrl + U",
-action:"Underline"
-},
-{
-key:"Ctrl + K",
-action:"Insert Hyperlink"
-},
-{
-key:"Ctrl + E",
-action:"Center"
-},
-{
-key:"Ctrl + L",
-action:"Align Left"
-},
-{
-key:"Ctrl + R",
-action:"Align Right"
-},
-{
-key:"Ctrl + J",
-action:"Justify"
-},
-{
-key:"Ctrl + Enter",
-action:"Page Break"
-},
-{
-key:"Ctrl + F",
-action:"Find"
-},
-{
-key:"Ctrl + H",
-action:"Replace"
-},
-{
-key:"Ctrl + A",
-action:"Select All"
-},
-{
-key:"Ctrl + P",
-action:"Print"
-},
-{
-key:"Shift + F3",
-action:"Đổi HOA/thường"
-}
-]
+let shortcuts = {
+excel:[],
+word:[]
 };
 
 let current = "excel";
 
-function showData(type,btn){
+async function loadData(){
+
+try{
+
+const excelData =
+await fetch("./data/excel-basic.json")
+.then(r=>r.json());
+
+const wordData =
+await fetch("./data/word-basic.json")
+.then(r=>r.json());
+
+shortcuts.excel = excelData;
+shortcuts.word = wordData;
+
+render();
+
+}catch(error){
+
+console.error(error);
+
+document.getElementById('list').innerHTML=`
+<h3>Lỗi đọc dữ liệu JSON</h3>
+`;
+
+}
+
+}
+
+function switchTab(type,btn){
 
 current = type;
 
 document
 .querySelectorAll('.tab')
-.forEach(tab=>{
-tab.classList.remove('active');
-});
+.forEach(t=>t.classList.remove('active'));
 
 btn.classList.add('active');
 
 render();
+
 }
 
 function render(){
 
 const keyword =
 document
-.getElementById('search')
+.getElementById("search")
 .value
 .toLowerCase();
 
 const data =
 shortcuts[current].filter(item=>
 
-item.key.toLowerCase().includes(keyword)
+(item.key || "")
+.toLowerCase()
+.includes(keyword)
 
 ||
 
-item.action.toLowerCase().includes(keyword)
+(item.action || "")
+.toLowerCase()
+.includes(keyword)
+
+||
+
+(item.description || "")
+.toLowerCase()
+.includes(keyword)
 
 );
 
-document.getElementById('count').innerHTML =
-"Tổng: " + data.length + " phím tắt";
+document.getElementById("counter").innerHTML=
+`Tổng cộng: ${data.length} phím tắt`;
 
 let html = '';
 
@@ -342,9 +239,17 @@ html += `
 ${item.key}
 </div>
 
-<div class="desc">
+<div class="action">
 ${item.action}
 </div>
+
+<div class="description">
+${item.description}
+</div>
+
+<span class="category">
+${item.category}
+</span>
 
 </div>
 
@@ -352,15 +257,15 @@ ${item.action}
 
 });
 
-document.getElementById('list').innerHTML = html;
+document.getElementById("list").innerHTML = html;
 
 }
 
 document
-.getElementById('search')
-.addEventListener('input',render);
+.getElementById("search")
+.addEventListener("input",render);
 
-render();
+loadData();
 
 </script>
 
