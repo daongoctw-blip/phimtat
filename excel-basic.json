@@ -18,28 +18,35 @@
     "type": "basic",
     "shortcut": "Ctrl + S",
     "action": "Lưu bảng tính",
-    "description": "Lưu thay đổi hiện tại của file Excel."
+    "description": "Lưu nhanh các thay đổi hiện tại của file Excel."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "F12",
     "action": "Lưu dưới dạng khác (Save As)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới."
+    "description": "Mở hộp thoại lưu file với tên mới hoặc định dạng khác."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + P",
     "action": "In bảng tính",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in."
+    "description": "Mở màn hình xem trước trang in và thiết lập in."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + W",
+    "action": "Đóng bảng tính hiện tại",
+    "description": "Đóng cửa sổ file Excel đang làm việc."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + Z",
     "action": "Hoàn tác (Undo)",
-    "description": "Hoàn tác thao tác gần nhất."
+    "description": "Hủy thao tác vừa thực hiện gần nhất."
   },
   {
     "app": "excel",
@@ -51,37 +58,58 @@
   {
     "app": "excel",
     "type": "basic",
+    "shortcut": "Ctrl + X",
+    "action": "Cắt ô / dữ liệu",
+    "description": "Cắt nội dung vùng chọn đưa vào Clipboard."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
     "shortcut": "Ctrl + C",
-    "action": "Sao chép nội dung",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard."
+    "action": "Sao chép ô / dữ liệu",
+    "description": "Sao chép vùng chọn vào Clipboard."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + V",
-    "action": "Dán nội dung",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn."
+    "action": "Dán ô / dữ liệu",
+    "description": "Dán nội dung từ Clipboard vào vị trí đang chọn."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + Alt + V",
     "action": "Dán đặc biệt (Paste Special)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng..."
+    "description": "Mở hộp thoại dán chỉ giá trị (Values), công thức, định dạng, chuyển ngang/dọc (Transpose)..."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + D",
     "action": "Điền nhanh từ ô trên xuống",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn."
+    "description": "Sao chép giá trị/công thức của ô trên cùng xuống các ô bên dưới."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + R",
     "action": "Điền nhanh từ trái sang phải",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn."
+    "description": "Sao chép giá trị/công thức của cột trái nhất sang các cột bên phải."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + E",
+    "action": "Điền tự động theo mẫu (Flash Fill)",
+    "description": "Tự động điền dữ liệu theo quy luật của các ô mẫu liền kề (tách/ghép chuỗi...)."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + A",
+    "action": "Chọn toàn bộ bảng / trang tính",
+    "description": "Chọn vùng dữ liệu hiện tại hoặc toàn bộ sheet."
   },
   {
     "app": "excel",
@@ -102,14 +130,56 @@
     "type": "basic",
     "shortcut": "Ctrl + Shift + L",
     "action": "Bật / Tắt bộ lọc (Filter)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu."
+    "description": "Thêm hoặc bỏ nút lọc mũi tên trên tiêu đề cột."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Alt + =",
     "action": "Tính tổng tự động (AutoSum)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề."
+    "description": "Chèn nhanh hàm =SUM() cho vùng số liền kề."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Alt + F1",
+    "action": "Tạo biểu đồ nhanh ngay trên sheet",
+    "description": "Tạo ngay biểu đồ cột từ vùng dữ liệu đang chọn nằm ngay trên trang tính hiện tại."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "F11",
+    "action": "Tạo biểu đồ trên sheet riêng",
+    "description": "Tạo biểu đồ mới trên một trang biểu đồ (Chart sheet) riêng biệt."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + T",
+    "action": "Tạo bảng chuẩn (Excel Table)",
+    "description": "Biến vùng dữ liệu thành bảng có định dạng và bộ lọc tự động."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + =",
+    "action": "Chèn thêm hàng / cột / ô",
+    "description": "Mở hộp thoại chèn ô, hàng hoặc cột mới."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + -",
+    "action": "Xóa hàng / cột / ô đang chọn",
+    "description": "Mở hộp thoại xóa ô, hàng hoặc cột đang chọn."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Alt + Enter",
+    "action": "Xuống dòng trong cùng một ô",
+    "description": "Tạo ngắt dòng bên trong ô Excel."
   },
   {
     "app": "excel",
@@ -128,1625 +198,155 @@
   {
     "app": "excel",
     "type": "basic",
-    "shortcut": "Alt + Enter",
-    "action": "Xuống dòng trong cùng một ô",
-    "description": "Tạo ngắt dòng bên trong ô Excel."
+    "shortcut": "Ctrl + 1",
+    "action": "Mở hộp thoại Format Cells",
+    "description": "Mở cửa sổ định dạng số, căn lề, phông chữ, viền, màu nền."
   },
   {
     "app": "excel",
     "type": "basic",
-    "shortcut": "Ctrl + 1",
-    "action": "Mở hộp thoại Format Cells",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền."
+    "shortcut": "Ctrl + B",
+    "action": "In đậm",
+    "description": "Bật hoặc tắt chữ in đậm cho ô đang chọn."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + I",
+    "action": "In nghiêng",
+    "description": "Bật hoặc tắt chữ in nghiêng cho ô đang chọn."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + U",
+    "action": "Gạch chân",
+    "description": "Bật hoặc tắt nét gạch chân cho ô đang chọn."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + ~",
+    "action": "Định dạng số General",
+    "description": "Đưa ô về định dạng số chung mặc định."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + !",
+    "action": "Định dạng số có dấu phân cách nghìn",
+    "description": "Định dạng số dạng #,##0.00."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + %",
+    "action": "Định dạng phần trăm (%)",
+    "description": "Định dạng giá trị thành phần trăm."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Shift + #",
+    "action": "Định dạng ngày (dd-mmm-yy)",
+    "description": "Định dạng ô theo kiểu ngày tháng chuẩn."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "F2",
-    "action": "Chỉnh sửa nội dung ô",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn."
+    "action": "Sửa trực tiếp nội dung ô",
+    "description": "Đưa con trỏ vào bên trong ô để sửa chữ hoặc công thức."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "F4",
     "action": "Cố định địa chỉ ô ($A$1)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức."
+    "description": "Chuyển đổi qua lại giữa tham chiếu tương đối và tuyệt đối trong công thức."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Ctrl + `",
     "action": "Hiện / Ẩn công thức",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức."
+    "description": "Chuyển giữa xem kết quả tính toán và xem biểu thức công thức."
   },
   {
     "app": "excel",
     "type": "basic",
-    "shortcut": "Ctrl + T",
-    "action": "Chuyển vùng dữ liệu thành Table",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động."
+    "shortcut": "Shift + F3",
+    "action": "Mở hộp thoại chèn hàm (Insert Function)",
+    "description": "Mở cửa sổ tìm và chèn hàm Excel."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + F",
+    "action": "Tìm kiếm trong bảng tính",
+    "description": "Mở hộp thoại tìm giá trị hoặc chuỗi ký tự."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + H",
+    "action": "Tìm kiếm và thay thế",
+    "description": "Mở hộp thoại thay thế hàng loạt nội dung trong sheet."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + K",
+    "action": "Chèn liên kết (Hyperlink)",
+    "description": "Chèn đường dẫn hoặc liên kết đến ô/sheet khác."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Shift + F2",
+    "action": "Thêm hoặc sửa ghi chú ô (Comment / Note)",
+    "description": "Mở ô ghi chú cho ô đang chọn."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + PageUp / PageDown",
+    "action": "Chuyển giữa các Sheet",
+    "description": "Chuyển nhanh sang tab sheet trước hoặc sheet sau."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Mũi tên",
+    "action": "Nhảy tới mép vùng dữ liệu",
+    "description": "Di chuyển nhanh tới ô cuối/đầu của khối dữ liệu liên tục."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + Home",
+    "action": "Về ô A1",
+    "description": "Di chuyển nhanh về đầu bảng tính."
+  },
+  {
+    "app": "excel",
+    "type": "basic",
+    "shortcut": "Ctrl + End",
+    "action": "Về ô cuối cùng có dữ liệu",
+    "description": "Di chuyển tới ô góc dưới bên phải đang có nội dung."
   },
   {
     "app": "excel",
     "type": "basic",
     "shortcut": "Alt + F11",
-    "action": "Mở trình soạn thảo VBA",
-    "description": "Mở cửa sổ lập trình VBA / Macro."
+    "action": "Mở cửa sổ VBA Editor",
+    "description": "Mở trình soạn thảo mã VBA / Macro."
   },
   {
     "app": "excel",
     "type": "basic",
-    "shortcut": "Ctrl + N [Mục 1]",
-    "action": "Tạo bảng tính mới (trong bảng dữ liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 1]",
-    "action": "Mở bảng tính có sẵn (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 1]",
-    "action": "Lưu bảng tính (trong bảng dữ liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 1]",
-    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 1]",
-    "action": "In bảng tính (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 1]",
-    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 1]",
-    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 1]",
-    "action": "Sao chép nội dung (trong bảng dữ liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 1]",
-    "action": "Dán nội dung (trong bảng dữ liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 1]",
-    "action": "Dán đặc biệt (Paste Special) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 1]",
-    "action": "Điền nhanh từ ô trên xuống (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 1]",
-    "action": "Điền nhanh từ trái sang phải (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 1]",
-    "action": "Chọn toàn bộ cột (trong bảng dữ liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 1]",
-    "action": "Chọn toàn bộ hàng (trong bảng dữ liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 1]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong bảng dữ liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 1]",
-    "action": "Tính tổng tự động (AutoSum) (trong bảng dữ liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 1]",
-    "action": "Chèn ngày hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 1]",
-    "action": "Chèn giờ hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 1]",
-    "action": "Xuống dòng trong cùng một ô (trong bảng dữ liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 1]",
-    "action": "Mở hộp thoại Format Cells (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 1]",
-    "action": "Chỉnh sửa nội dung ô (trong bảng dữ liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 1]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong bảng dữ liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 1]",
-    "action": "Hiện / Ẩn công thức (trong bảng dữ liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 1]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong bảng dữ liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 1]",
-    "action": "Mở trình soạn thảo VBA (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 2]",
-    "action": "Tạo bảng tính mới (khi chỉnh sửa nhanh)",
-    "description": "Mở nhanh một file Workbook trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 2]",
-    "action": "Mở bảng tính có sẵn (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 2]",
-    "action": "Lưu bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 2]",
-    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 2]",
-    "action": "In bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 2]",
-    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
-    "description": "Hoàn tác thao tác gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 2]",
-    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 2]",
-    "action": "Sao chép nội dung (khi chỉnh sửa nhanh)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 2]",
-    "action": "Dán nội dung (khi chỉnh sửa nhanh)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 2]",
-    "action": "Dán đặc biệt (Paste Special) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 2]",
-    "action": "Điền nhanh từ ô trên xuống (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 2]",
-    "action": "Điền nhanh từ trái sang phải (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 2]",
-    "action": "Chọn toàn bộ cột (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 2]",
-    "action": "Chọn toàn bộ hàng (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 2]",
-    "action": "Bật / Tắt bộ lọc (Filter) (khi chỉnh sửa nhanh)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 2]",
-    "action": "Tính tổng tự động (AutoSum) (khi chỉnh sửa nhanh)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 2]",
-    "action": "Chèn ngày hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 2]",
-    "action": "Chèn giờ hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 2]",
-    "action": "Xuống dòng trong cùng một ô (khi chỉnh sửa nhanh)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 2]",
-    "action": "Mở hộp thoại Format Cells (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 2]",
-    "action": "Chỉnh sửa nội dung ô (khi chỉnh sửa nhanh)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 2]",
-    "action": "Cố định địa chỉ ô ($A$1) (khi chỉnh sửa nhanh)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 2]",
-    "action": "Hiện / Ẩn công thức (khi chỉnh sửa nhanh)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 2]",
-    "action": "Chuyển vùng dữ liệu thành Table (khi chỉnh sửa nhanh)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 2]",
-    "action": "Mở trình soạn thảo VBA (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 3]",
-    "action": "Tạo bảng tính mới (trong chuẩn hóa tài liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 3]",
-    "action": "Mở bảng tính có sẵn (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 3]",
-    "action": "Lưu bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 3]",
-    "action": "Lưu dưới dạng khác (Save As) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 3]",
-    "action": "In bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 3]",
-    "action": "Hoàn tác (Undo) (trong chuẩn hóa tài liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 3]",
-    "action": "Làm lại (Redo) (trong chuẩn hóa tài liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 3]",
-    "action": "Sao chép nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 3]",
-    "action": "Dán nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 3]",
-    "action": "Dán đặc biệt (Paste Special) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 3]",
-    "action": "Điền nhanh từ ô trên xuống (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 3]",
-    "action": "Điền nhanh từ trái sang phải (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 3]",
-    "action": "Chọn toàn bộ cột (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 3]",
-    "action": "Chọn toàn bộ hàng (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 3]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong chuẩn hóa tài liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 3]",
-    "action": "Tính tổng tự động (AutoSum) (trong chuẩn hóa tài liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 3]",
-    "action": "Chèn ngày hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 3]",
-    "action": "Chèn giờ hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 3]",
-    "action": "Xuống dòng trong cùng một ô (trong chuẩn hóa tài liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 3]",
-    "action": "Mở hộp thoại Format Cells (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 3]",
-    "action": "Chỉnh sửa nội dung ô (trong chuẩn hóa tài liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 3]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong chuẩn hóa tài liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 3]",
-    "action": "Hiện / Ẩn công thức (trong chuẩn hóa tài liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 3]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong chuẩn hóa tài liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 3]",
-    "action": "Mở trình soạn thảo VBA (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 4]",
-    "action": "Tạo bảng tính mới (trong bảng dữ liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 4]",
-    "action": "Mở bảng tính có sẵn (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 4]",
-    "action": "Lưu bảng tính (trong bảng dữ liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 4]",
-    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 4]",
-    "action": "In bảng tính (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 4]",
-    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 4]",
-    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 4]",
-    "action": "Sao chép nội dung (trong bảng dữ liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 4]",
-    "action": "Dán nội dung (trong bảng dữ liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 4]",
-    "action": "Dán đặc biệt (Paste Special) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 4]",
-    "action": "Điền nhanh từ ô trên xuống (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 4]",
-    "action": "Điền nhanh từ trái sang phải (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 4]",
-    "action": "Chọn toàn bộ cột (trong bảng dữ liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 4]",
-    "action": "Chọn toàn bộ hàng (trong bảng dữ liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 4]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong bảng dữ liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 4]",
-    "action": "Tính tổng tự động (AutoSum) (trong bảng dữ liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 4]",
-    "action": "Chèn ngày hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 4]",
-    "action": "Chèn giờ hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 4]",
-    "action": "Xuống dòng trong cùng một ô (trong bảng dữ liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 4]",
-    "action": "Mở hộp thoại Format Cells (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 4]",
-    "action": "Chỉnh sửa nội dung ô (trong bảng dữ liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 4]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong bảng dữ liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 4]",
-    "action": "Hiện / Ẩn công thức (trong bảng dữ liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 4]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong bảng dữ liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 4]",
-    "action": "Mở trình soạn thảo VBA (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 5]",
-    "action": "Tạo bảng tính mới (khi chỉnh sửa nhanh)",
-    "description": "Mở nhanh một file Workbook trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 5]",
-    "action": "Mở bảng tính có sẵn (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 5]",
-    "action": "Lưu bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 5]",
-    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 5]",
-    "action": "In bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 5]",
-    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
-    "description": "Hoàn tác thao tác gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 5]",
-    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 5]",
-    "action": "Sao chép nội dung (khi chỉnh sửa nhanh)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 5]",
-    "action": "Dán nội dung (khi chỉnh sửa nhanh)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 5]",
-    "action": "Dán đặc biệt (Paste Special) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 5]",
-    "action": "Điền nhanh từ ô trên xuống (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 5]",
-    "action": "Điền nhanh từ trái sang phải (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 5]",
-    "action": "Chọn toàn bộ cột (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 5]",
-    "action": "Chọn toàn bộ hàng (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 5]",
-    "action": "Bật / Tắt bộ lọc (Filter) (khi chỉnh sửa nhanh)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 5]",
-    "action": "Tính tổng tự động (AutoSum) (khi chỉnh sửa nhanh)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 5]",
-    "action": "Chèn ngày hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 5]",
-    "action": "Chèn giờ hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 5]",
-    "action": "Xuống dòng trong cùng một ô (khi chỉnh sửa nhanh)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 5]",
-    "action": "Mở hộp thoại Format Cells (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 5]",
-    "action": "Chỉnh sửa nội dung ô (khi chỉnh sửa nhanh)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 5]",
-    "action": "Cố định địa chỉ ô ($A$1) (khi chỉnh sửa nhanh)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 5]",
-    "action": "Hiện / Ẩn công thức (khi chỉnh sửa nhanh)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 5]",
-    "action": "Chuyển vùng dữ liệu thành Table (khi chỉnh sửa nhanh)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 5]",
-    "action": "Mở trình soạn thảo VBA (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 6]",
-    "action": "Tạo bảng tính mới (trong chuẩn hóa tài liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 6]",
-    "action": "Mở bảng tính có sẵn (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 6]",
-    "action": "Lưu bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 6]",
-    "action": "Lưu dưới dạng khác (Save As) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 6]",
-    "action": "In bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 6]",
-    "action": "Hoàn tác (Undo) (trong chuẩn hóa tài liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 6]",
-    "action": "Làm lại (Redo) (trong chuẩn hóa tài liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 6]",
-    "action": "Sao chép nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 6]",
-    "action": "Dán nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 6]",
-    "action": "Dán đặc biệt (Paste Special) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 6]",
-    "action": "Điền nhanh từ ô trên xuống (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 6]",
-    "action": "Điền nhanh từ trái sang phải (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 6]",
-    "action": "Chọn toàn bộ cột (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 6]",
-    "action": "Chọn toàn bộ hàng (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 6]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong chuẩn hóa tài liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 6]",
-    "action": "Tính tổng tự động (AutoSum) (trong chuẩn hóa tài liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 6]",
-    "action": "Chèn ngày hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 6]",
-    "action": "Chèn giờ hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 6]",
-    "action": "Xuống dòng trong cùng một ô (trong chuẩn hóa tài liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 6]",
-    "action": "Mở hộp thoại Format Cells (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 6]",
-    "action": "Chỉnh sửa nội dung ô (trong chuẩn hóa tài liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 6]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong chuẩn hóa tài liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 6]",
-    "action": "Hiện / Ẩn công thức (trong chuẩn hóa tài liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 6]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong chuẩn hóa tài liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 6]",
-    "action": "Mở trình soạn thảo VBA (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 7]",
-    "action": "Tạo bảng tính mới (trong bảng dữ liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 7]",
-    "action": "Mở bảng tính có sẵn (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 7]",
-    "action": "Lưu bảng tính (trong bảng dữ liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 7]",
-    "action": "Lưu dưới dạng khác (Save As) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 7]",
-    "action": "In bảng tính (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 7]",
-    "action": "Hoàn tác (Undo) (trong bảng dữ liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 7]",
-    "action": "Làm lại (Redo) (trong bảng dữ liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 7]",
-    "action": "Sao chép nội dung (trong bảng dữ liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 7]",
-    "action": "Dán nội dung (trong bảng dữ liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 7]",
-    "action": "Dán đặc biệt (Paste Special) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 7]",
-    "action": "Điền nhanh từ ô trên xuống (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 7]",
-    "action": "Điền nhanh từ trái sang phải (trong bảng dữ liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 7]",
-    "action": "Chọn toàn bộ cột (trong bảng dữ liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 7]",
-    "action": "Chọn toàn bộ hàng (trong bảng dữ liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 7]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong bảng dữ liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 7]",
-    "action": "Tính tổng tự động (AutoSum) (trong bảng dữ liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 7]",
-    "action": "Chèn ngày hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 7]",
-    "action": "Chèn giờ hiện tại (trong bảng dữ liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 7]",
-    "action": "Xuống dòng trong cùng một ô (trong bảng dữ liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 7]",
-    "action": "Mở hộp thoại Format Cells (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 7]",
-    "action": "Chỉnh sửa nội dung ô (trong bảng dữ liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 7]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong bảng dữ liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 7]",
-    "action": "Hiện / Ẩn công thức (trong bảng dữ liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 7]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong bảng dữ liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 7]",
-    "action": "Mở trình soạn thảo VBA (trong bảng dữ liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 8]",
-    "action": "Tạo bảng tính mới (khi chỉnh sửa nhanh)",
-    "description": "Mở nhanh một file Workbook trống mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 8]",
-    "action": "Mở bảng tính có sẵn (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 8]",
-    "action": "Lưu bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 8]",
-    "action": "Lưu dưới dạng khác (Save As) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 8]",
-    "action": "In bảng tính (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 8]",
-    "action": "Hoàn tác (Undo) (khi chỉnh sửa nhanh)",
-    "description": "Hoàn tác thao tác gần nhất. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 8]",
-    "action": "Làm lại (Redo) (khi chỉnh sửa nhanh)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 8]",
-    "action": "Sao chép nội dung (khi chỉnh sửa nhanh)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 8]",
-    "action": "Dán nội dung (khi chỉnh sửa nhanh)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 8]",
-    "action": "Dán đặc biệt (Paste Special) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 8]",
-    "action": "Điền nhanh từ ô trên xuống (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 8]",
-    "action": "Điền nhanh từ trái sang phải (khi chỉnh sửa nhanh)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 8]",
-    "action": "Chọn toàn bộ cột (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 8]",
-    "action": "Chọn toàn bộ hàng (khi chỉnh sửa nhanh)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 8]",
-    "action": "Bật / Tắt bộ lọc (Filter) (khi chỉnh sửa nhanh)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 8]",
-    "action": "Tính tổng tự động (AutoSum) (khi chỉnh sửa nhanh)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 8]",
-    "action": "Chèn ngày hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 8]",
-    "action": "Chèn giờ hiện tại (khi chỉnh sửa nhanh)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 8]",
-    "action": "Xuống dòng trong cùng một ô (khi chỉnh sửa nhanh)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 8]",
-    "action": "Mở hộp thoại Format Cells (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 8]",
-    "action": "Chỉnh sửa nội dung ô (khi chỉnh sửa nhanh)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 8]",
-    "action": "Cố định địa chỉ ô ($A$1) (khi chỉnh sửa nhanh)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 8]",
-    "action": "Hiện / Ẩn công thức (khi chỉnh sửa nhanh)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 8]",
-    "action": "Chuyển vùng dữ liệu thành Table (khi chỉnh sửa nhanh)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 8]",
-    "action": "Mở trình soạn thảo VBA (khi chỉnh sửa nhanh)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + N [Mục 9]",
-    "action": "Tạo bảng tính mới (trong chuẩn hóa tài liệu)",
-    "description": "Mở nhanh một file Workbook trống mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + O [Mục 9]",
-    "action": "Mở bảng tính có sẵn (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + S [Mục 9]",
-    "action": "Lưu bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Lưu thay đổi hiện tại của file Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F12 [Mục 9]",
-    "action": "Lưu dưới dạng khác (Save As) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại lưu file Excel với tên hoặc định dạng mới. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + P [Mục 9]",
-    "action": "In bảng tính (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ xem trước trang in và thiết lập in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Z [Mục 9]",
-    "action": "Hoàn tác (Undo) (trong chuẩn hóa tài liệu)",
-    "description": "Hoàn tác thao tác gần nhất. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Y [Mục 9]",
-    "action": "Làm lại (Redo) (trong chuẩn hóa tài liệu)",
-    "description": "Thực hiện lại thao tác vừa bị hoàn tác. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + C [Mục 9]",
-    "action": "Sao chép nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép dữ liệu và định dạng vào Clipboard. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + V [Mục 9]",
-    "action": "Dán nội dung (trong chuẩn hóa tài liệu)",
-    "description": "Dán dữ liệu từ Clipboard vào vị trí đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Alt + V [Mục 9]",
-    "action": "Dán đặc biệt (Paste Special) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại dán giá trị, công thức, định dạng... Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + D [Mục 9]",
-    "action": "Điền nhanh từ ô trên xuống (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của ô trên cùng vào vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + R [Mục 9]",
-    "action": "Điền nhanh từ trái sang phải (trong chuẩn hóa tài liệu)",
-    "description": "Sao chép giá trị/công thức của cột trái nhất sang vùng chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Space [Mục 9]",
-    "action": "Chọn toàn bộ cột (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả cột chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Shift + Space [Mục 9]",
-    "action": "Chọn toàn bộ hàng (trong chuẩn hóa tài liệu)",
-    "description": "Bôi đen cả hàng chứa ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + L [Mục 9]",
-    "action": "Bật / Tắt bộ lọc (Filter) (trong chuẩn hóa tài liệu)",
-    "description": "Thêm hoặc bỏ bộ lọc mũi tên trên vùng dữ liệu. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + = [Mục 9]",
-    "action": "Tính tổng tự động (AutoSum) (trong chuẩn hóa tài liệu)",
-    "description": "Chèn nhanh hàm =SUM() cho các ô số liền kề. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ; [Mục 9]",
-    "action": "Chèn ngày hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh ngày hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + Shift + : [Mục 9]",
-    "action": "Chèn giờ hiện tại (trong chuẩn hóa tài liệu)",
-    "description": "Điền nhanh giờ hệ thống vào ô. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + Enter [Mục 9]",
-    "action": "Xuống dòng trong cùng một ô (trong chuẩn hóa tài liệu)",
-    "description": "Tạo ngắt dòng bên trong ô Excel. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + 1 [Mục 9]",
-    "action": "Mở hộp thoại Format Cells (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ định dạng số, căn lề, phông, viền, nền. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F2 [Mục 9]",
-    "action": "Chỉnh sửa nội dung ô (trong chuẩn hóa tài liệu)",
-    "description": "Mở chế độ sửa trực tiếp nội dung bên trong ô đang chọn. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "F4 [Mục 9]",
-    "action": "Cố định địa chỉ ô ($A$1) (trong chuẩn hóa tài liệu)",
-    "description": "Đổi tham chiếu tương đối/tuyệt đối trong công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + ` [Mục 9]",
-    "action": "Hiện / Ẩn công thức (trong chuẩn hóa tài liệu)",
-    "description": "Chuyển đổi giữa xem kết quả và xem biểu thức công thức. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Ctrl + T [Mục 9]",
-    "action": "Chuyển vùng dữ liệu thành Table (trong chuẩn hóa tài liệu)",
-    "description": "Tạo bảng Excel chuẩn có định dạng và lọc tự động. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "excel",
-    "type": "basic",
-    "shortcut": "Alt + F11 [Mục 9]",
-    "action": "Mở trình soạn thảo VBA (trong chuẩn hóa tài liệu)",
-    "description": "Mở cửa sổ lập trình VBA / Macro. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
+    "shortcut": "Alt + F8",
+    "action": "Mở danh sách Macro",
+    "description": "Mở cửa sổ chạy hoặc quản lý Macro."
   }
 ]

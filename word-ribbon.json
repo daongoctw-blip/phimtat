@@ -4,56 +4,84 @@
     "type": "ribbon",
     "shortcut": "Alt + H",
     "action": "Mở tab Home",
-    "description": "Kích hoạt các phím tắt trên thẻ Home."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Home."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + N",
     "action": "Mở tab Insert",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Insert."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + G",
     "action": "Mở tab Design",
-    "description": "Kích hoạt các phím tắt trên thẻ Design."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Design."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + P",
     "action": "Mở tab Layout",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Layout."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + S",
     "action": "Mở tab References",
-    "description": "Kích hoạt các phím tắt trên thẻ References."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ References."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + M",
     "action": "Mở tab Mailings",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Mailings."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + R",
     "action": "Mở tab Review",
-    "description": "Kích hoạt các phím tắt trên thẻ Review."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ Review."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + W",
     "action": "Mở tab View",
-    "description": "Kích hoạt các phím tắt trên thẻ View."
+    "description": "Hiển thị phím tắt của các lệnh trên thẻ View."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + H, FC",
+    "action": "Đổi màu chữ (Font Color)",
+    "description": "Mở bảng chọn màu chữ trên thẻ Home."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + H, I",
+    "action": "Tô màu nền chữ (Text Highlight Color)",
+    "description": "Mở bảng bút highlight đánh dấu đoạn chữ."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + H, SH",
+    "action": "Tô nền đoạn văn (Shading)",
+    "description": "Đổ màu nền cho đoạn văn hoặc ô bảng đang chọn."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + H, B",
+    "action": "Kẻ khung / viền (Borders)",
+    "description": "Mở menu kẻ viền cho đoạn văn hoặc bảng."
   },
   {
     "app": "word",
@@ -67,35 +95,126 @@
     "type": "ribbon",
     "shortcut": "Alt + N, P",
     "action": "Chèn hình ảnh (Pictures)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị."
+    "description": "Mở hộp thoại chèn ảnh từ máy tính."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, SH",
+    "action": "Chèn hình khối (Shapes)",
+    "description": "Mở danh sách hình mũi tên, ô vuông, đường thẳng, hộp thoại..."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, C",
+    "action": "Chèn biểu đồ (Chart)",
+    "description": "Mở hộp thoại chọn loại biểu đồ để chèn vào Word."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, H",
+    "action": "Chèn Header",
+    "description": "Mở vùng đầu trang để chỉnh sửa."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, O",
+    "action": "Chèn Footer",
+    "description": "Mở vùng chân trang để chỉnh sửa."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, NU",
+    "action": "Chèn số trang (Page Number)",
+    "description": "Mở menu chọn vị trí đánh số trang."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, TX",
+    "action": "Chèn Text Box",
+    "description": "Chèn khung hộp văn bản độc lập."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + N, U",
+    "action": "Chèn ký hiệu (Symbol)",
+    "description": "Mở hộp thoại Symbol để chọn ký tự đặc biệt, ô vuông, dấu tích..."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + P, M",
     "action": "Chỉnh lề trang (Margins)",
-    "description": "Mở menu chọn lề trang in."
+    "description": "Mở menu chọn lề trang in (Normal, Narrow, Wide...)."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + P, O",
     "action": "Đổi hướng giấy (Orientation)",
-    "description": "Chọn khổ giấy dọc hoặc ngang."
+    "description": "Chọn khổ giấy dọc (Portrait) hoặc ngang (Landscape)."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + P, SZ",
+    "action": "Chọn khổ giấy (Size)",
+    "description": "Chọn khổ A4, Letter, A3... cho trang tài liệu."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + P, J",
+    "action": "Chia cột văn bản (Columns)",
+    "description": "Chia đoạn hoặc tài liệu thành 1, 2, 3 cột hoặc nhiều hơn."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + P, B",
+    "action": "Ngắt trang / Ngắt mục (Breaks)",
+    "description": "Mở menu chọn Page Break hoặc Section Break."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + P, LN",
+    "action": "Đánh số dòng (Line Numbers)",
+    "description": "Bật hoặc tắt đánh số thứ tự từng dòng."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + S, T",
+    "action": "Chèn mục lục (Table of Contents)",
+    "description": "Mở menu tạo mục lục tự động từ các Heading."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + R, C",
-    "action": "Thêm bình luận mới",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review."
+    "action": "Thêm bình luận mới (New Comment)",
+    "description": "Tạo khung ghi chú/bình luận tại vị trí con trỏ."
   },
   {
     "app": "word",
     "type": "ribbon",
     "shortcut": "Alt + R, E",
     "action": "Bật / Tắt Track Changes",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi."
+    "description": "Bật hoặc tắt chế độ theo dõi chỉnh sửa."
+  },
+  {
+    "app": "word",
+    "type": "ribbon",
+    "shortcut": "Alt + R, A",
+    "action": "Chấp nhận thay đổi (Accept)",
+    "description": "Chấp nhận các chỉnh sửa đang được theo dõi."
   },
   {
     "app": "word",
@@ -107,1646 +226,15 @@
   {
     "app": "word",
     "type": "ribbon",
-    "shortcut": "Alt + H [Mục 1]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+    "shortcut": "Alt + W, G",
+    "action": "Hiện / Ẩn lưới căn chỉnh (Gridlines)",
+    "description": "Bật hoặc tắt đường lưới hỗ trợ căn chỉnh đối tượng."
   },
   {
     "app": "word",
     "type": "ribbon",
-    "shortcut": "Alt + N [Mục 1]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 1]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 1]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 1]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 1]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 1]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 1]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 1]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 1]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 1]",
-    "action": "Chỉnh lề trang (Margins) (trong bảng dữ liệu)",
-    "description": "Mở menu chọn lề trang in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 1]",
-    "action": "Đổi hướng giấy (Orientation) (trong bảng dữ liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 1]",
-    "action": "Thêm bình luận mới (trong bảng dữ liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 1]",
-    "action": "Bật / Tắt Track Changes (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 1]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 2]",
-    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 2]",
-    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 2]",
-    "action": "Mở tab Design (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 2]",
-    "action": "Mở tab Layout (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 2]",
-    "action": "Mở tab References (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 2]",
-    "action": "Mở tab Mailings (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 2]",
-    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 2]",
-    "action": "Mở tab View (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 2]",
-    "action": "Chèn bảng (Table) (khi chỉnh sửa nhanh)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 2]",
-    "action": "Chèn hình ảnh (Pictures) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 2]",
-    "action": "Chỉnh lề trang (Margins) (khi chỉnh sửa nhanh)",
-    "description": "Mở menu chọn lề trang in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 2]",
-    "action": "Đổi hướng giấy (Orientation) (khi chỉnh sửa nhanh)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 2]",
-    "action": "Thêm bình luận mới (khi chỉnh sửa nhanh)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 2]",
-    "action": "Bật / Tắt Track Changes (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 2]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 3]",
-    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 3]",
-    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 3]",
-    "action": "Mở tab Design (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 3]",
-    "action": "Mở tab Layout (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 3]",
-    "action": "Mở tab References (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 3]",
-    "action": "Mở tab Mailings (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 3]",
-    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 3]",
-    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 3]",
-    "action": "Chèn bảng (Table) (trong chuẩn hóa tài liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 3]",
-    "action": "Chèn hình ảnh (Pictures) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 3]",
-    "action": "Chỉnh lề trang (Margins) (trong chuẩn hóa tài liệu)",
-    "description": "Mở menu chọn lề trang in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 3]",
-    "action": "Đổi hướng giấy (Orientation) (trong chuẩn hóa tài liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 3]",
-    "action": "Thêm bình luận mới (trong chuẩn hóa tài liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 3]",
-    "action": "Bật / Tắt Track Changes (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 3]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 4]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 4]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 4]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 4]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 4]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 4]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 4]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 4]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 4]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 4]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 4]",
-    "action": "Chỉnh lề trang (Margins) (trong bảng dữ liệu)",
-    "description": "Mở menu chọn lề trang in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 4]",
-    "action": "Đổi hướng giấy (Orientation) (trong bảng dữ liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 4]",
-    "action": "Thêm bình luận mới (trong bảng dữ liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 4]",
-    "action": "Bật / Tắt Track Changes (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 4]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 5]",
-    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 5]",
-    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 5]",
-    "action": "Mở tab Design (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 5]",
-    "action": "Mở tab Layout (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 5]",
-    "action": "Mở tab References (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 5]",
-    "action": "Mở tab Mailings (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 5]",
-    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 5]",
-    "action": "Mở tab View (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 5]",
-    "action": "Chèn bảng (Table) (khi chỉnh sửa nhanh)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 5]",
-    "action": "Chèn hình ảnh (Pictures) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 5]",
-    "action": "Chỉnh lề trang (Margins) (khi chỉnh sửa nhanh)",
-    "description": "Mở menu chọn lề trang in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 5]",
-    "action": "Đổi hướng giấy (Orientation) (khi chỉnh sửa nhanh)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 5]",
-    "action": "Thêm bình luận mới (khi chỉnh sửa nhanh)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 5]",
-    "action": "Bật / Tắt Track Changes (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 5]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 6]",
-    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 6]",
-    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 6]",
-    "action": "Mở tab Design (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 6]",
-    "action": "Mở tab Layout (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 6]",
-    "action": "Mở tab References (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 6]",
-    "action": "Mở tab Mailings (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 6]",
-    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 6]",
-    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 6]",
-    "action": "Chèn bảng (Table) (trong chuẩn hóa tài liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 6]",
-    "action": "Chèn hình ảnh (Pictures) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 6]",
-    "action": "Chỉnh lề trang (Margins) (trong chuẩn hóa tài liệu)",
-    "description": "Mở menu chọn lề trang in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 6]",
-    "action": "Đổi hướng giấy (Orientation) (trong chuẩn hóa tài liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 6]",
-    "action": "Thêm bình luận mới (trong chuẩn hóa tài liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 6]",
-    "action": "Bật / Tắt Track Changes (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 6]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 7]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 7]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 7]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 7]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 7]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 7]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 7]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 7]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 7]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 7]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 7]",
-    "action": "Chỉnh lề trang (Margins) (trong bảng dữ liệu)",
-    "description": "Mở menu chọn lề trang in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 7]",
-    "action": "Đổi hướng giấy (Orientation) (trong bảng dữ liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 7]",
-    "action": "Thêm bình luận mới (trong bảng dữ liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 7]",
-    "action": "Bật / Tắt Track Changes (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 7]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 8]",
-    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 8]",
-    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 8]",
-    "action": "Mở tab Design (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 8]",
-    "action": "Mở tab Layout (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 8]",
-    "action": "Mở tab References (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 8]",
-    "action": "Mở tab Mailings (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 8]",
-    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 8]",
-    "action": "Mở tab View (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 8]",
-    "action": "Chèn bảng (Table) (khi chỉnh sửa nhanh)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 8]",
-    "action": "Chèn hình ảnh (Pictures) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 8]",
-    "action": "Chỉnh lề trang (Margins) (khi chỉnh sửa nhanh)",
-    "description": "Mở menu chọn lề trang in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 8]",
-    "action": "Đổi hướng giấy (Orientation) (khi chỉnh sửa nhanh)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 8]",
-    "action": "Thêm bình luận mới (khi chỉnh sửa nhanh)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 8]",
-    "action": "Bật / Tắt Track Changes (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 8]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 9]",
-    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 9]",
-    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 9]",
-    "action": "Mở tab Design (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 9]",
-    "action": "Mở tab Layout (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 9]",
-    "action": "Mở tab References (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 9]",
-    "action": "Mở tab Mailings (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 9]",
-    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 9]",
-    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 9]",
-    "action": "Chèn bảng (Table) (trong chuẩn hóa tài liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 9]",
-    "action": "Chèn hình ảnh (Pictures) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 9]",
-    "action": "Chỉnh lề trang (Margins) (trong chuẩn hóa tài liệu)",
-    "description": "Mở menu chọn lề trang in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 9]",
-    "action": "Đổi hướng giấy (Orientation) (trong chuẩn hóa tài liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 9]",
-    "action": "Thêm bình luận mới (trong chuẩn hóa tài liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 9]",
-    "action": "Bật / Tắt Track Changes (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 9]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 10]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 10]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 10]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 10]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 10]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 10]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 10]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 10]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 10]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 10]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 10]",
-    "action": "Chỉnh lề trang (Margins) (trong bảng dữ liệu)",
-    "description": "Mở menu chọn lề trang in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 10]",
-    "action": "Đổi hướng giấy (Orientation) (trong bảng dữ liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 10]",
-    "action": "Thêm bình luận mới (trong bảng dữ liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 10]",
-    "action": "Bật / Tắt Track Changes (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 10]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 11]",
-    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 11]",
-    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 11]",
-    "action": "Mở tab Design (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 11]",
-    "action": "Mở tab Layout (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 11]",
-    "action": "Mở tab References (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 11]",
-    "action": "Mở tab Mailings (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 11]",
-    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 11]",
-    "action": "Mở tab View (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 11]",
-    "action": "Chèn bảng (Table) (khi chỉnh sửa nhanh)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 11]",
-    "action": "Chèn hình ảnh (Pictures) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 11]",
-    "action": "Chỉnh lề trang (Margins) (khi chỉnh sửa nhanh)",
-    "description": "Mở menu chọn lề trang in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 11]",
-    "action": "Đổi hướng giấy (Orientation) (khi chỉnh sửa nhanh)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 11]",
-    "action": "Thêm bình luận mới (khi chỉnh sửa nhanh)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 11]",
-    "action": "Bật / Tắt Track Changes (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 11]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 12]",
-    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 12]",
-    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 12]",
-    "action": "Mở tab Design (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 12]",
-    "action": "Mở tab Layout (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 12]",
-    "action": "Mở tab References (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 12]",
-    "action": "Mở tab Mailings (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 12]",
-    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 12]",
-    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 12]",
-    "action": "Chèn bảng (Table) (trong chuẩn hóa tài liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 12]",
-    "action": "Chèn hình ảnh (Pictures) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 12]",
-    "action": "Chỉnh lề trang (Margins) (trong chuẩn hóa tài liệu)",
-    "description": "Mở menu chọn lề trang in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 12]",
-    "action": "Đổi hướng giấy (Orientation) (trong chuẩn hóa tài liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 12]",
-    "action": "Thêm bình luận mới (trong chuẩn hóa tài liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 12]",
-    "action": "Bật / Tắt Track Changes (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 12]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 13]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 13]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 13]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 13]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 13]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 13]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 13]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 13]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 13]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 13]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 13]",
-    "action": "Chỉnh lề trang (Margins) (trong bảng dữ liệu)",
-    "description": "Mở menu chọn lề trang in. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 13]",
-    "action": "Đổi hướng giấy (Orientation) (trong bảng dữ liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 13]",
-    "action": "Thêm bình luận mới (trong bảng dữ liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 13]",
-    "action": "Bật / Tắt Track Changes (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 13]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong bảng dữ liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 14]",
-    "action": "Mở tab Home (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 14]",
-    "action": "Mở tab Insert (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 14]",
-    "action": "Mở tab Design (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 14]",
-    "action": "Mở tab Layout (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 14]",
-    "action": "Mở tab References (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 14]",
-    "action": "Mở tab Mailings (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 14]",
-    "action": "Mở tab Review (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 14]",
-    "action": "Mở tab View (khi chỉnh sửa nhanh)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 14]",
-    "action": "Chèn bảng (Table) (khi chỉnh sửa nhanh)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 14]",
-    "action": "Chèn hình ảnh (Pictures) (khi chỉnh sửa nhanh)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 14]",
-    "action": "Chỉnh lề trang (Margins) (khi chỉnh sửa nhanh)",
-    "description": "Mở menu chọn lề trang in. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 14]",
-    "action": "Đổi hướng giấy (Orientation) (khi chỉnh sửa nhanh)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 14]",
-    "action": "Thêm bình luận mới (khi chỉnh sửa nhanh)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 14]",
-    "action": "Bật / Tắt Track Changes (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 14]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (khi chỉnh sửa nhanh)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Giúp thao tác nhanh mà không cần dùng chuột."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 15]",
-    "action": "Mở tab Home (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 15]",
-    "action": "Mở tab Insert (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 15]",
-    "action": "Mở tab Design (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 15]",
-    "action": "Mở tab Layout (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 15]",
-    "action": "Mở tab References (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 15]",
-    "action": "Mở tab Mailings (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 15]",
-    "action": "Mở tab Review (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 15]",
-    "action": "Mở tab View (trong chuẩn hóa tài liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 15]",
-    "action": "Chèn bảng (Table) (trong chuẩn hóa tài liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 15]",
-    "action": "Chèn hình ảnh (Pictures) (trong chuẩn hóa tài liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, M [Mục 15]",
-    "action": "Chỉnh lề trang (Margins) (trong chuẩn hóa tài liệu)",
-    "description": "Mở menu chọn lề trang in. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P, O [Mục 15]",
-    "action": "Đổi hướng giấy (Orientation) (trong chuẩn hóa tài liệu)",
-    "description": "Chọn khổ giấy dọc hoặc ngang. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, C [Mục 15]",
-    "action": "Thêm bình luận mới (trong chuẩn hóa tài liệu)",
-    "description": "Tạo comment tại vị trí con trỏ trên thẻ Review. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R, E [Mục 15]",
-    "action": "Bật / Tắt Track Changes (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt chế độ ghi nhận thay đổi. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W, R [Mục 15]",
-    "action": "Hiện / Ẩn thước kẻ (Ruler) (trong chuẩn hóa tài liệu)",
-    "description": "Bật hoặc tắt thanh thước đo ngang và dọc. Phù hợp khi xử lý tài liệu hoặc bảng biểu đồng nhất."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + H [Mục 16]",
-    "action": "Mở tab Home (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Home. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N [Mục 16]",
-    "action": "Mở tab Insert (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Insert. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + G [Mục 16]",
-    "action": "Mở tab Design (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Design. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + P [Mục 16]",
-    "action": "Mở tab Layout (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Layout. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + S [Mục 16]",
-    "action": "Mở tab References (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ References. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + M [Mục 16]",
-    "action": "Mở tab Mailings (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Mailings. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + R [Mục 16]",
-    "action": "Mở tab Review (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ Review. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + W [Mục 16]",
-    "action": "Mở tab View (trong bảng dữ liệu)",
-    "description": "Kích hoạt các phím tắt trên thẻ View. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, T [Mục 16]",
-    "action": "Chèn bảng (Table) (trong bảng dữ liệu)",
-    "description": "Mở lưới chọn số hàng và cột để chèn bảng. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
-  },
-  {
-    "app": "word",
-    "type": "ribbon",
-    "shortcut": "Alt + N, P [Mục 16]",
-    "action": "Chèn hình ảnh (Pictures) (trong bảng dữ liệu)",
-    "description": "Mở hộp thoại chọn ảnh từ thiết bị. Áp dụng nhanh khi đang làm việc trong vùng dữ liệu hoặc bảng."
+    "shortcut": "Alt + W, Q",
+    "action": "Phóng to / Thu nhỏ (Zoom)",
+    "description": "Mở hộp thoại thiết lập tỷ lệ phóng to/thu nhỏ trang."
   }
 ]
