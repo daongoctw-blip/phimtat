@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "id":1,
+    "key":"Ctrl + C",
+    "action":"Copy",
+    "description":"Sao chép dữ liệu",
+    "category":"Clipboard"
+  },
+  {
+    "id":2,
+    "key":"Ctrl + V",
+    "action":"Paste",
+    "description":"Dán dữ liệu",
+    "category":"Clipboard"
+  },
+  {
+    "id":3,
+    "key":"Ctrl + X",
+    "action":"Cut",
+    "description":"Cắt dữ liệu",
+    "category":"Clipboard"
+  },
+  {
+    "id":4,
+    "key":"Ctrl + Z",
+    "action":"Undo",
+    "description":"Hoàn tác",
+    "category":"Edit"
+  },
+  {
+    "id":5,
+    "key":"Ctrl + Y",
+    "action":"Redo",
+    "description":"Làm lại",
+    "category":"Edit"
+  },
+  {
+    "id":6,
+    "key":"Ctrl + S",
+    "action":"Save",
+    "description":"Lưu Workbook",
+    "category":"File"
+  },
+  {
+    "id":7,
+    "key":"Ctrl + F",
+    "action":"Find",
+    "description":"Tìm kiếm",
+    "category":"Search"
+  },
+  {
+    "id":8,
+    "key":"Ctrl + H",
+    "action":"Replace",
+    "description":"Thay thế",
+    "category":"Search"
+  },
+  {
+    "id":9,
+    "key":"Ctrl + Shift + L",
+    "action":"Filter",
+    "description":"Bật hoặc tắt bộ lọc",
+    "category":"Data"
+  },
+  {
+    "id":10,
+    "key":"Alt + =",
+    "action":"AutoSum",
+    "description":"Tự động SUM",
+    "category":"Formula"
+  },
+  {
+    "id":11,
+    "key":"F2",
+    "action":"Edit Cell",
+    "description":"Sửa ô hiện tại",
+    "category":"Cell"
+  },
+  {
+    "id":12,
+    "key":"Ctrl + ;",
+    "action":"Current Date",
+    "description":"Chèn ngày hiện tại",
+    "category":"Date"
+  },
+  {
+    "id":13,
+    "key":"Ctrl + Shift + :",
+    "action":"Current Time",
+    "description":"Chèn giờ hiện tại",
+    "category":"Date"
+  },
+  {
+    "id":14,
+    "key":"Ctrl + Space",
+    "action":"Select Column",
+    "description":"Chọn cột",
+    "category":"Selection"
+  },
+  {
+    "id":15,
+    "key":"Shift + Space",
+    "action":"Select Row",
+    "description":"Chọn hàng",
+    "category":"Selection"
+  }
+]
