@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shortcut Master</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+padding:20px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+color:#2c3e50;
+}
+
+.search{
+width:100%;
+padding:12px;
+font-size:16px;
+border:1px solid #ccc;
+border-radius:8px;
+margin-bottom:20px;
+}
+
+.tabs{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.tab{
+padding:10px 20px;
+border:none;
+cursor:pointer;
+border-radius:8px;
+background:#ddd;
+font-weight:bold;
+transition:.2s;
+}
+
+.tab:hover{
+opacity:.9;
+}
+
+.tab.active{
+background:#0078d4;
+color:white;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+margin-bottom:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.shortcut{
+font-weight:bold;
+color:#0078d4;
+font-size:18px;
+}
+
+.desc{
+color:#333;
+}
+
+.count{
+text-align:center;
+margin-bottom:15px;
+color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⌨ Shortcut Master</h1>
+
+<div class="count" id="count"></div>
+
+<input
+type="text"
+id="search"
+class="search"
+placeholder="Tìm phím tắt hoặc chức năng...">
+
+<div class="tabs">
+<button class="tab active" onclick="showData('excel',this)">
+📗 Excel
+</button>
+
+<button class="tab" onclick="showData('word',this)">
+📘 Word
+</button>
+</div>
+
+<div id="list"></div>
+
+</div>
+
+<script>
+
+const shortcuts = {
+
+excel:[
+{
+key:"Ctrl + C",
+action:"Copy"
+},
+{
+key:"Ctrl + V",
+action:"Paste"
+},
+{
+key:"Ctrl + X",
+action:"Cut"
+},
+{
+key:"Ctrl + Z",
+action:"Undo"
+},
+{
+key:"Ctrl + Y",
+action:"Redo"
+},
+{
+key:"Ctrl + S",
+action:"Save"
+},
+{
+key:"Ctrl + F",
+action:"Find"
+},
+{
+key:"Ctrl + H",
+action:"Replace"
+},
+{
+key:"Ctrl + A",
+action:"Select All"
+},
+{
+key:"Ctrl + Arrow",
+action:"Di chuyển cuối vùng dữ liệu"
+},
+{
+key:"Ctrl + Shift + L",
+action:"Bật/Tắt Filter"
+},
+{
+key:"Alt + =",
+action:"Auto Sum"
+},
+{
+key:"F2",
+action:"Edit Cell"
+},
+{
+key:"F4",
+action:"Repeat Action"
+},
+{
+key:"Ctrl + ;",
+action:"Ngày hiện tại"
+},
+{
+key:"Ctrl + Shift + :",
+action:"Giờ hiện tại"
+},
+{
+key:"Ctrl + PageDown",
+action:"Sheet kế tiếp"
+},
+{
+key:"Ctrl + PageUp",
+action:"Sheet trước"
+},
+{
+key:"Ctrl + Space",
+action:"Chọn cột"
+},
+{
+key:"Shift + Space",
+action:"Chọn hàng"
+}
+],
+
+word:[
+{
+key:"Ctrl + C",
+action:"Copy"
+},
+{
+key:"Ctrl + V",
+action:"Paste"
+},
+{
+key:"Ctrl + X",
+action:"Cut"
+},
+{
+key:"Ctrl + Z",
+action:"Undo"
+},
+{
+key:"Ctrl + Y",
+action:"Redo"
+},
+{
+key:"Ctrl + S",
+action:"Save"
+},
+{
+key:"Ctrl + B",
+action:"Bold"
+},
+{
+key:"Ctrl + I",
+action:"Italic"
+},
+{
+key:"Ctrl + U",
+action:"Underline"
+},
+{
+key:"Ctrl + K",
+action:"Insert Hyperlink"
+},
+{
+key:"Ctrl + E",
+action:"Center"
+},
+{
+key:"Ctrl + L",
+action:"Align Left"
+},
+{
+key:"Ctrl + R",
+action:"Align Right"
+},
+{
+key:"Ctrl + J",
+action:"Justify"
+},
+{
+key:"Ctrl + Enter",
+action:"Page Break"
+},
+{
+key:"Ctrl + F",
+action:"Find"
+},
+{
+key:"Ctrl + H",
+action:"Replace"
+},
+{
+key:"Ctrl + A",
+action:"Select All"
+},
+{
+key:"Ctrl + P",
+action:"Print"
+},
+{
+key:"Shift + F3",
+action:"Đổi HOA/thường"
+}
+]
+};
+
+let current = "excel";
+
+function showData(type,btn){
+
+current = type;
+
+document
+.querySelectorAll('.tab')
+.forEach(tab=>{
+tab.classList.remove('active');
+});
+
+btn.classList.add('active');
+
+render();
+}
+
+function render(){
+
+const keyword =
+document
+.getElementById('search')
+.value
+.toLowerCase();
+
+const data =
+shortcuts[current].filter(item=>
+
+item.key.toLowerCase().includes(keyword)
+
+||
+
+item.action.toLowerCase().includes(keyword)
+
+);
+
+document.getElementById('count').innerHTML =
+"Tổng: " + data.length + " phím tắt";
+
+let html = '';
+
+data.forEach(item=>{
+
+html += `
+
+<div class="card">
+
+<div class="shortcut">
+${item.key}
+</div>
+
+<div class="desc">
+${item.action}
+</div>
+
+</div>
+
+`;
+
+});
+
+document.getElementById('list').innerHTML = html;
+
+}
+
+document
+.getElementById('search')
+.addEventListener('input',render);
+
+render();
+
+</script>
+
+</body>
+</html>
