@@ -3,16 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Shortcut Master</title>
 
 <style>
-
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Segoe UI,sans-serif;
+    font-family:Segoe UI,Arial,sans-serif;
 }
 
 body{
@@ -27,16 +25,23 @@ body{
 
 h1{
     text-align:center;
-    margin-bottom:20px;
     color:#2c3e50;
+    margin-bottom:20px;
+}
+
+.stats{
+    text-align:center;
+    margin-bottom:20px;
+    font-size:15px;
+    color:#666;
 }
 
 .search{
     width:100%;
     padding:12px;
-    font-size:16px;
     border:1px solid #ccc;
     border-radius:8px;
+    font-size:16px;
     margin-bottom:20px;
 }
 
@@ -44,13 +49,14 @@ h1{
     display:flex;
     gap:10px;
     margin-bottom:20px;
+    flex-wrap:wrap;
 }
 
 .tab{
-    padding:10px 20px;
     border:none;
-    cursor:pointer;
+    padding:10px 20px;
     border-radius:8px;
+    cursor:pointer;
     background:#ddd;
     font-weight:bold;
 }
@@ -64,21 +70,248 @@ h1{
     background:white;
     padding:15px;
     border-radius:10px;
-    box-shadow:0 2px 6px rgba(0,0,0,.1);
     margin-bottom:12px;
+    box-shadow:0 2px 6px rgba(0,0,0,.12);
 }
 
 .shortcut{
+    color:#0078d4;
     font-size:20px;
     font-weight:bold;
-    color:#0078d4;
     margin-bottom:6px;
 }
 
 .action{
-    font-weight:bold;
     font-size:16px;
+    font-weight:bold;
     margin-bottom:6px;
 }
 
-.description
+.description{
+    color:#555;
+    line-height:1.6;
+}
+
+.loading{
+    text-align:center;
+    padding:30px;
+    font-size:18px;
+}
+
+.no-result{
+    text-align:center;
+    padding:30px;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⌨ Shortcut Master</h1>
+
+<div class="stats" id="stats">
+Đang tải dữ liệu...
+</div>
+
+<input
+id="searchInput"
+class="search"
+type="text"
+placeholder="Tìm phím tắt, chức năng, mô tả..."
+>
+
+<div class="tabs">
+<button class="tab active" onclick="loadWord(this)">Word</button>
+<button class="tab" onclick="loadExcel(this)">Excel</button>
+</div>
+
+<div id="results">
+<div class="loading">
+Đang tải...
+</div>
+</div>
+
+</div>
+
+<script>
+
+let allData = [];
+let currentData = [];
+
+async function loadJson(file){
+
+    try{
+        const response = await fetch(file);
+
+        if(!response.ok){
+            console.error("Không đọc được:",file);
+            return [];
+        }
+
+        return await response.json();
+    }
+    catch(err){
+        console.error(err);
+        return [];
+    }
+
+}
+
+async function loadWord(button){
+
+    setActive(button);
+
+    const basic = await loadJson("word-basic.json");
+    const ribbon = await loadJson("word-ribbon.json");
+
+    currentData = [...basic,...ribbon];
+
+    render();
+}
+
+async function loadExcel(button){
+
+    setActive(button);
+
+    const basic = await loadJson("excel-basic.json");
+    const ribbon = await loadJson("excel-ribbon.json");
+
+    currentData = [...basic,...ribbon];
+
+    render();
+}
+
+function setActive(button){
+
+    document
+    .querySelectorAll(".tab")
+    .forEach(btn=>btn.classList.remove("active"));
+
+    button.classList.add("active");
+}
+
+function getValue(item,names){
+
+    for(const name of names){
+
+        if(item[name]!==undefined){
+            return item[name];
+        }
+
+    }
+
+    return "";
+}
+
+function render(){
+
+    const keyword =
+    document
+    .getElementById("searchInput")
+    .value
+    .toLowerCase();
+
+    let filtered =
+    currentData.filter(item=>{
+
+        const shortcut =
+        getValue(item,[
+            "shortcut",
+            "keys",
+            "key"
+        ]);
+
+        const action =
+        getValue(item,[
+            "action",
+            "name",
+            "title"
+        ]);
+
+        const description =
+        getValue(item,[
+            "description",
+            "desc"
+        ]);
+
+        return (
+            String(shortcut).toLowerCase().includes(keyword) ||
+            String(action).toLowerCase().includes(keyword) ||
+            String(description).toLowerCase().includes(keyword)
+        );
+
+    });
+
+    document.getElementById("stats").innerHTML =
+    "Tổng số mục: <b>" +
+    currentData.length +
+    "</b> | Kết quả hiện tại: <b>" +
+    filtered.length +
+    "</b>";
+
+    if(filtered.length===0){
+
+        document.getElementById("results").innerHTML=
+        '<div class="no-result">Không tìm thấy kết quả</div>';
+
+        return;
+    }
+
+    let html="";
+
+    filtered.forEach(item=>{
+
+        const shortcut =
+        getValue(item,[
+            "shortcut",
+            "keys",
+            "key"
+        ]);
+
+        const action =
+        getValue(item,[
+            "action",
+            "name",
+            "title"
+        ]);
+
+        const description =
+        getValue(item,[
+            "description",
+            "desc"
+        ]);
+
+        html += `
+        <div class="card">
+            <div class="shortcut">${shortcut}</div>
+            <div class="action">${action}</div>
+            <div class="description">${description}</div>
+        </div>
+        `;
+
+    });
+
+    document.getElementById("results").innerHTML = html;
+
+}
+
+document
+.getElementById("searchInput")
+.addEventListener("input",render);
+
+window.onload = async()=>{
+
+    const btn =
+    document.querySelector(".tab.active");
+
+    await loadWord(btn);
+
+};
+
+</script>
+
+</body>
+</html>
