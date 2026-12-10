@@ -9,265 +9,76 @@
 <style>
 
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Segoe UI,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
 }
 
 body{
-background:#f4f6f9;
-padding:20px;
+    background:#f4f6f9;
+    padding:20px;
 }
 
 .container{
-max-width:1200px;
-margin:auto;
+    max-width:1200px;
+    margin:auto;
 }
 
 h1{
-text-align:center;
-margin-bottom:20px;
-color:#2c3e50;
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c3e50;
 }
 
 .search{
-width:100%;
-padding:12px;
-font-size:16px;
-border:1px solid #ccc;
-border-radius:8px;
-margin-bottom:20px;
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:20px;
 }
 
 .tabs{
-display:flex;
-gap:10px;
-margin-bottom:20px;
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
 }
 
 .tab{
-padding:10px 20px;
-border:none;
-cursor:pointer;
-border-radius:8px;
-background:#ddd;
-font-weight:bold;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    background:#ddd;
+    font-weight:bold;
 }
 
 .tab.active{
-background:#0078d4;
-color:white;
+    background:#0078d4;
+    color:white;
 }
 
 .card{
-background:white;
-padding:15px;
-border-radius:10px;
-box-shadow:0 2px 6px rgba(0,0,0,.1);
-margin-bottom:12px;
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+    margin-bottom:12px;
 }
 
 .shortcut{
-font-size:20px;
-font-weight:bold;
-color:#0078d4;
-margin-bottom:6px;
+    font-size:20px;
+    font-weight:bold;
+    color:#0078d4;
+    margin-bottom:6px;
 }
 
 .action{
-font-weight:bold;
-font-size:16px;
-margin-bottom:6px;
+    font-weight:bold;
+    font-size:16px;
+    margin-bottom:6px;
 }
 
-.description{
-color:#555;
-margin-bottom:8px;
-}
-
-.category{
-display:inline-block;
-padding:4px 10px;
-border-radius:20px;
-font-size:12px;
-background:#0078d4;
-color:white;
-}
-
-.counter{
-margin-bottom:15px;
-color:#666;
-font-weight:bold;
-}
-
-</style>
-
-</head>
-
-<body>
-
-<div class="container">
-
-<h1>⌨ Shortcut Master</h1>
-
-<input
-type="text"
-id="search"
-class="search"
-placeholder="Tìm phím tắt hoặc chức năng..."
->
-
-<div class="tabs">
-
-<button
-class="tab active"
-onclick="switchTab('excel',this)">
-📗 Excel
-</button>
-
-<button
-class="tab"
-onclick="switchTab('word',this)">
-📘 Word
-</button>
-
-</div>
-
-<div
-class="counter"
-id="counter">
-</div>
-
-<div id="list"></div>
-
-</div>
-
-<script>
-
-let shortcuts = {
-excel:[],
-word:[]
-};
-
-let current = "excel";
-
-async function loadData(){
-
-try{
-
-const excelData =
-await fetch("./data/excel-basic.json")
-.then(r=>r.json());
-
-const wordData =
-await fetch("./data/word-basic.json")
-.then(r=>r.json());
-
-shortcuts.excel = excelData;
-shortcuts.word = wordData;
-
-render();
-
-}catch(error){
-
-console.error(error);
-
-document.getElementById('list').innerHTML=`
-<h3>Lỗi đọc dữ liệu JSON</h3>
-`;
-
-}
-
-}
-
-function switchTab(type,btn){
-
-current = type;
-
-document
-.querySelectorAll('.tab')
-.forEach(t=>t.classList.remove('active'));
-
-btn.classList.add('active');
-
-render();
-
-}
-
-function render(){
-
-const keyword =
-document
-.getElementById("search")
-.value
-.toLowerCase();
-
-const data =
-shortcuts[current].filter(item=>
-
-(item.key || "")
-.toLowerCase()
-.includes(keyword)
-
-||
-
-(item.action || "")
-.toLowerCase()
-.includes(keyword)
-
-||
-
-(item.description || "")
-.toLowerCase()
-.includes(keyword)
-
-);
-
-document.getElementById("counter").innerHTML=
-`Tổng cộng: ${data.length} phím tắt`;
-
-let html = '';
-
-data.forEach(item=>{
-
-html += `
-
-<div class="card">
-
-<div class="shortcut">
-${item.key}
-</div>
-
-<div class="action">
-${item.action}
-</div>
-
-<div class="description">
-${item.description}
-</div>
-
-<span class="category">
-${item.category}
-</span>
-
-</div>
-
-`;
-
-});
-
-document.getElementById("list").innerHTML = html;
-
-}
-
-document
-.getElementById("search")
-.addEventListener("input",render);
-
-loadData();
-
-</script>
-
-</body>
-</html>
+.description
