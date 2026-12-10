@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shortcut Master - Tra Cứu Phím Tắt Word & Excel</title>
+<title>Shortcut Master - Tra Cứu Phím Tắt Word &amp; Excel</title>
 <style>
   :root {
     --primary: #0078d4;
@@ -53,7 +53,7 @@
 
   .search-wrapper {
     position: relative;
-    max-width: 700px;
+    max-width: 720px;
     margin: 0 auto 20px;
   }
 
@@ -108,6 +108,7 @@
   .app-tabs {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
   }
 
   .tab {
@@ -226,9 +227,10 @@
     border-radius: 6px;
     padding: 3px 8px;
     font-family: Consolas, monospace;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 700;
     color: #0f172a;
+    word-break: break-word;
   }
 
   .plus-sign {
@@ -254,6 +256,11 @@
   .badge.ribbon {
     background: #fef3c7;
     color: #b45309;
+  }
+
+  .badge.formula {
+    background: #dcfce7;
+    color: #15803d;
   }
 
   .action {
@@ -309,11 +316,11 @@
 <div class="container">
   <header>
     <h1>⌨ Shortcut Master</h1>
-    <p class="subtitle">Tra cứu nhanh phím tắt Word &amp; Excel (Hỗ trợ tìm không dấu • Bấm vào thẻ để sao chép)</p>
+    <p class="subtitle">Tra cứu nhanh phím tắt &amp; hàm Word, Excel (Hỗ trợ tìm không dấu • Bấm vào thẻ để sao chép)</p>
   </header>
 
   <div class="search-wrapper">
-    <input id="searchInput" class="search-input" type="text" placeholder="Nhập phím tắt (vd: Ctrl + C) hoặc chức năng (vd: gop o, in dam, loc)..." autocomplete="off">
+    <input id="searchInput" class="search-input" type="text" placeholder="Nhập phím tắt (vd: Ctrl + C), tên hàm (vd: XLOOKUP) hoặc chức năng (vd: gop o, in dam, tinh tong)..." autocomplete="off">
     <button id="clearBtn" class="clear-btn" title="Xóa tìm kiếm">✕</button>
   </div>
 
@@ -327,6 +334,7 @@
       <button class="filter-btn active" data-type="all">Tất cả</button>
       <button class="filter-btn" data-type="basic">Phím tắt cơ bản</button>
       <button class="filter-btn" data-type="ribbon">Phím Ribbon (Alt)</button>
+      <button class="filter-btn" id="formulaFilterBtn" data-type="formula" style="display:none;">Hàm Excel</button>
     </div>
   </div>
 
@@ -373,7 +381,8 @@ const FILE_MAP = {
   ],
   excel: [
     { file: "excel-basic.json", type: "basic" },
-    { file: "excel-ribbon.json", type: "ribbon" }
+    { file: "excel-ribbon.json", type: "ribbon" },
+    { file: "excel-formula.json", type: "formula" }
   ]
 };
 
@@ -410,6 +419,24 @@ async function fetchJsonWithType(fileObj) {
   }
 }
 
+function updateFilterUI() {
+  const formulaBtn = document.getElementById("formulaFilterBtn");
+  const formulaCount = (cache.excel?.items || []).filter(i => i._type === "formula").length;
+
+  if (currentApp === "excel") {
+    formulaBtn.style.display = "inline-block";
+    formulaBtn.textContent = formulaCount > 0 ? `Hàm Excel (${formulaCount})` : "Hàm Excel";
+  } else {
+    formulaBtn.style.display = "none";
+    if (currentFilter === "formula") {
+      currentFilter = "all";
+      document.querySelectorAll(".filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.type === "all");
+      });
+    }
+  }
+}
+
 async function loadAppData(appKey) {
   currentApp = appKey;
   const resultsEl = document.getElementById("results");
@@ -434,6 +461,7 @@ async function loadAppData(appKey) {
   }
 
   currentData = cache[appKey].items;
+  updateFilterUI();
   document.getElementById("dataSourceInfo").textContent = cache[appKey].source;
   render();
 }
@@ -448,9 +476,16 @@ function showToast(text) {
   }, 2000);
 }
 
-function renderKeyCaps(shortcutStr) {
+function renderKeyCaps(shortcutStr, type) {
   const container = document.createElement("div");
   container.className = "keys-container";
+
+  if (type === "formula") {
+    const kbd = document.createElement("kbd");
+    kbd.textContent = shortcutStr;
+    container.appendChild(kbd);
+    return container;
+  }
 
   const parts = shortcutStr.split(/\s*\+\s*/);
   parts.forEach((part, index) => {
@@ -476,6 +511,21 @@ function renderKeyCaps(shortcutStr) {
   return container;
 }
 
+function renderBadge(type) {
+  const badge = document.createElement("span");
+  if (type === "formula") {
+    badge.className = "badge formula";
+    badge.textContent = "Hàm Excel";
+  } else if (type === "ribbon") {
+    badge.className = "badge ribbon";
+    badge.textContent = "Ribbon";
+  } else {
+    badge.className = "badge basic";
+    badge.textContent = "Cơ bản";
+  }
+  return badge;
+}
+
 function render() {
   const rawKeyword = document.getElementById("searchInput").value;
   const keyword = normalizeText(rawKeyword);
@@ -497,7 +547,7 @@ function render() {
   });
 
   document.getElementById("stats").innerHTML =
-    `Tổng số phím tắt: <b>${currentData.length}</b> &nbsp;|&nbsp; Đang hiển thị: <b>${filtered.length}</b>`;
+    `Tổng số mục: <b>${currentData.length}</b> &nbsp;|&nbsp; Đang hiển thị: <b>${filtered.length}</b>`;
 
   const resultsEl = document.getElementById("results");
   resultsEl.innerHTML = "";
@@ -505,7 +555,7 @@ function render() {
   if (filtered.length === 0) {
     const empty = document.createElement("div");
     empty.className = "status-msg";
-    empty.textContent = "Không tìm thấy phím tắt nào phù hợp với từ khóa của bạn.";
+    empty.textContent = "Không tìm thấy phím tắt hoặc hàm nào phù hợp với từ khóa của bạn.";
     resultsEl.appendChild(empty);
     return;
   }
@@ -520,7 +570,7 @@ function render() {
 
     const card = document.createElement("div");
     card.className = "card";
-    card.title = "Bấm để sao chép phím tắt";
+    card.title = "Bấm để sao chép";
 
     card.addEventListener("click", () => {
       navigator.clipboard?.writeText(shortcutText);
@@ -530,11 +580,8 @@ function render() {
     const header = document.createElement("div");
     header.className = "card-header";
 
-    const keysEl = renderKeyCaps(shortcutText);
-
-    const badge = document.createElement("span");
-    badge.className = `badge ${type === "ribbon" ? "ribbon" : "basic"}`;
-    badge.textContent = type === "ribbon" ? "Ribbon" : "Cơ bản";
+    const keysEl = renderKeyCaps(shortcutText, type);
+    const badge = renderBadge(type);
 
     header.append(keysEl, badge);
 
