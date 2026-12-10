@@ -1,23 +1,142 @@
 [
   {
-    "id": 1,
-    "key": "Ctrl + N",
-    "action": "New Document",
-    "description": "Tạo tài liệu mới",
-    "category": "File"
+    "id":1,
+    "key":"Ctrl + N",
+    "action":"New Document",
+    "description":"Tạo tài liệu mới",
+    "category":"File"
   },
   {
-    "id": 2,
-    "key": "Ctrl + O",
-    "action": "Open",
-    "description": "Mở tài liệu",
-    "category": "File"
+    "id":2,
+    "key":"Ctrl + O",
+    "action":"Open",
+    "description":"Mở tài liệu",
+    "category":"File"
   },
   {
-    "id": 3,
-    "key": "Ctrl + S",
-    "action": "Save",
-    "description": "Lưu tài liệu",
-    "category": "File"
+    "id":3,
+    "key":"Ctrl + S",
+    "action":"Save",
+    "description":"Lưu tài liệu",
+    "category":"File"
+  },
+  {
+    "id":4,
+    "key":"Ctrl + P",
+    "action":"Print",
+    "description":"In tài liệu",
+    "category":"File"
+  },
+  {
+    "id":5,
+    "key":"Ctrl + W",
+    "action":"Close",
+    "description":"Đóng tài liệu",
+    "category":"File"
+  },
+  {
+    "id":6,
+    "key":"Ctrl + C",
+    "action":"Copy",
+    "description":"Sao chép",
+    "category":"Clipboard"
+  },
+  {
+    "id":7,
+    "key":"Ctrl + V",
+    "action":"Paste",
+    "description":"Dán",
+    "category":"Clipboard"
+  },
+  {
+    "id":8,
+    "key":"Ctrl + X",
+    "action":"Cut",
+    "description":"Cắt",
+    "category":"Clipboard"
+  },
+  {
+    "id":9,
+    "key":"Ctrl + Z",
+    "action":"Undo",
+    "description":"Hoàn tác",
+    "category":"Edit"
+  },
+  {
+    "id":10,
+    "key":"Ctrl + Y",
+    "action":"Redo",
+    "description":"Làm lại",
+    "category":"Edit"
+  },
+  {
+    "id":11,
+    "key":"Ctrl + A",
+    "action":"Select All",
+    "description":"Chọn toàn bộ",
+    "category":"Selection"
+  },
+  {
+    "id":12,
+    "key":"Ctrl + F",
+    "action":"Find",
+    "description":"Tìm kiếm",
+    "category":"Search"
+  },
+  {
+    "id":13,
+    "key":"Ctrl + H",
+    "action":"Replace",
+    "description":"Thay thế",
+    "category":"Search"
+  },
+  {
+    "id":14,
+    "key":"Ctrl + B",
+    "action":"Bold",
+    "description":"In đậm",
+    "category":"Font"
+  },
+  {
+    "id":15,
+    "key":"Ctrl + I",
+    "action":"Italic",
+    "description":"In nghiêng",
+    "category":"Font"
+  },
+  {
+    "id":16,
+    "key":"Ctrl + U",
+    "action":"Underline",
+    "description":"Gạch chân",
+    "category":"Font"
+  },
+  {
+    "id":17,
+    "key":"Ctrl + E",
+    "action":"Center",
+    "description":"Căn giữa",
+    "category":"Paragraph"
+  },
+  {
+    "id":18,
+    "key":"Ctrl + L",
+    "action":"Align Left",
+    "description":"Căn trái",
+    "category":"Paragraph"
+  },
+  {
+    "id":19,
+    "key":"Ctrl + R",
+    "action":"Align Right",
+    "description":"Căn phải",
+    "category":"Paragraph"
+  },
+  {
+    "id":20,
+    "key":"Ctrl + J",
+    "action":"Justify",
+    "description":"Căn đều",
+    "category":"Paragraph"
   }
 ]
