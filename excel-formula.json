@@ -1,0 +1,3062 @@
+[
+  {
+    "shortcut": "=SUM(number1, [number2], ...)",
+    "action": "Tính tổng các giá trị số",
+    "description": "Cộng tất cả các số trong một vùng ô hoặc danh sách đối số. Ví dụ: =SUM(A1:A10)",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMIF(range, criteria, [sum_range])",
+    "action": "Tính tổng theo 1 điều kiện",
+    "description": "Cộng các ô thỏa mãn một điều kiện cho trước. Ví dụ: =SUMIF(A1:A10, \">100\", B1:B10)",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMIFS(sum_range, criteria_range1, criteria1, ...)",
+    "action": "Tính tổng theo nhiều điều kiện",
+    "description": "Cộng các ô thỏa mãn đồng thời nhiều điều kiện khác nhau.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMPRODUCT(array1, [array2], ...)",
+    "action": "Tính tổng các tích tương ứng",
+    "description": "Nhân từng phần tử tương ứng trong các mảng rồi cộng tổng lại.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AVERAGE(number1, [number2], ...)",
+    "action": "Tính trung bình cộng",
+    "description": "Trả về giá trị trung bình cộng của các số trong vùng chọn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AVERAGEIF(range, criteria, [average_range])",
+    "action": "Trung bình cộng theo 1 điều kiện",
+    "description": "Tính trung bình cộng của các ô thỏa mãn một điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AVERAGEIFS(average_range, criteria_range1, criteria1, ...)",
+    "action": "Trung bình cộng theo nhiều điều kiện",
+    "description": "Tính trung bình cộng của các ô thỏa mãn nhiều điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AVERAGEA(value1, [value2], ...)",
+    "action": "Trung bình cộng (gồm cả chữ và logic)",
+    "description": "Tính trung bình cộng bao gồm cả giá trị văn bản (tính là 0) và TRUE/FALSE.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUNT(value1, [value2], ...)",
+    "action": "Đếm số ô chứa dữ liệu số",
+    "description": "Đếm số lượng ô có chứa số trong vùng chọn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUNTA(value1, [value2], ...)",
+    "action": "Đếm số ô không trống",
+    "description": "Đếm tất cả các ô có dữ liệu (số, chữ, ký tự đặc biệt, lỗi).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUNTBLANK(range)",
+    "action": "Đếm số ô trống",
+    "description": "Đếm số lượng ô hoàn toàn trống trong một vùng xác định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUNTIF(range, criteria)",
+    "action": "Đếm theo 1 điều kiện",
+    "description": "Đếm số ô trong vùng thỏa mãn một điều kiện cho trước.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUNTIFS(criteria_range1, criteria1, ...)",
+    "action": "Đếm theo nhiều điều kiện",
+    "description": "Đếm số ô thỏa mãn đồng thời nhiều điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MAX(number1, [number2], ...)",
+    "action": "Tìm giá trị lớn nhất",
+    "description": "Trả về số lớn nhất trong tập hợp giá trị.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MAXA(value1, [value2], ...)",
+    "action": "Giá trị lớn nhất (gồm logic/chữ)",
+    "description": "Tìm giá trị lớn nhất có xét cả giá trị logic TRUE (1) và FALSE (0).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MAXIFS(max_range, criteria_range1, criteria1, ...)",
+    "action": "Giá trị lớn nhất theo điều kiện",
+    "description": "Tìm giá trị lớn nhất trong vùng thỏa mãn một hoặc nhiều điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MIN(number1, [number2], ...)",
+    "action": "Tìm giá trị nhỏ nhất",
+    "description": "Trả về số nhỏ nhất trong tập hợp giá trị.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MINA(value1, [value2], ...)",
+    "action": "Giá trị nhỏ nhất (gồm logic/chữ)",
+    "description": "Tìm giá trị nhỏ nhất có xét cả giá trị logic và văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MINIFS(min_range, criteria_range1, criteria1, ...)",
+    "action": "Giá trị nhỏ nhất theo điều kiện",
+    "description": "Tìm giá trị nhỏ nhất trong vùng thỏa mãn một hoặc nhiều điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUBTOTAL(function_num, ref1, [ref2], ...)",
+    "action": "Tính tổng hợp bỏ qua dòng ẩn",
+    "description": "Thực hiện phép tính (SUM, AVERAGE, COUNT...) chỉ trên các dòng đang hiển thị sau Filter.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AGGREGATE(function_num, options, ref1, ...)",
+    "action": "Tính tổng hợp bỏ qua dòng ẩn và ô lỗi",
+    "description": "Phiên bản nâng cao của SUBTOTAL, cho phép bỏ qua cả ô lỗi và dòng ẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROUND(number, num_digits)",
+    "action": "Làm tròn số theo chữ số thập phân",
+    "description": "Làm tròn một số đến số chữ số thập phân chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROUNDUP(number, num_digits)",
+    "action": "Làm tròn lên",
+    "description": "Luôn làm tròn số ra xa số 0 đến vị trí thập phân chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROUNDDOWN(number, num_digits)",
+    "action": "Làm tròn xuống",
+    "description": "Luôn làm tròn số tiến về 0 đến vị trí thập phân chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MROUND(number, multiple)",
+    "action": "Làm tròn đến bội số gần nhất",
+    "description": "Làm tròn một số đến bội số gần nhất của một giá trị cho trước.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CEILING(number, significance)",
+    "action": "Làm tròn lên đến bội số gần nhất",
+    "description": "Làm tròn số lên bội số gần nhất của mức ý nghĩa.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CEILING.MATH(number, [significance], [mode])",
+    "action": "Làm tròn lên theo chuẩn toán học",
+    "description": "Làm tròn số lên số nguyên hoặc bội số gần nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FLOOR(number, significance)",
+    "action": "Làm tròn xuống đến bội số gần nhất",
+    "description": "Làm tròn số xuống bội số gần nhất của mức ý nghĩa.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FLOOR.MATH(number, [significance], [mode])",
+    "action": "Làm tròn xuống theo chuẩn toán học",
+    "description": "Làm tròn số xuống số nguyên hoặc bội số gần nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INT(number)",
+    "action": "Lấy phần nguyên (làm tròn xuống)",
+    "description": "Làm tròn một số xuống số nguyên gần nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRUNC(number, [num_digits])",
+    "action": "Cắt bỏ phần thập phân",
+    "description": "Cắt phần thập phân của số mà không làm tròn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MOD(number, divisor)",
+    "action": "Lấy số dư phép chia",
+    "description": "Trả về phần dư sau khi chia một số cho số chia.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=QUOTIENT(numerator, denominator)",
+    "action": "Lấy phần nguyên phép chia",
+    "description": "Trả về phần nguyên của phép chia, bỏ qua số dư.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ABS(number)",
+    "action": "Tính giá trị tuyệt đối",
+    "description": "Trả về giá trị tuyệt đối (không dấu âm) của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SIGN(number)",
+    "action": "Xác định dấu của số",
+    "description": "Trả về 1 nếu số dương, 0 nếu bằng 0, và -1 nếu số âm.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SQRT(number)",
+    "action": "Tính căn bậc hai",
+    "description": "Trả về căn bậc hai dương của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=POWER(number, power)",
+    "action": "Tính lũy thừa",
+    "description": "Trả về kết quả của một số nâng lên lũy thừa chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EXP(number)",
+    "action": "Tính lũy thừa cơ số e",
+    "description": "Trả về e mũ số đã cho (e ≈ 2.71828).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LN(number)",
+    "action": "Tính logarit tự nhiên",
+    "description": "Trả về logarit tự nhiên (cơ số e) của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOG(number, [base])",
+    "action": "Tính logarit theo cơ số",
+    "description": "Trả về logarit của một số theo cơ số tùy chọn (mặc định cơ số 10).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOG10(number)",
+    "action": "Tính logarit cơ số 10",
+    "description": "Trả về logarit cơ số 10 của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PI()",
+    "action": "Lấy hằng số Pi",
+    "description": "Trả về giá trị của số Pi (3.14159265358979).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RAND()",
+    "action": "Tạo số ngẫu nhiên từ 0 đến 1",
+    "description": "Trả về một số thực ngẫu nhiên lớn hơn hoặc bằng 0 và nhỏ hơn 1.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RANDBETWEEN(bottom, top)",
+    "action": "Tạo số nguyên ngẫu nhiên trong khoảng",
+    "description": "Trả về một số nguyên ngẫu nhiên nằm giữa hai số chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RANDARRAY([rows], [columns], [min], [max], [whole_number])",
+    "action": "Tạo mảng số ngẫu nhiên",
+    "description": "Trả về một mảng các số ngẫu nhiên theo kích thước và khoảng chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PRODUCT(number1, [number2], ...)",
+    "action": "Tính tích các số",
+    "description": "Nhân tất cả các số được cung cấp làm đối số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FACT(number)",
+    "action": "Tính giai thừa",
+    "description": "Trả về giai thừa của một số (1 * 2 * ... * n).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COMBIN(number, number_chosen)",
+    "action": "Tính số tổ hợp",
+    "description": "Trả về số tổ hợp chập k của n phần tử.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERMUT(number, number_chosen)",
+    "action": "Tính số chỉnh hợp",
+    "description": "Trả về số chỉnh hợp chập k của n phần tử.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GCD(number1, [number2], ...)",
+    "action": "Tìm ước chung lớn nhất",
+    "description": "Trả về ước số chung lớn nhất của hai hay nhiều số nguyên.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LCM(number1, [number2], ...)",
+    "action": "Tìm bội chung nhỏ nhất",
+    "description": "Trả về bội số chung nhỏ nhất của hai hay nhiều số nguyên.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EVEN(number)",
+    "action": "Làm tròn lên số nguyên chẵn",
+    "description": "Làm tròn số ra xa 0 tới số nguyên chẵn gần nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ODD(number)",
+    "action": "Làm tròn lên số nguyên lẻ",
+    "description": "Làm tròn số ra xa 0 tới số nguyên lẻ gần nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROMAN(number, [form])",
+    "action": "Chuyển số Ả Rập sang số La Mã",
+    "description": "Chuyển đổi một số nguyên sang chữ số La Mã dạng văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ARABIC(text)",
+    "action": "Chuyển số La Mã sang số Ả Rập",
+    "description": "Chuyển đổi chuỗi số La Mã sang giá trị số thông thường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONVERT(number, from_unit, to_unit)",
+    "action": "Chuyển đổi đơn vị đo lường",
+    "description": "Chuyển đổi số từ hệ đo lường này sang hệ đo lường khác (VD: m sang ft, kg sang lb).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SIN(number)",
+    "action": "Tính Sin của góc (radian)",
+    "description": "Trả về giá trị sin của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COS(number)",
+    "action": "Tính Cos của góc (radian)",
+    "description": "Trả về giá trị cosin của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TAN(number)",
+    "action": "Tính Tan của góc (radian)",
+    "description": "Trả về giá trị tang của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ASIN(number)",
+    "action": "Tính Arcsin",
+    "description": "Trả về góc (radian) có giá trị sin bằng số đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ACOS(number)",
+    "action": "Tính Arccos",
+    "description": "Trả về góc (radian) có giá trị cos bằng số đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ATAN(number)",
+    "action": "Tính Arctan",
+    "description": "Trả về góc (radian) có giá trị tan bằng số đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ATAN2(x_num, y_num)",
+    "action": "Tính Arctan từ tọa độ x, y",
+    "description": "Trả về góc (radian) từ trục x đến đường nối gốc tọa độ với điểm (x, y).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RADIANS(angle)",
+    "action": "Đổi độ sang radian",
+    "description": "Chuyển đổi số đo góc từ độ sang radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DEGREES(angle)",
+    "action": "Đổi radian sang độ",
+    "description": "Chuyển đổi số đo góc từ radian sang độ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MDETERM(array)",
+    "action": "Tính định thức ma trận",
+    "description": "Trả về định thức ma trận của một mảng vuông.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MINVERSE(array)",
+    "action": "Tính ma trận nghịch đảo",
+    "description": "Trả về ma trận nghịch đảo của một mảng vuông.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MMULT(array1, array2)",
+    "action": "Nhân hai ma trận",
+    "description": "Trả về tích ma trận của hai mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMSQ(number1, [number2], ...)",
+    "action": "Tính tổng bình phương",
+    "description": "Trả về tổng các bình phương của các đối số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SERIESSUM(x, n, m, coefficients)",
+    "action": "Tính tổng chuỗi lũy thừa",
+    "description": "Trả về tổng của một chuỗi lũy thừa dựa trên công thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DELTA(number1, [number2])",
+    "action": "Kiểm tra hai số bằng nhau",
+    "description": "Trả về 1 nếu hai số bằng nhau, ngược lại trả về 0.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GESTEP(number, [step])",
+    "action": "Kiểm tra số lớn hơn hoặc bằng ngưỡng",
+    "description": "Trả về 1 nếu number >= step, ngược lại trả về 0.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MEDIAN(number1, [number2], ...)",
+    "action": "Tìm số trung vị",
+    "description": "Trả về số nằm ở chính giữa tập hợp các số đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MODE.SNGL(number1, [number2], ...)",
+    "action": "Tìm giá trị xuất hiện nhiều nhất",
+    "description": "Trả về giá trị lặp lại nhiều lần nhất trong một mảng dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MODE.MULT(number1, [number2], ...)",
+    "action": "Tìm nhiều giá trị xuất hiện nhiều nhất",
+    "description": "Trả về mảng dọc các giá trị xuất hiện thường xuyên nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RANK.EQ(number, ref, [order])",
+    "action": "Xếp hạng giá trị trong danh sách",
+    "description": "Trả về thứ hạng của một số trong danh sách (trùng hạng nhận cùng thứ hạng cao nhất).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RANK.AVG(number, ref, [order])",
+    "action": "Xếp hạng trung bình khi trùng",
+    "description": "Trả về thứ hạng trung bình nếu có nhiều giá trị bằng nhau.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LARGE(array, k)",
+    "action": "Tìm giá trị lớn thứ k",
+    "description": "Trả về giá trị lớn thứ k trong tập dữ liệu (VD: lớn thứ 2, thứ 3).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SMALL(array, k)",
+    "action": "Tìm giá trị nhỏ thứ k",
+    "description": "Trả về giá trị nhỏ thứ k trong tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTILE.INC(array, k)",
+    "action": "Tính phân vị thứ k (bao gồm 0 và 1)",
+    "description": "Trả về giá trị phân vị thứ k của các giá trị trong vùng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTILE.EXC(array, k)",
+    "action": "Tính phân vị thứ k (loại trừ 0 và 1)",
+    "description": "Trả về giá trị phân vị thứ k với 0 < k < 1.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTRANK.INC(array, x, [significance])",
+    "action": "Tính thứ hạng phần trăm",
+    "description": "Trả về thứ hạng của một giá trị trong tập dữ liệu dưới dạng phần trăm.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=QUARTILE.INC(array, quart)",
+    "action": "Tính tứ phân vị (0 đến 4)",
+    "description": "Trả về giá trị tứ phân vị của tập dữ liệu (min, Q1, median, Q3, max).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=QUARTILE.EXC(array, quart)",
+    "action": "Tính tứ phân vị (1 đến 3)",
+    "description": "Trả về giá trị tứ phân vị loại trừ giá trị 0 và 4.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEV.S(number1, [number2], ...)",
+    "action": "Tính độ lệch chuẩn mẫu",
+    "description": "Ước tính độ lệch chuẩn dựa trên một mẫu dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEV.P(number1, [number2], ...)",
+    "action": "Tính độ lệch chuẩn tổng thể",
+    "description": "Tính độ lệch chuẩn dựa trên toàn bộ tổng thể dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VAR.S(number1, [number2], ...)",
+    "action": "Tính phương sai mẫu",
+    "description": "Ước tính phương sai dựa trên một mẫu dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VAR.P(number1, [number2], ...)",
+    "action": "Tính phương sai tổng thể",
+    "description": "Tính phương sai dựa trên toàn bộ tổng thể dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AVEDEV(number1, [number2], ...)",
+    "action": "Tính độ lệch tuyệt đối trung bình",
+    "description": "Trả về trung bình của các độ lệch tuyệt đối của điểm dữ liệu so với trung bình.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DEVSQ(number1, [number2], ...)",
+    "action": "Tính tổng bình phương độ lệch",
+    "description": "Trả về tổng bình phương độ lệch của các điểm dữ liệu so với trung bình mẫu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GEOMEAN(number1, [number2], ...)",
+    "action": "Tính trung bình nhân",
+    "description": "Trả về trung bình nhân của một mảng dữ liệu dương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HARMEAN(number1, [number2], ...)",
+    "action": "Tính trung bình điều hòa",
+    "description": "Trả về trung bình điều hòa của một tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CORREL(array1, array2)",
+    "action": "Tính hệ số tương quan",
+    "description": "Trả về hệ số tương quan giữa hai tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COVARIANCE.S(array1, array2)",
+    "action": "Tính hiệp phương sai mẫu",
+    "description": "Trả về hiệp phương sai mẫu giữa hai tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COVARIANCE.P(array1, array2)",
+    "action": "Tính hiệp phương sai tổng thể",
+    "description": "Trả về hiệp phương sai tổng thể giữa hai tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SLOPE(known_y's, known_x's)",
+    "action": "Tính độ dốc đường hồi quy tuyến tính",
+    "description": "Trả về độ dốc của đường hồi quy tuyến tính qua các điểm dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INTERCEPT(known_y's, known_x's)",
+    "action": "Tính tung độ gốc hồi quy tuyến tính",
+    "description": "Tính điểm giao của đường hồi quy tuyến tính với trục y.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RSQ(known_y's, known_x's)",
+    "action": "Tính hệ số xác định R bình phương",
+    "description": "Trả về bình phương hệ số tương quan Pearson.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST.LINEAR(x, known_y's, known_x's)",
+    "action": "Dự báo giá trị tuyến tính",
+    "description": "Dự đoán một giá trị tương lai dựa trên các giá trị hiện có theo tuyến tính.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TREND(known_y's, [known_x's], [new_x's], [const])",
+    "action": "Tính giá trị theo xu hướng tuyến tính",
+    "description": "Trả về các giá trị dọc theo xu hướng tuyến tính.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GROWTH(known_y's, [known_x's], [new_x's], [const])",
+    "action": "Tính tăng trưởng theo hàm mũ",
+    "description": "Dự đoán tăng trưởng theo hàm mũ dựa trên dữ liệu hiện có.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FREQUENCY(data_array, bins_array)",
+    "action": "Tính tần suất phân bố dữ liệu",
+    "description": "Tính tần suất xuất hiện của các giá trị trong từng khoảng chia.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORM.DIST(x, mean, standard_dev, cumulative)",
+    "action": "Tính phân phối chuẩn",
+    "description": "Trả về hàm phân phối chuẩn theo giá trị trung bình và độ lệch chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORM.INV(probability, mean, standard_dev)",
+    "action": "Tính nghịch đảo phân phối chuẩn",
+    "description": "Trả về giá trị nghịch đảo của phân phối tích lũy chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORM.S.DIST(z, cumulative)",
+    "action": "Tính phân phối chuẩn tắc",
+    "description": "Trả về hàm phân phối chuẩn tắc (trung bình 0, độ lệch chuẩn 1).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORM.S.INV(probability)",
+    "action": "Tính nghịch đảo phân phối chuẩn tắc",
+    "description": "Trả về nghịch đảo của phân phối tích lũy chuẩn tắc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.DIST(x, deg_freedom, cumulative)",
+    "action": "Tính phân phối Student's t",
+    "description": "Trả về phân phối xác suất Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.TEST(array1, array2, tails, type)",
+    "action": "Kiểm định T-Test",
+    "description": "Trả về xác suất liên kết với kiểm định Student's t-Test.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHISQ.TEST(actual_range, expected_range)",
+    "action": "Kiểm định Chi bình phương",
+    "description": "Trả về kiểm định tính độc lập Chi-squared.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=F.TEST(array1, array2)",
+    "action": "Kiểm định F-Test",
+    "description": "Trả về kết quả của phép kiểm định F-Test so sánh phương sai hai mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONFIDENCE.NORM(alpha, standard_dev, size)",
+    "action": "Tính khoảng tin cậy (phân phối chuẩn)",
+    "description": "Trả về khoảng tin cậy cho giá trị trung bình tổng thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SKEW(number1, [number2], ...)",
+    "action": "Tính độ lệch phân phối (Skewness)",
+    "description": "Đo lường mức độ bất đối xứng của phân phối quanh giá trị trung bình.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=KURT(number1, [number2], ...)",
+    "action": "Tính độ nhọn phân phối (Kurtosis)",
+    "description": "Đo lường độ nhọn hoặc độ phẳng của một phân phối.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRIMMEAN(array, percent)",
+    "action": "Tính trung bình sau khi cắt bỏ hai đầu",
+    "description": "Tính trung bình của phần bên trong tập dữ liệu sau khi loại bỏ tỷ lệ phần trăm ở hai đầu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])",
+    "action": "Dò tìm theo cột dọc",
+    "description": "Tìm kiếm giá trị ở cột đầu tiên bên trái của bảng và trả về giá trị ở cột chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])",
+    "action": "Dò tìm theo hàng ngang",
+    "description": "Tìm kiếm giá trị ở hàng trên cùng của bảng và trả về giá trị ở hàng chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])",
+    "action": "Tra cứu linh hoạt thế hệ mới",
+    "description": "Tìm kiếm một vùng/mảng và trả về mục tương ứng, hỗ trợ dò trái/phải và mặc định khớp chính xác.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=XMATCH(lookup_value, lookup_array, [match_mode], [search_mode])",
+    "action": "Tìm vị trí tương đối nâng cao",
+    "description": "Trả về vị trí tương đối của một mục trong mảng với nhiều tùy chọn khớp và chiều tìm kiếm.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INDEX(array, row_num, [column_num])",
+    "action": "Lấy giá trị tại tọa độ hàng và cột",
+    "description": "Trả về giá trị hoặc tham chiếu tại giao điểm của hàng và cột trong một vùng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MATCH(lookup_value, lookup_array, [match_type])",
+    "action": "Tìm vị trí của giá trị trong vùng",
+    "description": "Trả về vị trí tương đối của một phần tử trong mảng khớp với giá trị chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOOKUP(lookup_value, lookup_vector, [result_vector])",
+    "action": "Tra cứu một hàng hoặc một cột",
+    "description": "Tìm kiếm giá trị trong một hàng/cột và trả về giá trị cùng vị trí ở hàng/cột khác.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FILTER(array, include, [if_empty])",
+    "action": "Lọc vùng dữ liệu theo điều kiện",
+    "description": "Lọc một dải dữ liệu dựa trên các tiêu chí bạn xác định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=UNIQUE(array, [by_col], [exactly_once])",
+    "action": "Lọc danh sách giá trị duy nhất",
+    "description": "Trả về danh sách các giá trị duy nhất từ một danh sách hoặc vùng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SORT(array, [sort_index], [sort_order], [by_col])",
+    "action": "Sắp xếp vùng dữ liệu",
+    "description": "Sắp xếp nội dung của một vùng hoặc mảng theo thứ tự tăng/giảm dần.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SORTBY(array, by_array1, [sort_order1], ...)",
+    "action": "Sắp xếp vùng theo một vùng khác",
+    "description": "Sắp xếp nội dung của một vùng dựa trên các giá trị ở vùng tương ứng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHOOSE(index_num, value1, [value2], ...)",
+    "action": "Chọn giá trị theo số thứ tự",
+    "description": "Sử dụng index_num để trả về một giá trị từ danh sách các đối số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHOOSECOLS(array, col_num1, [col_num2], ...)",
+    "action": "Trích xuất các cột chỉ định từ mảng",
+    "description": "Trả về các cột được chỉ định từ một mảng dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHOOSEROWS(array, row_num1, [row_num2], ...)",
+    "action": "Trích xuất các hàng chỉ định từ mảng",
+    "description": "Trả về các hàng được chỉ định từ một mảng dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TAKE(array, rows, [columns])",
+    "action": "Lấy N hàng/cột từ đầu hoặc cuối mảng",
+    "description": "Trả về một số lượng hàng hoặc cột liền kề nhất định từ đầu hoặc cuối mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DROP(array, rows, [columns])",
+    "action": "Loại bỏ N hàng/cột từ đầu hoặc cuối mảng",
+    "description": "Loại bỏ một số lượng hàng hoặc cột nhất định từ đầu hoặc cuối mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EXPAND(array, rows, [columns], [pad_with])",
+    "action": "Mở rộng kích thước mảng",
+    "description": "Mở rộng một mảng theo kích thước hàng và cột chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VSTACK(array1, [array2], ...)",
+    "action": "Nối chồng nhiều mảng theo chiều dọc",
+    "description": "Ghép nối các mảng theo chiều dọc thành một mảng lớn hơn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HSTACK(array1, [array2], ...)",
+    "action": "Nối ngang nhiều mảng theo chiều ngang",
+    "description": "Ghép nối các mảng theo chiều ngang thành một mảng lớn hơn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TOCOL(array, [ignore], [scan_by_column])",
+    "action": "Chuyển mảng thành một cột duy nhất",
+    "description": "Biến đổi một mảng nhiều chiều thành một cột dọc duy nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TOROW(array, [ignore], [scan_by_column])",
+    "action": "Chuyển mảng thành một hàng duy nhất",
+    "description": "Biến đổi một mảng nhiều chiều thành một hàng ngang duy nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WRAPCOLS(vector, wrap_count, [pad_with])",
+    "action": "Bọc một hàng/cột thành nhiều cột",
+    "description": "Chia một mảng một chiều thành nhiều cột theo số phần tử mỗi cột.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WRAPROWS(vector, wrap_count, [pad_with])",
+    "action": "Bọc một hàng/cột thành nhiều hàng",
+    "description": "Chia một mảng một chiều thành nhiều hàng theo số phần tử mỗi hàng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INDIRECT(ref_text, [a1])",
+    "action": "Trả về tham chiếu từ chuỗi văn bản",
+    "description": "Chuyển đổi chuỗi văn bản thành tham chiếu ô hoặc vùng thực tế.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=OFFSET(reference, rows, cols, [height], [width])",
+    "action": "Tạo vùng tham chiếu dịch chuyển động",
+    "description": "Trả về một tham chiếu dịch chuyển số hàng và số cột từ một ô/vùng gốc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ADDRESS(row_num, column_num, [abs_num], [a1], [sheet_text])",
+    "action": "Tạo chuỗi địa chỉ ô từ số hàng/cột",
+    "description": "Trả về địa chỉ ô dưới dạng văn bản dựa trên số hàng và số cột.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROW([reference])",
+    "action": "Lấy số thứ tự hàng của ô",
+    "description": "Trả về số hàng của một tham chiếu (hoặc của chính ô chứa công thức).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COLUMN([reference])",
+    "action": "Lấy số thứ tự cột của ô",
+    "description": "Trả về số cột của một tham chiếu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ROWS(array)",
+    "action": "Đếm số hàng trong mảng/vùng",
+    "description": "Trả về tổng số hàng có trong một tham chiếu hoặc mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COLUMNS(array)",
+    "action": "Đếm số cột trong mảng/vùng",
+    "description": "Trả về tổng số cột có trong một tham chiếu hoặc mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AREAS(reference)",
+    "action": "Đếm số vùng trong một tham chiếu",
+    "description": "Trả về số lượng vùng riêng biệt trong một tham chiếu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRANSPOSE(array)",
+    "action": "Chuyển đổi hàng thành cột và ngược lại",
+    "description": "Xoay chiều một vùng dữ liệu dọc thành ngang hoặc ngang thành dọc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HYPERLINK(link_location, [friendly_name])",
+    "action": "Tạo liên kết mở file hoặc trang web",
+    "description": "Tạo một phím tắt mở tài liệu trên máy, mạng nội bộ hoặc Internet.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GETPIVOTDATA(data_field, pivot_table, [field1, item1], ...)",
+    "action": "Trích xuất dữ liệu từ PivotTable",
+    "description": "Lấy dữ liệu tổng hợp từ bảng PivotTable theo tên trường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORMULATEXT(reference)",
+    "action": "Hiển thị chuỗi công thức của một ô",
+    "description": "Trả về công thức đang chứa trong ô tham chiếu dưới dạng văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IF(logical_test, value_if_true, [value_if_false])",
+    "action": "Kiểm tra điều kiện rẽ nhánh",
+    "description": "Trả về một giá trị nếu điều kiện ĐÚNG và giá trị khác nếu SAI.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IFS(logical_test1, value_if_true1, ...)",
+    "action": "Kiểm tra nhiều điều kiện nối tiếp",
+    "description": "Kiểm tra lần lượt nhiều điều kiện và trả về kết quả của điều kiện đúng đầu tiên.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AND(logical1, [logical2], ...)",
+    "action": "Kiểm tra tất cả điều kiện đều đúng",
+    "description": "Trả về TRUE nếu tất cả các đối số đều đúng, ngược lại trả về FALSE.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=OR(logical1, [logical2], ...)",
+    "action": "Kiểm tra có ít nhất một điều kiện đúng",
+    "description": "Trả về TRUE nếu bất kỳ đối số nào đúng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NOT(logical)",
+    "action": "Đảo ngược giá trị logic",
+    "description": "Đảo TRUE thành FALSE và ngược lại.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=XOR(logical1, [logical2], ...)",
+    "action": "Phép toán logic loại trừ (Exclusive OR)",
+    "description": "Trả về TRUE nếu số lượng điều kiện đúng là số lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SWITCH(expression, value1, result1, ..., [default])",
+    "action": "So khớp biểu thức với danh sách giá trị",
+    "description": "Đánh giá một biểu thức so với danh sách giá trị và trả về kết quả tương ứng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IFERROR(value, value_if_error)",
+    "action": "Bẫy mọi lỗi công thức",
+    "description": "Trả về giá trị chỉ định nếu công thức sinh lỗi (#N/A, #VALUE!, #DIV/0!...), ngược lại trả về kết quả công thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IFNA(value, value_if_na)",
+    "action": "Bẫy riêng lỗi #N/A",
+    "description": "Trả về giá trị chỉ định nếu công thức cho kết quả #N/A.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LET(name1, name_value1, calculation_or_name2, ...)",
+    "action": "Gán tên biến cục bộ trong công thức",
+    "description": "Đặt tên cho các kết quả tính toán trung gian để công thức gọn và chạy nhanh hơn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LAMBDA([parameter1, parameter2, ...], calculation)",
+    "action": "Tạo hàm tùy chỉnh không cần VBA",
+    "description": "Định nghĩa một hàm mới có thể tái sử dụng nhiều lần trong Workbook.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MAP(array1, lambda_or_array2, ...)",
+    "action": "Áp dụng LAMBDA lên từng phần tử mảng",
+    "description": "Trả về mảng mới bằng cách áp dụng hàm LAMBDA cho từng giá trị.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REDUCE([initial_value], array, lambda)",
+    "action": "Rút gọn mảng thành một giá trị tích lũy",
+    "description": "Tích lũy các phần tử của mảng thông qua hàm LAMBDA.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SCAN([initial_value], array, lambda)",
+    "action": "Quét mảng và trả về các giá trị trung gian",
+    "description": "Trả về mảng các giá trị tích lũy ở từng bước khi quét mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BYROW(array, lambda)",
+    "action": "Áp dụng LAMBDA theo từng hàng",
+    "description": "Xử lý từng hàng của mảng bằng hàm LAMBDA và trả về mảng kết quả.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BYCOL(array, lambda)",
+    "action": "Áp dụng LAMBDA theo từng cột",
+    "description": "Xử lý từng cột của mảng bằng hàm LAMBDA và trả về mảng kết quả.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MAKEARRAY(rows, cols, lambda)",
+    "action": "Tạo mảng mới theo quy tắc LAMBDA",
+    "description": "Sinh mảng có kích thước rows x cols dựa trên công thức LAMBDA.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISBLANK(value)",
+    "action": "Kiểm tra ô có trống không",
+    "description": "Trả về TRUE nếu ô tham chiếu hoàn toàn trống.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISNUMBER(value)",
+    "action": "Kiểm tra giá trị có phải là số",
+    "description": "Trả về TRUE nếu giá trị là kiểu số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISTEXT(value)",
+    "action": "Kiểm tra giá trị có phải là văn bản",
+    "description": "Trả về TRUE nếu giá trị là chuỗi văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISNONTEXT(value)",
+    "action": "Kiểm tra giá trị không phải văn bản",
+    "description": "Trả về TRUE nếu giá trị không phải chuỗi văn bản (bao gồm ô trống).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISLOGICAL(value)",
+    "action": "Kiểm tra giá trị logic TRUE/FALSE",
+    "description": "Trả về TRUE nếu giá trị là kiểu logic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISERROR(value)",
+    "action": "Kiểm tra có bất kỳ lỗi nào không",
+    "description": "Trả về TRUE nếu giá trị là bất kỳ mã lỗi nào của Excel.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISERR(value)",
+    "action": "Kiểm tra lỗi (trừ #N/A)",
+    "description": "Trả về TRUE nếu giá trị là bất kỳ lỗi nào ngoại trừ #N/A.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISNA(value)",
+    "action": "Kiểm tra riêng lỗi #N/A",
+    "description": "Trả về TRUE nếu giá trị là lỗi #N/A.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISFORMULA(reference)",
+    "action": "Kiểm tra ô có chứa công thức không",
+    "description": "Trả về TRUE nếu ô tham chiếu có chứa công thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISEVEN(number)",
+    "action": "Kiểm tra số chẵn",
+    "description": "Trả về TRUE nếu số là số chẵn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISODD(number)",
+    "action": "Kiểm tra số lẻ",
+    "description": "Trả về TRUE nếu số là số lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISOMITTED(argument)",
+    "action": "Kiểm tra tham số tùy chọn có bị bỏ qua",
+    "description": "Kiểm tra xem một đối số trong hàm LAMBDA có bị bỏ trống hay không.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TYPE(value)",
+    "action": "Xác định kiểu dữ liệu của giá trị",
+    "description": "Trả về mã số biểu thị kiểu dữ liệu (1: số, 2: chữ, 4: logic, 16: lỗi, 64: mảng).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ERROR.TYPE(error_val)",
+    "action": "Xác định mã loại lỗi",
+    "description": "Trả về một số tương ứng với từng loại lỗi (#NULL!=1, #DIV/0!=2, #VALUE!=3...).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CELL(info_type, [reference])",
+    "action": "Lấy thông tin định dạng/vị trí của ô",
+    "description": "Trả về thông tin về định dạng, vị trí hoặc nội dung của một ô.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INFO(type_text)",
+    "action": "Lấy thông tin môi trường hệ thống",
+    "description": "Trả về thông tin về môi trường làm việc hiện tại của Excel.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=N(value)",
+    "action": "Chuyển đổi giá trị sang dạng số",
+    "description": "Chuyển đổi giá trị thành số (ngày thành số sê-ri, TRUE thành 1, chữ thành 0).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NA()",
+    "action": "Trả về giá trị lỗi #N/A",
+    "description": "Tạo ra lỗi #N/A (thường dùng để đánh dấu dữ liệu chưa có trên biểu đồ).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LEFT(text, [num_chars])",
+    "action": "Cắt ký tự từ bên trái",
+    "description": "Trích xuất số ký tự chỉ định tính từ đầu bên trái của chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RIGHT(text, [num_chars])",
+    "action": "Cắt ký tự từ bên phải",
+    "description": "Trích xuất số ký tự chỉ định tính từ cuối bên phải của chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MID(text, start_num, num_chars)",
+    "action": "Cắt ký tự ở giữa chuỗi",
+    "description": "Trích xuất số ký tự chỉ định bắt đầu từ vị trí bất kỳ trong chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LEN(text)",
+    "action": "Đếm số ký tự trong chuỗi",
+    "description": "Trả về tổng số ký tự của một chuỗi văn bản (bao gồm cả dấu cách).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRIM(text)",
+    "action": "Xóa khoảng trắng thừa",
+    "description": "Loại bỏ tất cả khoảng trắng thừa ở đầu, cuối và chỉ giữ lại 1 dấu cách giữa các từ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CLEAN(text)",
+    "action": "Xóa ký tự điều khiển không in được",
+    "description": "Loại bỏ các ký tự không in được thường phát sinh khi nhập dữ liệu từ hệ thống khác.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONCAT(text1, [text2], ...)",
+    "action": "Nối nhiều chuỗi/vùng văn bản",
+    "description": "Kết hợp văn bản từ nhiều vùng hoặc chuỗi lại thành một chuỗi liền.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONCATENATE(text1, [text2], ...)",
+    "action": "Nối các chuỗi văn bản (phiên bản cũ)",
+    "description": "Ghép nhiều mục văn bản thành một chuỗi duy nhất.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TEXTJOIN(delimiter, ignore_empty, text1, ...)",
+    "action": "Ghép chuỗi có dấu phân cách",
+    "description": "Nối các chuỗi/vùng với ký tự phân cách chỉ định và tùy chọn bỏ qua ô trống.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TEXTSPLIT(text, col_delimiter, [row_delimiter], [ignore_empty], ...)",
+    "action": "Tách chuỗi thành nhiều ô/cột/hàng",
+    "description": "Tách một chuỗi văn bản thành các ô riêng biệt dựa trên dấu phân cách.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TEXTBEFORE(text, delimiter, [instance_num], ...)",
+    "action": "Lấy phần chữ đứng trước dấu phân cách",
+    "description": "Trả về phần văn bản xuất hiện trước một ký tự hoặc chuỗi phân cách.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TEXTAFTER(text, delimiter, [instance_num], ...)",
+    "action": "Lấy phần chữ đứng sau dấu phân cách",
+    "description": "Trả về phần văn bản xuất hiện sau một ký tự hoặc chuỗi phân cách.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FIND(find_text, within_text, [start_num])",
+    "action": "Tìm vị trí chuỗi con (phân biệt HOA/thường)",
+    "description": "Trả về vị trí bắt đầu của chuỗi con trong chuỗi gốc, có phân biệt chữ hoa/thường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SEARCH(find_text, within_text, [start_num])",
+    "action": "Tìm vị trí chuỗi con (không phân biệt HOA/thường)",
+    "description": "Trả về vị trí bắt đầu của chuỗi con, không phân biệt hoa/thường và hỗ trợ ký tự đại diện (*, ?).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUBSTITUTE(text, old_text, new_text, [instance_num])",
+    "action": "Thay thế nội dung chuỗi cũ bằng mới",
+    "description": "Thay thế một đoạn văn bản cụ thể bằng văn bản mới trong chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REPLACE(old_text, start_num, num_chars, new_text)",
+    "action": "Thay thế ký tự theo vị trí",
+    "description": "Thay thế một phần của chuỗi văn bản dựa trên vị trí bắt đầu và độ dài.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=UPPER(text)",
+    "action": "Chuyển toàn bộ thành CHỮ IN HOA",
+    "description": "Đổi tất cả các chữ cái trong chuỗi thành chữ in hoa.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOWER(text)",
+    "action": "Chuyển toàn bộ thành chữ thường",
+    "description": "Đổi tất cả các chữ cái trong chuỗi thành chữ thường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PROPER(text)",
+    "action": "Viết Hoa Chữ Cái Đầu Mỗi Từ",
+    "description": "Viết hoa chữ cái đầu tiên của mỗi từ và chuyển các chữ còn lại thành chữ thường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EXACT(text1, text2)",
+    "action": "So sánh hai chuỗi giống nhau tuyệt đối",
+    "description": "Trả về TRUE nếu hai chuỗi giống hệt nhau (có phân biệt chữ HOA và chữ thường).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TEXT(value, format_text)",
+    "action": "Định dạng số/ngày thành chuỗi văn bản",
+    "description": "Chuyển đổi một giá trị số hoặc ngày tháng sang chuỗi theo mẫu định dạng chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VALUE(text)",
+    "action": "Chuyển chuỗi số thành giá trị số",
+    "description": "Chuyển đổi một chuỗi văn bản đại diện cho số thành dạng số thực để tính toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NUMBERVALUE(text, [decimal_separator], [group_separator])",
+    "action": "Chuyển chuỗi số theo dấu thập phân tùy chọn",
+    "description": "Chuyển đổi văn bản thành số độc lập với thiết lập vùng của máy.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VALUETOTEXT(value, [format])",
+    "action": "Chuyển bất kỳ giá trị nào thành văn bản",
+    "description": "Trả về chuỗi văn bản từ bất kỳ giá trị nào.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ARRAYTOTEXT(array, [format])",
+    "action": "Chuyển toàn bộ mảng thành chuỗi văn bản",
+    "description": "Trả về một chuỗi văn bản chứa tất cả các phần tử của mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REPT(text, number_times)",
+    "action": "Lặp lại chuỗi ký tự nhiều lần",
+    "description": "Lặp lại một văn bản với số lần chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHAR(number)",
+    "action": "Trả về ký tự từ mã ASCII/ANSI",
+    "description": "Trả về ký tự tương ứng với mã số (1–255). VD: CHAR(10) để xuống dòng trong ô.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CODE(text)",
+    "action": "Lấy mã số ASCII/ANSI của ký tự đầu tiên",
+    "description": "Trả về mã số của ký tự đầu tiên trong chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=UNICHAR(number)",
+    "action": "Trả về ký tự Unicode từ mã số",
+    "description": "Trả về ký tự Unicode tương ứng với mã số. VD: UNICHAR(9745) ra ☑.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=UNICODE(text)",
+    "action": "Lấy mã số Unicode của ký tự đầu tiên",
+    "description": "Trả về mã số Unicode của ký tự đầu tiên trong chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DOLLAR(number, [decimals])",
+    "action": "Định dạng số thành chuỗi tiền tệ",
+    "description": "Chuyển đổi số thành văn bản sử dụng định dạng tiền tệ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FIXED(number, [decimals], [no_commas])",
+    "action": "Định dạng số thành chuỗi thập phân cố định",
+    "description": "Làm tròn số đến số thập phân chỉ định và trả về dưới dạng văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T(value)",
+    "action": "Kiểm tra và trả về văn bản",
+    "description": "Trả về chính chuỗi văn bản nếu đối số là văn bản, ngược lại trả về chuỗi rỗng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ASC(text)",
+    "action": "Đổi ký tự full-width sang half-width",
+    "description": "Chuyển đổi chữ cái/ký tự độ rộng đầy đủ (tiếng Nhật/Trung) sang nửa độ rộng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=JIS(text)",
+    "action": "Đổi ký tự half-width sang full-width",
+    "description": "Chuyển đổi chữ cái/ký tự nửa độ rộng sang độ rộng đầy đủ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TODAY()",
+    "action": "Lấy ngày hiện tại",
+    "description": "Trả về ngày hiện tại theo đồng hồ hệ thống (tự động cập nhật khi mở file).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NOW()",
+    "action": "Lấy ngày và giờ hiện tại",
+    "description": "Trả về ngày và giờ hiện tại theo đồng hồ hệ thống.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DATE(year, month, day)",
+    "action": "Tạo giá trị ngày từ năm, tháng, ngày",
+    "description": "Kết hợp 3 số năm, tháng, ngày thành một giá trị ngày tháng chuẩn của Excel.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TIME(hour, minute, second)",
+    "action": "Tạo giá trị thời gian từ giờ, phút, giây",
+    "description": "Kết hợp giờ, phút, giây thành một giá trị thời gian chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=YEAR(serial_number)",
+    "action": "Tách lấy năm từ giá trị ngày",
+    "description": "Trả về năm (1900–9999) tương ứng với một ngày.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MONTH(serial_number)",
+    "action": "Tách lấy tháng từ giá trị ngày",
+    "description": "Trả về tháng (1–12) của một ngày.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DAY(serial_number)",
+    "action": "Tách lấy ngày trong tháng",
+    "description": "Trả về ngày trong tháng (1–31) của một ngày.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HOUR(serial_number)",
+    "action": "Tách lấy giờ từ giá trị thời gian",
+    "description": "Trả về số giờ (0–23) từ một giá trị thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MINUTE(serial_number)",
+    "action": "Tách lấy phút từ giá trị thời gian",
+    "description": "Trả về số phút (0–59) từ một giá trị thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SECOND(serial_number)",
+    "action": "Tách lấy giây từ giá trị thời gian",
+    "description": "Trả về số giây (0–59) từ một giá trị thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EDATE(start_date, months)",
+    "action": "Cộng hoặc trừ số tháng từ một ngày",
+    "description": "Trả về ngày cách ngày bắt đầu đúng số tháng chỉ định (trước hoặc sau).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EOMONTH(start_date, months)",
+    "action": "Tìm ngày cuối cùng của tháng",
+    "description": "Trả về ngày cuối cùng của tháng cách ngày bắt đầu số tháng chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DATEDIF(start_date, end_date, unit)",
+    "action": "Tính khoảng cách giữa hai ngày",
+    "description": "Tính số năm (\"Y\"), tháng (\"M\"), hoặc ngày (\"D\") giữa hai mốc thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DAYS(end_date, start_date)",
+    "action": "Tính số ngày giữa hai mốc ngày",
+    "description": "Trả về tổng số ngày chênh lệch giữa ngày kết thúc và ngày bắt đầu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DAYS360(start_date, end_date, [method])",
+    "action": "Tính số ngày dựa trên năm 360 ngày",
+    "description": "Tính khoảng cách ngày theo chuẩn năm 360 ngày (12 tháng x 30 ngày).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WEEKDAY(serial_number, [return_type])",
+    "action": "Xác định thứ trong tuần",
+    "description": "Trả về số từ 1 đến 7 biểu thị thứ trong tuần của một ngày.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WEEKNUM(serial_number, [return_type])",
+    "action": "Xác định số thứ tự tuần trong năm",
+    "description": "Trả về tuần thứ mấy trong năm của ngày đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISOWEEKNUM(date)",
+    "action": "Xác định số tuần theo chuẩn ISO",
+    "description": "Trả về số tuần trong năm theo tiêu chuẩn ISO 8601.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NETWORKDAYS(start_date, end_date, [holidays])",
+    "action": "Đếm số ngày làm việc (trừ T7, CN)",
+    "description": "Tính tổng số ngày làm việc giữa hai ngày, tự động trừ Thứ 7, Chủ nhật và ngày lễ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NETWORKDAYS.INTL(start_date, end_date, [weekend], [holidays])",
+    "action": "Đếm ngày làm việc với ngày nghỉ cuối tuần tùy chỉnh",
+    "description": "Tính số ngày làm việc với tùy chọn ngày nghỉ cuối tuần bất kỳ (VD: chỉ nghỉ Chủ nhật).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WORKDAY(start_date, days, [holidays])",
+    "action": "Tính ngày hoàn thành sau N ngày làm việc",
+    "description": "Trả về ngày trước hoặc sau một số ngày làm việc nhất định (bỏ qua T7, CN, ngày lễ).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WORKDAY.INTL(start_date, days, [weekend], [holidays])",
+    "action": "Tính ngày làm việc với cuối tuần tùy chỉnh",
+    "description": "Trả về ngày sau N ngày làm việc với cấu hình ngày nghỉ cuối tuần linh hoạt.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DATEVALUE(date_text)",
+    "action": "Chuyển chuỗi ngày thành giá trị ngày",
+    "description": "Chuyển đổi một ngày lưu dưới dạng văn bản sang số sê-ri ngày của Excel.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TIMEVALUE(time_text)",
+    "action": "Chuyển chuỗi giờ thành giá trị thời gian",
+    "description": "Chuyển đổi thời gian lưu dưới dạng văn bản sang số thập phân thời gian của Excel.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=YEARFRAC(start_date, end_date, [basis])",
+    "action": "Tính tỷ lệ phần năm giữa hai ngày",
+    "description": "Trả về phần thập phân của năm đại diện cho số ngày giữa hai mốc thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PMT(rate, nper, pv, [fv], [type])",
+    "action": "Tính khoản thanh toán định kỳ (gốc + lãi)",
+    "description": "Tính số tiền phải trả cố định mỗi kỳ cho khoản vay với lãi suất không đổi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PPMT(rate, per, nper, pv, [fv], [type])",
+    "action": "Tính phần tiền gốc trả trong một kỳ",
+    "description": "Tính phần thanh toán nợ gốc cho một kỳ cụ thể của khoản vay.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IPMT(rate, per, nper, pv, [fv], [type])",
+    "action": "Tính phần tiền lãi trả trong một kỳ",
+    "description": "Tính phần thanh toán tiền lãi cho một kỳ cụ thể của khoản vay.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PV(rate, nper, pmt, [fv], [type])",
+    "action": "Tính giá trị hiện tại (Present Value)",
+    "description": "Tính tổng giá trị hiện tại của một chuỗi các khoản thanh toán tương lai.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FV(rate, nper, pmt, [pv], [type])",
+    "action": "Tính giá trị tương lai (Future Value)",
+    "description": "Tính giá trị tương lai của một khoản đầu tư dựa trên các khoản góp đều và lãi suất cố định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NPER(rate, pmt, pv, [fv], [type])",
+    "action": "Tính tổng số kỳ thanh toán",
+    "description": "Tính số kỳ cần thiết để trả hết khoản vay hoặc đạt mục tiêu đầu tư.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RATE(nper, pmt, pv, [fv], [type], [guess])",
+    "action": "Tính lãi suất mỗi kỳ",
+    "description": "Trả về lãi suất mỗi kỳ của một khoản niên kim hoặc khoản vay.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NPV(rate, value1, [value2], ...)",
+    "action": "Tính giá trị hiện tại ròng (NPV)",
+    "description": "Tính giá trị hiện tại ròng của khoản đầu tư dựa trên tỷ suất chiết khấu và dòng tiền.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=XNPV(rate, values, dates)",
+    "action": "Tính NPV cho dòng tiền không đều kỳ",
+    "description": "Trả về giá trị hiện tại ròng cho một lịch trình dòng tiền theo ngày cụ thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IRR(values, [guess])",
+    "action": "Tính tỷ suất hoàn vốn nội bộ (IRR)",
+    "description": "Trả về tỷ suất hoàn vốn nội bộ cho một chuỗi dòng tiền định kỳ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=XIRR(values, dates, [guess])",
+    "action": "Tính IRR cho dòng tiền không đều kỳ",
+    "description": "Trả về tỷ suất hoàn vốn nội bộ cho một lịch trình dòng tiền theo ngày cụ thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MIRR(values, finance_rate, reinvest_rate)",
+    "action": "Tính tỷ suất hoàn vốn nội bộ có điều chỉnh",
+    "description": "Trả về IRR có tính đến chi phí vay vốn và lãi suất tái đầu tư.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SLN(cost, salvage, life)",
+    "action": "Tính khấu hao đường thẳng",
+    "description": "Trả về mức khấu hao tài sản cố định theo phương pháp đường thẳng cho một kỳ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DB(cost, salvage, life, period, [month])",
+    "action": "Tính khấu hao theo số dư giảm dần cố định",
+    "description": "Trả về khấu hao tài sản trong một kỳ theo phương pháp số dư giảm dần cố định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DDB(cost, salvage, life, period, [factor])",
+    "action": "Tính khấu hao theo số dư giảm dần kép",
+    "description": "Trả về khấu hao tài sản theo phương pháp số dư giảm dần kép.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SYD(cost, salvage, life, per)",
+    "action": "Tính khấu hao theo tổng số năm sử dụng",
+    "description": "Trả về khấu hao theo tổng số thứ tự năm sử dụng của tài sản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VDB(cost, salvage, life, start_period, end_period, [factor], [no_switch])",
+    "action": "Tính khấu hao số dư giảm dần biến đổi",
+    "description": "Trả về khấu hao tài sản cho bất kỳ khoảng thời gian nào chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EFFECT(nominal_rate, npery)",
+    "action": "Tính lãi suất thực tế hàng năm",
+    "description": "Trả về lãi suất thực tế hàng năm dựa trên lãi suất danh nghĩa và số kỳ ghép lãi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NOMINAL(effect_rate, npery)",
+    "action": "Tính lãi suất danh nghĩa hàng năm",
+    "description": "Trả về lãi suất danh nghĩa hàng năm dựa trên lãi suất thực tế và số kỳ ghép lãi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUMIPMT(rate, nper, pv, start_period, end_period, type)",
+    "action": "Tính tổng lãi tích lũy giữa hai kỳ",
+    "description": "Trả về tổng tiền lãi lũy kế phải trả cho khoản vay từ kỳ đầu đến kỳ cuối.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUMPRINC(rate, nper, pv, start_period, end_period, type)",
+    "action": "Tính tổng gốc tích lũy giữa hai kỳ",
+    "description": "Trả về tổng nợ gốc lũy kế phải trả cho khoản vay từ kỳ đầu đến kỳ cuối.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FVSCHEDULE(principal, schedule)",
+    "action": "Tính giá trị tương lai theo chuỗi lãi suất thay đổi",
+    "description": "Trả về giá trị tương lai của vốn gốc sau khi áp dụng một chuỗi lãi suất kép.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PRICE(settlement, maturity, rate, yld, redemption, frequency, [basis])",
+    "action": "Tính giá trái phiếu trả lãi định kỳ",
+    "description": "Trả về giá trên mỗi 100 mệnh giá của chứng khoán trả lãi định kỳ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=YIELD(settlement, maturity, rate, pr, redemption, frequency, [basis])",
+    "action": "Tính lợi suất trái phiếu trả lãi định kỳ",
+    "description": "Trả về lợi suất của chứng khoán trả lãi định kỳ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ACCRINT(issue, first_interest, settlement, rate, par, frequency, [basis], [calc_method])",
+    "action": "Tính lãi tích lũy của trái phiếu trả lãi định kỳ",
+    "description": "Trả về tiền lãi cộng dồn của chứng khoán trả lãi định kỳ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DURATION(settlement, maturity, coupon, yld, frequency, [basis])",
+    "action": "Tính kỳ hạn Macauley của chứng khoán",
+    "description": "Trả về thời gian đáo hạn bình quân gia quyền của chứng khoán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MDURATION(settlement, maturity, coupon, yld, frequency, [basis])",
+    "action": "Tính kỳ hạn điều chỉnh của chứng khoán",
+    "description": "Trả về thời gian đáo hạn điều chỉnh Macauley cho chứng khoán mệnh giá 100.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DOLLARDE(fractional_dollar, fraction)",
+    "action": "Đổi giá dạng phân số sang thập phân",
+    "description": "Chuyển đổi giá tiền tệ biểu thị dưới dạng phân số sang số thập phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DOLLARFR(decimal_dollar, fraction)",
+    "action": "Đổi giá dạng thập phân sang phân số",
+    "description": "Chuyển đổi giá tiền tệ biểu thị dưới dạng số thập phân sang phân số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DSUM(database, field, criteria)",
+    "action": "Tính tổng trong cơ sở dữ liệu theo điều kiện",
+    "description": "Cộng các số trong cột trường của các bản ghi thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DAVERAGE(database, field, criteria)",
+    "action": "Tính trung bình trong cơ sở dữ liệu",
+    "description": "Tính trung bình các giá trị trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DCOUNT(database, field, criteria)",
+    "action": "Đếm ô số trong cơ sở dữ liệu",
+    "description": "Đếm các ô chứa số trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DCOUNTA(database, field, criteria)",
+    "action": "Đếm ô không trống trong cơ sở dữ liệu",
+    "description": "Đếm các ô không trống trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DMAX(database, field, criteria)",
+    "action": "Tìm giá trị lớn nhất trong cơ sở dữ liệu",
+    "description": "Trả về số lớn nhất trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DMIN(database, field, criteria)",
+    "action": "Tìm giá trị nhỏ nhất trong cơ sở dữ liệu",
+    "description": "Trả về số nhỏ nhất trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DGET(database, field, criteria)",
+    "action": "Trích xuất một bản ghi duy nhất từ CSDL",
+    "description": "Trích xuất một giá trị duy nhất từ cột thỏa mãn vùng điều kiện (báo lỗi nếu có >1 kết quả).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DPRODUCT(database, field, criteria)",
+    "action": "Tính tích các giá trị trong cơ sở dữ liệu",
+    "description": "Nhân các giá trị trong cột trường thỏa mãn vùng điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DSTDEV(database, field, criteria)",
+    "action": "Tính độ lệch chuẩn mẫu trong CSDL",
+    "description": "Ước tính độ lệch chuẩn dựa trên một mẫu từ các bản ghi CSDL khớp điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DVAR(database, field, criteria)",
+    "action": "Tính phương sai mẫu trong CSDL",
+    "description": "Ước tính phương sai dựa trên một mẫu từ các bản ghi CSDL khớp điều kiện.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WEBSERVICE(url)",
+    "action": "Lấy dữ liệu từ dịch vụ Web API",
+    "description": "Trả về dữ liệu văn bản/XML từ một dịch vụ web trên Internet hoặc mạng nội bộ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ENCODEURL(text)",
+    "action": "Mã hóa chuỗi theo chuẩn URL",
+    "description": "Trả về một chuỗi đã được mã hóa phần trăm (%) để truyền qua địa chỉ URL.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FILTERXML(xml, xpath)",
+    "action": "Trích xuất dữ liệu từ chuỗi XML bằng XPath",
+    "description": "Trả về dữ liệu cụ thể từ nội dung XML bằng biểu thức XPath.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMAGE(source, [alt_text], [sizing], [height], [width])",
+    "action": "Chèn hình ảnh trực tiếp vào ô từ URL",
+    "description": "Chèn hình ảnh từ nguồn web vào bên trong ô tính kèm tùy chọn kích thước.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STOCKHISTORY(stock, start_date, [end_date], [interval], [headers], ...)",
+    "action": "Lấy lịch sử giá chứng khoán/tiền tệ",
+    "description": "Truy xuất dữ liệu lịch sử về công cụ tài chính theo thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BIN2DEC(number)",
+    "action": "Đổi số nhị phân sang thập phân",
+    "description": "Chuyển đổi số hệ nhị phân (cơ số 2) sang hệ thập phân (cơ số 10).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BIN2HEX(number, [places])",
+    "action": "Đổi số nhị phân sang thập lục phân",
+    "description": "Chuyển đổi số hệ nhị phân sang hệ thập lục phân (Hex).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BIN2OCT(number, [places])",
+    "action": "Đổi số nhị phân sang bát phân",
+    "description": "Chuyển đổi số hệ nhị phân sang hệ bát phân (cơ số 8).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DEC2BIN(number, [places])",
+    "action": "Đổi số thập phân sang nhị phân",
+    "description": "Chuyển đổi số hệ thập phân sang hệ nhị phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DEC2HEX(number, [places])",
+    "action": "Đổi số thập phân sang thập lục phân",
+    "description": "Chuyển đổi số hệ thập phân sang hệ thập lục phân (Hex).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DEC2OCT(number, [places])",
+    "action": "Đổi số thập phân sang bát phân",
+    "description": "Chuyển đổi số hệ thập phân sang hệ bát phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HEX2BIN(number, [places])",
+    "action": "Đổi số thập lục phân sang nhị phân",
+    "description": "Chuyển đổi số hệ thập lục phân sang hệ nhị phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HEX2DEC(number)",
+    "action": "Đổi số thập lục phân sang thập phân",
+    "description": "Chuyển đổi số hệ thập lục phân sang hệ thập phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HEX2OCT(number, [places])",
+    "action": "Đổi số thập lục phân sang bát phân",
+    "description": "Chuyển đổi số hệ thập lục phân sang hệ bát phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=OCT2BIN(number, [places])",
+    "action": "Đổi số bát phân sang nhị phân",
+    "description": "Chuyển đổi số hệ bát phân sang hệ nhị phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=OCT2DEC(number)",
+    "action": "Đổi số bát phân sang thập phân",
+    "description": "Chuyển đổi số hệ bát phân sang hệ thập phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=OCT2HEX(number, [places])",
+    "action": "Đổi số bát phân sang thập lục phân",
+    "description": "Chuyển đổi số hệ bát phân sang hệ thập lục phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BITAND(number1, number2)",
+    "action": "Phép toán Bitwise AND",
+    "description": "Trả về phép toán AND theo từng bit của hai số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BITOR(number1, number2)",
+    "action": "Phép toán Bitwise OR",
+    "description": "Trả về phép toán OR theo từng bit của hai số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BITXOR(number1, number2)",
+    "action": "Phép toán Bitwise XOR",
+    "description": "Trả về phép toán XOR theo từng bit của hai số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BITLSHIFT(number, shift_amount)",
+    "action": "Dịch bit sang trái",
+    "description": "Trả về giá trị số được dịch sang trái shift_amount bit.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BITRSHIFT(number, shift_amount)",
+    "action": "Dịch bit sang phải",
+    "description": "Trả về giá trị số được dịch sang phải shift_amount bit.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COMPLEX(real_num, i_num, [suffix])",
+    "action": "Tạo số phức từ phần thực và phần ảo",
+    "description": "Chuyển đổi hệ số thực và ảo thành số phức dạng x + yi hoặc x + yj.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMABS(inumber)",
+    "action": "Tính mô-đun của số phức",
+    "description": "Trả về giá trị tuyệt đối (mô-đun) của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMAGINARY(inumber)",
+    "action": "Lấy hệ số phần ảo của số phức",
+    "description": "Trả về hệ số phần ảo của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMREAL(inumber)",
+    "action": "Lấy hệ số phần thực của số phức",
+    "description": "Trả về hệ số phần thực của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSUM(inumber1, [inumber2], ...)",
+    "action": "Tính tổng các số phức",
+    "description": "Trả về tổng của hai hay nhiều số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSUB(inumber1, inumber2)",
+    "action": "Tính hiệu hai số phức",
+    "description": "Trả về hiệu của hai số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMPRODUCT(inumber1, [inumber2], ...)",
+    "action": "Tính tích các số phức",
+    "description": "Trả về tích của các số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMDIV(inumber1, inumber2)",
+    "action": "Tính thương hai số phức",
+    "description": "Trả về thương của hai số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ACOTH(number)",
+    "action": "Tính Arccot hyperbolic",
+    "description": "Trả về nghịch đảo cotang hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ACOT(number)",
+    "action": "Tính Arccot",
+    "description": "Trả về giá trị chính của arccotang của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ASINH(number)",
+    "action": "Tính Arcsin hyperbolic",
+    "description": "Trả về nghịch đảo sin hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ACOSH(number)",
+    "action": "Tính Arccos hyperbolic",
+    "description": "Trả về nghịch đảo cosin hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ATANH(number)",
+    "action": "Tính Arctan hyperbolic",
+    "description": "Trả về nghịch đảo tang hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SINH(number)",
+    "action": "Tính Sin hyperbolic",
+    "description": "Trả về sin hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COSH(number)",
+    "action": "Tính Cos hyperbolic",
+    "description": "Trả về cosin hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TANH(number)",
+    "action": "Tính Tan hyperbolic",
+    "description": "Trả về tang hyperbolic của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COT(number)",
+    "action": "Tính Cotang của góc",
+    "description": "Trả về cotang của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COTH(number)",
+    "action": "Tính Cotang hyperbolic",
+    "description": "Trả về cotang hyperbolic của một góc hyperbolic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CSC(number)",
+    "action": "Tính Cosecant của góc",
+    "description": "Trả về cosecant (1/sin) của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CSCH(number)",
+    "action": "Tính Cosecant hyperbolic",
+    "description": "Trả về cosecant hyperbolic của một góc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SEC(number)",
+    "action": "Tính Secant của góc",
+    "description": "Trả về secant (1/cos) của một góc tính bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SECH(number)",
+    "action": "Tính Secant hyperbolic",
+    "description": "Trả về secant hyperbolic của một góc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COMBINA(number, number_chosen)",
+    "action": "Tính tổ hợp lặp",
+    "description": "Trả về số tổ hợp có lặp của một số lượng mục cho trước.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERMUTATIONA(number, number_chosen)",
+    "action": "Tính chỉnh hợp lặp",
+    "description": "Trả về số chỉnh hợp có lặp có thể chọn từ tổng số đối tượng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MULTINOMIAL(number1, [number2], ...)",
+    "action": "Tính hệ số đa thức",
+    "description": "Trả về tỷ số giữa giai thừa của tổng các giá trị với tích các giai thừa.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FACTDOUBLE(number)",
+    "action": "Tính giai thừa kép",
+    "description": "Trả về giai thừa kép (n!!) của một số.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SQRTPI(number)",
+    "action": "Tính căn bậc hai của (số * Pi)",
+    "description": "Trả về căn bậc hai của tích (number * pi).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMX2MY2(array_x, array_y)",
+    "action": "Tổng hiệu bình phương hai mảng",
+    "description": "Trả về tổng hiệu các bình phương của các giá trị tương ứng trong hai mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMX2PY2(array_x, array_y)",
+    "action": "Tổng của tổng bình phương hai mảng",
+    "description": "Trả về tổng của tổng các bình phương của các giá trị tương ứng trong hai mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SUMXMY2(array_x, array_y)",
+    "action": "Tổng bình phương hiệu hai mảng",
+    "description": "Trả về tổng bình phương các hiệu của các giá trị tương ứng trong hai mảng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BASE(number, radix, [min_length])",
+    "action": "Đổi số thập phân sang cơ số bất kỳ (2–36)",
+    "description": "Chuyển đổi một số sang biểu diễn văn bản theo cơ số cho trước.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DECIMAL(text, radix)",
+    "action": "Đổi chuỗi cơ số bất kỳ sang thập phân",
+    "description": "Chuyển đổi biểu diễn văn bản của một số ở cơ số cho trước thành số thập phân.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BETA.DIST(x, alpha, beta, cumulative, [A], [B])",
+    "action": "Tính phân phối xác suất tích lũy Beta",
+    "description": "Trả về hàm phân phối tích lũy Beta.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BETA.INV(probability, alpha, beta, [A], [B])",
+    "action": "Tính nghịch đảo phân phối Beta",
+    "description": "Trả về nghịch đảo của hàm phân phối tích lũy Beta.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BINOM.DIST(number_s, trials, probability_s, cumulative)",
+    "action": "Tính phân phối nhị thức",
+    "description": "Trả về xác suất phân phối nhị thức cho từng số lần thử.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BINOM.DIST.RANGE(trials, probability_s, number_s, [number_s2])",
+    "action": "Tính xác suất nhị thức trong khoảng",
+    "description": "Trả về xác suất của kết quả thử nghiệm theo phân phối nhị thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BINOM.INV(trials, probability_s, alpha)",
+    "action": "Tính giá trị nhỏ nhất của phân phối nhị thức",
+    "description": "Trả về giá trị nhỏ nhất mà phân phối nhị thức tích lũy lớn hơn hoặc bằng tiêu chí.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHISQ.DIST(x, deg_freedom, cumulative)",
+    "action": "Tính phân phối Chi bình phương lệch trái",
+    "description": "Trả về xác suất lệch trái của phân phối Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHISQ.DIST.RT(x, deg_freedom)",
+    "action": "Tính phân phối Chi bình phương lệch phải",
+    "description": "Trả về xác suất lệch phải của phân phối Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHISQ.INV(probability, deg_freedom)",
+    "action": "Tính nghịch đảo phân phối Chi bình phương",
+    "description": "Trả về nghịch đảo xác suất lệch trái của phân phối Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHISQ.INV.RT(probability, deg_freedom)",
+    "action": "Tính nghịch đảo Chi bình phương lệch phải",
+    "description": "Trả về nghịch đảo xác suất lệch phải của phân phối Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONFIDENCE.T(alpha, standard_dev, size)",
+    "action": "Tính khoảng tin cậy (phân phối Student's t)",
+    "description": "Trả về khoảng tin cậy cho giá trị trung bình tổng thể bằng phân phối t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EXPON.DIST(x, lambda, cumulative)",
+    "action": "Tính phân phối hàm mũ",
+    "description": "Trả về phân phối xác suất hàm mũ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=F.DIST(x, deg_freedom1, deg_freedom2, cumulative)",
+    "action": "Tính phân phối xác suất F",
+    "description": "Trả về phân phối xác suất F (mức độ đa dạng giữa hai tập dữ liệu).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=F.DIST.RT(x, deg_freedom1, deg_freedom2)",
+    "action": "Tính phân phối xác suất F lệch phải",
+    "description": "Trả về phân phối xác suất F lệch phải.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=F.INV(probability, deg_freedom1, deg_freedom2)",
+    "action": "Tính nghịch đảo phân phối F",
+    "description": "Trả về nghịch đảo của phân phối xác suất F.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=F.INV.RT(probability, deg_freedom1, deg_freedom2)",
+    "action": "Tính nghịch đảo phân phối F lệch phải",
+    "description": "Trả về nghịch đảo của phân phối xác suất F lệch phải.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FISHER(x)",
+    "action": "Tính phép biến đổi Fisher",
+    "description": "Trả về phép biến đổi Fisher tại x.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FISHERINV(y)",
+    "action": "Tính nghịch đảo phép biến đổi Fisher",
+    "description": "Trả về nghịch đảo của phép biến đổi Fisher.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMA(number)",
+    "action": "Tính giá trị hàm Gamma",
+    "description": "Trả về giá trị của hàm Gamma tại số đã cho.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMA.DIST(x, alpha, beta, cumulative)",
+    "action": "Tính phân phối Gamma",
+    "description": "Trả về phân phối xác suất Gamma.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMA.INV(probability, alpha, beta)",
+    "action": "Tính nghịch đảo phân phối Gamma",
+    "description": "Trả về nghịch đảo của phân phối tích lũy Gamma.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMALN(x)",
+    "action": "Tính logarit tự nhiên của hàm Gamma",
+    "description": "Trả về logarit tự nhiên của hàm Gamma, Γ(x).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAUSS(z)",
+    "action": "Tính xác suất chuẩn tắc từ 0 đến z",
+    "description": "Trả về xác suất một thành viên của tổng thể chuẩn rơi vào khoảng giữa trung bình và z độ lệch chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HYPGEOM.DIST(sample_s, number_sample, population_s, number_pop, cumulative)",
+    "action": "Tính phân phối siêu bội",
+    "description": "Trả về phân phối siêu bội.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LINEST(known_y's, [known_x's], [const], [stats])",
+    "action": "Tính tham số hồi quy tuyến tính (mảng)",
+    "description": "Trả về mảng thống kê mô tả đường thẳng khớp nhất với dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOGEST(known_y's, [known_x's], [const], [stats])",
+    "action": "Tính tham số hồi quy hàm mũ (mảng)",
+    "description": "Trả về mảng thống kê mô tả đường cong hàm mũ khớp nhất với dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOGNORM.DIST(x, mean, standard_dev, cumulative)",
+    "action": "Tính phân phối logarit chuẩn",
+    "description": "Trả về phân phối tích lũy logarit chuẩn của x.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOGNORM.INV(probability, mean, standard_dev)",
+    "action": "Tính nghịch đảo phân phối logarit chuẩn",
+    "description": "Trả về nghịch đảo của phân phối tích lũy logarit chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NEGBINOM.DIST(number_f, number_s, probability_s, cumulative)",
+    "action": "Tính phân phối nhị thức âm",
+    "description": "Trả về phân phối nhị thức âm.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PHI(x)",
+    "action": "Tính hàm mật độ phân phối chuẩn tắc",
+    "description": "Trả về giá trị hàm mật độ của phân phối chuẩn tắc tại x.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=POISSON.DIST(x, mean, cumulative)",
+    "action": "Tính phân phối Poisson",
+    "description": "Trả về phân phối xác suất Poisson (dự đoán số sự kiện xảy ra trong khoảng thời gian).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PROB(x_range, prob_range, [lower_limit], [upper_limit])",
+    "action": "Tính xác suất giá trị nằm trong khoảng",
+    "description": "Trả về xác suất các giá trị trong một vùng nằm giữa hai giới hạn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STANDARDIZE(x, mean, standard_dev)",
+    "action": "Chuẩn hóa giá trị (tính Z-score)",
+    "description": "Trả về một giá trị đã được chuẩn hóa từ phân phối đặc trưng bởi trung bình và độ lệch chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STEYX(known_y's, known_x's)",
+    "action": "Tính sai số chuẩn của dự báo hồi quy",
+    "description": "Trả về sai số chuẩn của giá trị y dự đoán cho mỗi x trong hồi quy.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.DIST.2T(x, deg_freedom)",
+    "action": "Tính phân phối Student's t hai phía",
+    "description": "Trả về phân phối Student's t hai phía.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.DIST.RT(x, deg_freedom)",
+    "action": "Tính phân phối Student's t lệch phải",
+    "description": "Trả về phân phối Student's t lệch phải.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.INV(probability, deg_freedom)",
+    "action": "Tính nghịch đảo phân phối Student's t",
+    "description": "Trả về nghịch đảo lệch trái của phân phối Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=T.INV.2T(probability, deg_freedom)",
+    "action": "Tính nghịch đảo phân phối Student's t hai phía",
+    "description": "Trả về nghịch đảo hai phía của phân phối Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WEIBULL.DIST(x, alpha, beta, cumulative)",
+    "action": "Tính phân phối Weibull",
+    "description": "Trả về phân phối Weibull (hay dùng trong phân tích độ tin cậy, tuổi thọ linh kiện).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=Z.TEST(array, x, [sigma])",
+    "action": "Tính giá trị xác suất một phía kiểm định Z",
+    "description": "Trả về giá trị xác suất một phía của kiểm định Z.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST.ETS(target_date, values, timeline, [seasonality], [data_completion], [aggregation])",
+    "action": "Dự báo chuỗi thời gian theo mùa (ETS)",
+    "description": "Dự báo giá trị tương lai dựa trên dữ liệu lịch sử có tính chu kỳ/mùa vụ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST.ETS.CONFINT(target_date, values, timeline, [confidence_level], ...)",
+    "action": "Tính khoảng tin cậy cho dự báo ETS",
+    "description": "Trả về khoảng tin cậy cho giá trị dự báo tại ngày mục tiêu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST.ETS.SEASONALITY(values, timeline, [data_completion], [aggregation])",
+    "action": "Phát hiện độ dài chu kỳ mùa vụ",
+    "description": "Trả về độ dài của mẫu lặp lại mà Excel phát hiện được cho chuỗi thời gian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST.ETS.STAT(values, timeline, statistic_type, [seasonality], ...)",
+    "action": "Lấy chỉ số thống kê của dự báo ETS",
+    "description": "Trả về giá trị thống kê cụ thể của thuật toán làm mượt mũ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SHEET([value])",
+    "action": "Lấy số thứ tự của trang tính (Sheet)",
+    "description": "Trả về số thứ tự của trang tính được tham chiếu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SHEETS([reference])",
+    "action": "Đếm tổng số trang tính trong tham chiếu/file",
+    "description": "Trả về số lượng trang tính có trong một tham chiếu hoặc toàn bộ Workbook.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BAHTTEXT(number)",
+    "action": "Chuyển số sang chữ tiền tệ Thái Lan",
+    "description": "Chuyển đổi một số thành văn bản tiếng Thái kèm hậu tố Baht.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CALL(register_id, [argument1], ...)",
+    "action": "Gọi thủ tục trong thư viện DLL",
+    "description": "Gọi một thủ tục trong thư viện liên kết động (DLL) hoặc tài nguyên mã.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REGISTER.ID(module_text, procedure, [type_text])",
+    "action": "Lấy ID đăng ký của thư viện DLL",
+    "description": "Trả về ID đăng ký của thư viện liên kết động đã chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBEVALUE(connection, [member_expression1], ...)",
+    "action": "Lấy giá trị tổng hợp từ khối dữ liệu Cube",
+    "description": "Trả về một giá trị tổng hợp từ khối dữ liệu OLAP/Data Model.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBEMEMBER(connection, member_expression, [caption])",
+    "action": "Lấy thành viên/bộ từ khối dữ liệu Cube",
+    "description": "Trả về một thành viên hoặc bộ trong khối dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBESET(connection, set_expression, [caption], [sort_order], [sort_by])",
+    "action": "Xác định tập hợp thành viên Cube",
+    "description": "Xác định một tập hợp các thành viên hoặc bộ được tính toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBESETCOUNT(set)",
+    "action": "Đếm số phần tử trong tập hợp Cube",
+    "description": "Trả về số lượng mục trong một tập hợp Cube.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBERANKEDMEMBER(connection, set_expression, rank, [caption])",
+    "action": "Lấy thành viên xếp hạng thứ N trong Cube",
+    "description": "Trả về thành viên thứ n hoặc được xếp hạng trong một tập hợp.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBEMEMBERPROPERTY(connection, member_expression, property)",
+    "action": "Lấy thuộc tính của thành viên Cube",
+    "description": "Trả về giá trị của một thuộc tính thành viên từ khối dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CUBEKPIMEMBER(connection, kpi_name, kpi_property, [caption])",
+    "action": "Lấy thuộc tính KPI từ khối dữ liệu Cube",
+    "description": "Trả về thuộc tính chỉ số hiệu suất chính (KPI) và hiển thị tên KPI.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AMORDEGRC(cost, date_purchased, first_period, salvage, period, rate, [basis])",
+    "action": "Tính khấu hao từng kỳ theo hệ số (kế toán Pháp)",
+    "description": "Trả về khấu hao cho từng kỳ kế toán có áp dụng hệ số khấu hao.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=AMORLINC(cost, date_purchased, first_period, salvage, period, rate, [basis])",
+    "action": "Tính khấu hao tuyến tính từng kỳ (kế toán Pháp)",
+    "description": "Trả về khấu hao tuyến tính cho từng kỳ kế toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPDAYBS(settlement, maturity, frequency, [basis])",
+    "action": "Tính số ngày từ đầu kỳ trả lãi đến ngày thanh toán",
+    "description": "Trả về số ngày từ đầu kỳ phiếu lãi đến ngày thanh toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPDAYS(settlement, maturity, frequency, [basis])",
+    "action": "Tính số ngày trong kỳ trả lãi chứa ngày thanh toán",
+    "description": "Trả về số ngày trong kỳ phiếu lãi chứa ngày thanh toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPDAYSNC(settlement, maturity, frequency, [basis])",
+    "action": "Tính số ngày từ ngày thanh toán đến kỳ trả lãi tiếp theo",
+    "description": "Trả về số ngày từ ngày thanh toán đến ngày trả lãi kế tiếp.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPNCD(settlement, maturity, frequency, [basis])",
+    "action": "Tìm ngày trả lãi tiếp theo sau ngày thanh toán",
+    "description": "Trả về ngày phiếu lãi tiếp theo sau ngày thanh toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPNUM(settlement, maturity, frequency, [basis])",
+    "action": "Đếm số lần trả lãi còn lại đến đáo hạn",
+    "description": "Trả về số lần trả lãi còn phải thanh toán giữa ngày thanh toán và ngày đáo hạn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COUPPCD(settlement, maturity, frequency, [basis])",
+    "action": "Tìm ngày trả lãi liền trước ngày thanh toán",
+    "description": "Trả về ngày phiếu lãi trước đó ngay trước ngày thanh toán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DISC(settlement, maturity, pr, redemption, [basis])",
+    "action": "Tính tỷ lệ chiết khấu của chứng khoán",
+    "description": "Trả về tỷ lệ chiết khấu cho một chứng khoán.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=INTRATE(settlement, maturity, investment, redemption, [basis])",
+    "action": "Tính lãi suất của chứng khoán đầu tư trọn gói",
+    "description": "Trả về lãi suất cho một chứng khoán được đầu tư toàn bộ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ODDFPRICE(settlement, maturity, issue, first_coupon, rate, yld, redemption, frequency, [basis])",
+    "action": "Tính giá chứng khoán có kỳ đầu tiên lẻ",
+    "description": "Trả về giá trên mỗi 100 mệnh giá của chứng khoán có kỳ đầu lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ODDFYIELD(settlement, maturity, issue, first_coupon, rate, pr, redemption, frequency, [basis])",
+    "action": "Tính lợi suất chứng khoán có kỳ đầu tiên lẻ",
+    "description": "Trả về lợi suất của chứng khoán có kỳ đầu lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ODDLPRICE(settlement, maturity, last_interest, rate, yld, redemption, frequency, [basis])",
+    "action": "Tính giá chứng khoán có kỳ cuối cùng lẻ",
+    "description": "Trả về giá trên mỗi 100 mệnh giá của chứng khoán có kỳ cuối lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ODDLYIELD(settlement, maturity, last_interest, rate, pr, redemption, frequency, [basis])",
+    "action": "Tính lợi suất chứng khoán có kỳ cuối cùng lẻ",
+    "description": "Trả về lợi suất của chứng khoán có kỳ cuối lẻ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PDURATION(rate, pv, fv)",
+    "action": "Tính số kỳ để khoản đầu tư đạt giá trị mong muốn",
+    "description": "Trả về số kỳ cần thiết để một khoản đầu tư đạt tới một giá trị xác định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PRICEDISC(settlement, maturity, discount, redemption, [basis])",
+    "action": "Tính giá của chứng khoán chiết khấu",
+    "description": "Trả về giá trên mỗi 100 mệnh giá của một chứng khoán chiết khấu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PRICEMAT(settlement, maturity, issue, rate, yld, [basis])",
+    "action": "Tính giá chứng khoán trả lãi khi đáo hạn",
+    "description": "Trả về giá trên mỗi 100 mệnh giá của chứng khoán trả lãi vào ngày đáo hạn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RECEIVED(settlement, maturity, investment, discount, [basis])",
+    "action": "Tính số tiền nhận được khi đáo hạn chứng khoán",
+    "description": "Trả về số tiền nhận được vào ngày đáo hạn cho chứng khoán đầu tư toàn bộ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RRI(nper, pv, fv)",
+    "action": "Tính lãi suất tăng trưởng tương đương",
+    "description": "Trả về lãi suất tương đương cho sự tăng trưởng của một khoản đầu tư.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TBILLEQ(settlement, maturity, discount)",
+    "action": "Tính lợi suất tương đương trái phiếu của tín phiếu kho bạc",
+    "description": "Trả về lợi suất tương đương trái phiếu cho tín phiếu kho bạc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TBILLPRICE(settlement, maturity, discount)",
+    "action": "Tính giá trên 100 mệnh giá của tín phiếu kho bạc",
+    "description": "Trả về giá trên mỗi 100 mệnh giá cho tín phiếu kho bạc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TBILLYIELD(settlement, maturity, pr)",
+    "action": "Tính lợi suất của tín phiếu kho bạc",
+    "description": "Trả về lợi suất cho một tín phiếu kho bạc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=YIELDDISC(settlement, maturity, pr, redemption, [basis])",
+    "action": "Tính lợi suất hàng năm của chứng khoán chiết khấu",
+    "description": "Trả về lợi suất hàng năm cho một chứng khoán chiết khấu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=YIELDMAT(settlement, maturity, issue, rate, pr, [basis])",
+    "action": "Tính lợi suất hàng năm của chứng khoán trả lãi đáo hạn",
+    "description": "Trả về lợi suất hàng năm của chứng khoán trả lãi vào ngày đáo hạn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BESSELI(x, n)",
+    "action": "Tính hàm Bessel điều chỉnh In(x)",
+    "description": "Trả về hàm Bessel điều chỉnh In(x).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BESSELJ(x, n)",
+    "action": "Tính hàm Bessel Jn(x)",
+    "description": "Trả về hàm Bessel Jn(x).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BESSELK(x, n)",
+    "action": "Tính hàm Bessel điều chỉnh Kn(x)",
+    "description": "Trả về hàm Bessel điều chỉnh Kn(x).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BESSELY(x, n)",
+    "action": "Tính hàm Bessel Yn(x)",
+    "description": "Trả về hàm Bessel Yn(x).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ERF(lower_limit, [upper_limit])",
+    "action": "Tính hàm lỗi Gauss (Error Function)",
+    "description": "Trả về hàm lỗi tích phân giữa giới hạn dưới và giới hạn trên.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ERF.PRECISE(x)",
+    "action": "Tính hàm lỗi Gauss từ 0 đến x",
+    "description": "Trả về hàm lỗi tích phân từ 0 đến x.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ERFC(x)",
+    "action": "Tính hàm lỗi bù (Complementary Error Function)",
+    "description": "Trả về hàm lỗi bù tích phân từ x đến vô cùng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ERFC.PRECISE(x)",
+    "action": "Tính hàm lỗi bù chính xác",
+    "description": "Trả về hàm ERF bù tích phân từ x đến vô cùng.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMARGUMENT(inumber)",
+    "action": "Tính góc Theta (radian) của số phức",
+    "description": "Trả về đối số theta, một góc biểu thị bằng radian.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCONJUGATE(inumber)",
+    "action": "Tính số phức liên hợp",
+    "description": "Trả về số phức liên hợp của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCOS(inumber)",
+    "action": "Tính Cosin của số phức",
+    "description": "Trả về cosin của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCOSH(inumber)",
+    "action": "Tính Cosin hyperbolic của số phức",
+    "description": "Trả về cosin hyperbolic của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCOT(inumber)",
+    "action": "Tính Cotang của số phức",
+    "description": "Trả về cotang của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCSC(inumber)",
+    "action": "Tính Cosecant của số phức",
+    "description": "Trả về cosecant của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMCSCH(inumber)",
+    "action": "Tính Cosecant hyperbolic của số phức",
+    "description": "Trả về cosecant hyperbolic của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMEXP(inumber)",
+    "action": "Tính lũy thừa cơ số e của số phức",
+    "description": "Trả về hàm mũ của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMLN(inumber)",
+    "action": "Tính logarit tự nhiên của số phức",
+    "description": "Trả về logarit tự nhiên của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMLOG10(inumber)",
+    "action": "Tính logarit cơ số 10 của số phức",
+    "description": "Trả về logarit cơ số 10 của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMLOG2(inumber)",
+    "action": "Tính logarit cơ số 2 của số phức",
+    "description": "Trả về logarit cơ số 2 của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMPOWER(inumber, number)",
+    "action": "Tính lũy thừa của số phức",
+    "description": "Trả về một số phức nâng lên lũy thừa nguyên.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSEC(inumber)",
+    "action": "Tính Secant của số phức",
+    "description": "Trả về secant của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSECH(inumber)",
+    "action": "Tính Secant hyperbolic của số phức",
+    "description": "Trả về secant hyperbolic của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSIN(inumber)",
+    "action": "Tính Sin của số phức",
+    "description": "Trả về sin của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSINH(inumber)",
+    "action": "Tính Sin hyperbolic của số phức",
+    "description": "Trả về sin hyperbolic của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMSQRT(inumber)",
+    "action": "Tính căn bậc hai của số phức",
+    "description": "Trả về căn bậc hai của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=IMTAN(inumber)",
+    "action": "Tính Tang của số phức",
+    "description": "Trả về tang của một số phức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GROUPBY(row_fields, values, function, [field_headers], [total_depth], [sort_order], [filter_array])",
+    "action": "Nhóm và tổng hợp dữ liệu theo hàng",
+    "description": "Tạo bảng tổng hợp nhóm dữ liệu động tương tự PivotTable bằng một công thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PIVOTBY(row_fields, col_fields, values, function, [field_headers], [row_total_depth], ...)",
+    "action": "Tạo bảng chéo Pivot hai chiều bằng công thức",
+    "description": "Nhóm và tổng hợp dữ liệu theo cả hàng và cột bằng một công thức động.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTOF(data_subset, data_all)",
+    "action": "Tính tỷ lệ phần trăm của tập con trên tổng",
+    "description": "Tính tỷ trọng phần trăm của một tập con dữ liệu so với toàn bộ tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRIMRANGE(range, [trim_rows], [trim_cols])",
+    "action": "Cắt bỏ các hàng và cột trống ở rìa vùng",
+    "description": "Loại bỏ các hàng hoặc cột trống ở mép ngoài của một vùng tham chiếu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REGEXTEST(text, pattern, [case_sensitivity])",
+    "action": "Kiểm tra chuỗi khớp biểu thức chính quy (Regex)",
+    "description": "Trả về TRUE nếu bất kỳ phần nào của chuỗi khớp với mẫu Regex.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REGEXEXTRACT(text, pattern, [return_mode], [case_sensitivity])",
+    "action": "Trích xuất chuỗi con bằng Regex",
+    "description": "Trích xuất một hoặc nhiều đoạn văn bản khớp với biểu thức chính quy.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REGEXREPLACE(text, pattern, replacement, [occurrence], [case_sensitivity])",
+    "action": "Thay thế chuỗi bằng biểu thức chính quy (Regex)",
+    "description": "Thay thế các đoạn văn bản khớp mẫu Regex bằng chuỗi thay thế.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TRANSLATE(text, [source_language], [target_language])",
+    "action": "Dịch văn bản sang ngôn ngữ khác trong ô",
+    "description": "Dịch trực tiếp nội dung văn bản từ ngôn ngữ nguồn sang ngôn ngữ đích.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=DETECTLANGUAGE(text)",
+    "action": "Nhận diện ngôn ngữ của đoạn văn bản",
+    "description": "Trả về mã ngôn ngữ (VD: vi, en, zh-Hans) của văn bản trong ô.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COPILOT(prompt_part1, [context1], ...)",
+    "action": "Gọi trợ lý AI xử lý và tóm tắt dữ liệu trong ô",
+    "description": "Sử dụng AI trực tiếp trong công thức Excel để phân loại, tóm tắt hoặc sinh nội dung.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FIELDVALUE(value, field_name)",
+    "action": "Trích xuất trường dữ liệu từ kiểu dữ liệu liên kết",
+    "description": "Lấy giá trị một trường cụ thể từ kiểu dữ liệu Stocks hoặc Geography.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SINGLE(value)",
+    "action": "Trả về một giá trị duy nhất (giao điểm ngầm)",
+    "description": "Trả về một giá trị đơn lẻ từ mảng/vùng dựa trên giao điểm ngầm định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ZTEST(array, x, [sigma])",
+    "action": "Kiểm định Z một phía (tương thích bản cũ)",
+    "description": "Hàm tương thích tính xác suất một phía của kiểm định Z.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TTEST(array1, array2, tails, type)",
+    "action": "Kiểm định Student's t (tương thích bản cũ)",
+    "description": "Hàm tương thích trả về xác suất liên kết với kiểm định Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FTEST(array1, array2)",
+    "action": "Kiểm định F-Test (tương thích bản cũ)",
+    "description": "Hàm tương thích trả về kết quả kiểm định F.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHITEST(actual_range, expected_range)",
+    "action": "Kiểm định Chi bình phương (tương thích bản cũ)",
+    "description": "Hàm tương thích kiểm định tính độc lập.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHIINV(probability, deg_freedom)",
+    "action": "Nghịch đảo phân phối Chi bình phương (bản cũ)",
+    "description": "Hàm tương thích tính nghịch đảo xác suất lệch trái Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CHIDIST(x, deg_freedom)",
+    "action": "Phân phối Chi bình phương lệch trái (bản cũ)",
+    "description": "Hàm tương thích tính xác suất lệch trái Chi bình phương.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FINV(probability, deg_freedom1, deg_freedom2)",
+    "action": "Nghịch đảo phân phối F (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo của phân phối xác suất F.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FDIST(x, deg_freedom1, deg_freedom2)",
+    "action": "Phân phối xác suất F (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối xác suất F.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TINV(probability, deg_freedom)",
+    "action": "Nghịch đảo phân phối Student's t (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo hai phía của phân phối Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=TDIST(x, deg_freedom, tails)",
+    "action": "Phân phối Student's t (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối xác suất Student's t.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORMINV(probability, mean, standard_dev)",
+    "action": "Nghịch đảo phân phối chuẩn (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo phân phối tích lũy chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORMDIST(x, mean, standard_dev, cumulative)",
+    "action": "Phân phối chuẩn (bản cũ)",
+    "description": "Hàm tương thích trả về hàm phân phối chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORMSINV(probability)",
+    "action": "Nghịch đảo phân phối chuẩn tắc (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo phân phối tích lũy chuẩn tắc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NORMSDIST(z)",
+    "action": "Phân phối chuẩn tắc (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối tích lũy chuẩn tắc.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOGINV(probability, mean, standard_dev)",
+    "action": "Nghịch đảo phân phối logarit chuẩn (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo phân phối logarit chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LOGNORMDIST(x, mean, standard_dev)",
+    "action": "Phân phối logarit chuẩn (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối tích lũy logarit chuẩn.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=WEIBULL(x, alpha, beta, cumulative)",
+    "action": "Phân phối Weibull (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối Weibull.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=POISSON(x, mean, cumulative)",
+    "action": "Phân phối Poisson (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối xác suất Poisson.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BINOMDIST(number_s, trials, probability_s, cumulative)",
+    "action": "Phân phối nhị thức (bản cũ)",
+    "description": "Hàm tương thích trả về xác suất phân phối nhị thức.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CRITBINOM(trials, probability_s, alpha)",
+    "action": "Giá trị tới hạn nhị thức (bản cũ)",
+    "description": "Hàm tương thích trả về giá trị nhỏ nhất của phân phối nhị thức tích lũy.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=NEGBINOMDIST(number_f, number_s, probability_s)",
+    "action": "Phân phối nhị thức âm (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối nhị thức âm.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=HYPGEOMDIST(sample_s, number_sample, population_s, number_pop)",
+    "action": "Phân phối siêu bội (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối siêu bội.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EXPONDIST(x, lambda, cumulative)",
+    "action": "Phân phối hàm mũ (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối hàm mũ.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMADIST(x, alpha, beta, cumulative)",
+    "action": "Phân phối Gamma (bản cũ)",
+    "description": "Hàm tương thích trả về phân phối Gamma.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=GAMMAINV(probability, alpha, beta)",
+    "action": "Nghịch đảo phân phối Gamma (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo phân phối Gamma.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BETADIST(x, alpha, beta, [A], [B])",
+    "action": "Phân phối Beta (bản cũ)",
+    "description": "Hàm tương thích trả về hàm mật độ xác suất tích lũy Beta.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=BETAINV(probability, alpha, beta, [A], [B])",
+    "action": "Nghịch đảo phân phối Beta (bản cũ)",
+    "description": "Hàm tương thích trả về nghịch đảo hàm mật độ tích lũy Beta.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTILE(array, k)",
+    "action": "Tính phân vị thứ k (bản cũ)",
+    "description": "Hàm tương thích trả về giá trị phân vị thứ k của tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PERCENTRANK(array, x, [significance])",
+    "action": "Tính thứ hạng phần trăm (bản cũ)",
+    "description": "Hàm tương thích trả về thứ hạng phần trăm của giá trị.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=QUARTILE(array, quart)",
+    "action": "Tính tứ phân vị (bản cũ)",
+    "description": "Hàm tương thích trả về tứ phân vị của tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RANK(number, ref, [order])",
+    "action": "Xếp hạng giá trị (bản cũ)",
+    "description": "Hàm tương thích trả về thứ hạng của một số trong danh sách.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MODE(number1, [number2], ...)",
+    "action": "Tìm giá trị xuất hiện nhiều nhất (bản cũ)",
+    "description": "Hàm tương thích trả về giá trị phổ biến nhất trong tập dữ liệu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEV(number1, [number2], ...)",
+    "action": "Tính độ lệch chuẩn mẫu (bản cũ)",
+    "description": "Hàm tương thích ước tính độ lệch chuẩn dựa trên một mẫu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEVP(number1, [number2], ...)",
+    "action": "Tính độ lệch chuẩn tổng thể (bản cũ)",
+    "description": "Hàm tương thích tính độ lệch chuẩn trên toàn bộ tổng thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VAR(number1, [number2], ...)",
+    "action": "Tính phương sai mẫu (bản cũ)",
+    "description": "Hàm tương thích ước tính phương sai dựa trên một mẫu.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VARP(number1, [number2], ...)",
+    "action": "Tính phương sai tổng thể (bản cũ)",
+    "description": "Hàm tương thích tính phương sai trên toàn bộ tổng thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=COVAR(array1, array2)",
+    "action": "Tính hiệp phương sai (bản cũ)",
+    "description": "Hàm tương thích trả về hiệp phương sai (trung bình tích các độ lệch).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FORECAST(x, known_y's, known_x's)",
+    "action": "Dự báo giá trị tuyến tính (bản cũ)",
+    "description": "Hàm tương thích tính hoặc dự đoán giá trị tương lai dọc theo xu hướng tuyến tính.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=CONFIDENCE(alpha, standard_dev, size)",
+    "action": "Tính khoảng tin cậy (bản cũ)",
+    "description": "Hàm tương thích trả về khoảng tin cậy cho trung bình tổng thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SKEW.P(number1, [number2], ...)",
+    "action": "Tính độ lệch phân phối tổng thể",
+    "description": "Trả về độ lệch của một phân phối dựa trên toàn bộ tổng thể.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEVA(value1, [value2], ...)",
+    "action": "Độ lệch chuẩn mẫu (gồm cả chữ và logic)",
+    "description": "Ước tính độ lệch chuẩn dựa trên mẫu, bao gồm cả văn bản và giá trị logic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=STDEVPA(value1, [value2], ...)",
+    "action": "Độ lệch chuẩn tổng thể (gồm chữ và logic)",
+    "description": "Tính độ lệch chuẩn tổng thể, bao gồm cả văn bản và giá trị logic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VARA(value1, [value2], ...)",
+    "action": "Phương sai mẫu (gồm cả chữ và logic)",
+    "description": "Ước tính phương sai dựa trên mẫu, bao gồm cả văn bản và giá trị logic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=VARPA(value1, [value2], ...)",
+    "action": "Phương sai tổng thể (gồm chữ và logic)",
+    "description": "Tính phương sai tổng thể, bao gồm cả văn bản và giá trị logic.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=ISPMT(rate, per, nper, pv)",
+    "action": "Tính tiền lãi trả trong một kỳ đầu tư cụ thể",
+    "description": "Tính tiền lãi đã trả (hoặc nhận) cho kỳ chỉ định của khoản vay/đầu tư.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=EUROCONVERT(number, source, target, [full_precision], [triangulation_precision])",
+    "action": "Chuyển đổi tiền tệ khu vực đồng Euro",
+    "description": "Chuyển đổi số tiền sang đồng Euro hoặc giữa các đồng tiền thành viên Eurozone.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RTD(progID, server, topic1, [topic2], ...)",
+    "action": "Truy xuất dữ liệu thời gian thực (Real-Time Data)",
+    "description": "Lấy dữ liệu cập nhật trực tiếp từ một chương trình hỗ trợ tự động hóa COM.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SQL.REQUEST(connection_string, [output_ref], [driver_prompt], [query_text], [col_names_logical])",
+    "action": "Kết nối và truy vấn dữ liệu SQL ngoài",
+    "description": "Kết nối với nguồn dữ liệu bên ngoài và chạy truy vấn từ trang tính.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=PHONETIC(reference)",
+    "action": "Trích xuất ký tự phiên âm (Furigana)",
+    "description": "Trích xuất các ký tự ngữ âm từ một chuỗi văn bản.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=FINDB(find_text, within_text, [start_num])",
+    "action": "Tìm vị trí chuỗi con tính theo byte",
+    "description": "Trả về vị trí bắt đầu của chuỗi con tính theo số byte (dùng cho bộ ký tự DBCS).",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=SEARCHB(find_text, within_text, [start_num])",
+    "action": "Tìm chuỗi con theo byte (không phân biệt HOA/thường)",
+    "description": "Tìm vị trí chuỗi con tính theo byte, không phân biệt chữ hoa/thường.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LEFTB(text, [num_bytes])",
+    "action": "Cắt ký tự từ bên trái tính theo byte",
+    "description": "Trích xuất các ký tự từ đầu chuỗi dựa trên số byte chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=RIGHTB(text, [num_bytes])",
+    "action": "Cắt ký tự từ bên phải tính theo byte",
+    "description": "Trích xuất các ký tự từ cuối chuỗi dựa trên số byte chỉ định.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=MIDB(text, start_num, num_bytes)",
+    "action": "Cắt ký tự ở giữa tính theo byte",
+    "description": "Trả về các ký tự từ giữa chuỗi dựa trên vị trí bắt đầu và số byte.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=LENB(text)",
+    "action": "Đếm số byte của chuỗi văn bản",
+    "description": "Trả về tổng số byte dùng để biểu diễn các ký tự trong chuỗi.",
+    "type": "formula"
+  },
+  {
+    "shortcut": "=REPLACEB(old_text, start_num, num_bytes, new_text)",
+    "action": "Thay thế ký tự trong chuỗi tính theo byte",
+    "description": "Thay thế một phần của chuỗi văn bản dựa trên số byte chỉ định.",
+    "type": "formula"
+  }
+]
